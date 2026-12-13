@@ -36,7 +36,15 @@ def download(url, path, tries=4):
 
 
 def tickers():
-    r = requests.get(config.SEC_TICKERS_URL, headers=HEADERS, timeout=60)
+    ua = config.SEC_USER_AGENT
+    log.info("SEC contact check: length=%s has_at=%s ascii=%s words=%s",
+             len(ua), "@" in ua, ua.isascii(), len(ua.split()))
+    for a in range(4):
+        r = requests.get(config.SEC_TICKERS_URL, headers=HEADERS, timeout=60)
+        if r.status_code == 200:
+            break
+        log.warning("SEC answered %s: %s", r.status_code, r.text[:300].replace("\n", " "))
+        time.sleep(30 * (a + 1))
     r.raise_for_status()
     j = r.json()
     fields = j["fields"]
