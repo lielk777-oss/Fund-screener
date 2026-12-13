@@ -1,11 +1,16 @@
-2026-12-13 18:26:16,408 ERROR RUN FAILED
+2026-12-13 18:27:09,018 INFO SEC contact check: length=18 has_at=False ascii=True words=3
+2026-12-13 18:27:09,125 WARNING SEC answered 403: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <title>SEC.gov | Request Rate Threshold Exceeded</title> 
+2026-12-13 18:27:39,344 WARNING SEC answered 403: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <title>SEC.gov | Request Rate Threshold Exceeded</title> 
+2026-12-13 18:28:39,534 WARNING SEC answered 403: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <title>SEC.gov | Request Rate Threshold Exceeded</title> 
+2026-12-13 18:30:09,742 WARNING SEC answered 403: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <title>SEC.gov | Request Rate Threshold Exceeded</title> 
+2026-12-13 18:32:09,743 ERROR RUN FAILED
 Traceback (most recent call last):
   File "/home/runner/work/Fund-screener/Fund-screener/screener/run.py", line 259, in <module>
     main()
   File "/home/runner/work/Fund-screener/Fund-screener/screener/run.py", line 67, in main
     tick = SD.tickers()
            ^^^^^^^^^^^^
-  File "/home/runner/work/Fund-screener/Fund-screener/screener/sec_data.py", line 40, in tickers
+  File "/home/runner/work/Fund-screener/Fund-screener/screener/sec_data.py", line 48, in tickers
     r.raise_for_status()
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
