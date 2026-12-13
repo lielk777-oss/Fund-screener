@@ -1,0 +1,95 @@
+"""Model settings: thresholds, weights, tag lists.
+
+Every number here matches the approved parameter document
+("מודל הסינון המוסדי – פרמטרים לאישור"). Change values here, not in the code.
+"""
+import os
+
+SEC_USER_AGENT = os.environ.get(
+    "SEC_USER_AGENT", "fund-screener lielk777-oss@users.noreply.github.com"
+)
+SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
+SEC_FACTS_ZIP_URL = "https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip"
+SEC_SUBMISSIONS_ZIP_URL = "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip"
+
+EXCHANGES = {"NYSE", "Nasdaq", "NYSE American", "CBOE", "NYSE Arca"}
+
+# ---- universe ----
+MIN_MARKET_CAP = 2_000_000_000      # $2B
+MIN_DOLLAR_VOLUME = 10_000_000      # $10M average daily
+MIN_ANNUAL_REPORTS = 5
+PREFILTER_MIN_REVENUE = 100_000_000  # cheap filter before downloading prices
+
+# ---- hard gates (regular companies) ----
+GATE_NEG_OCF_YEARS = 3               # negative operating cash flow in >=3 of last 5 years
+GATE_MIN_INTEREST_COVERAGE = 1.5
+GATE_MAX_NET_DEBT_EBITDA = 4.0
+GATE_MAX_DEBT_TO_EQUITY = 2.0
+GATE_MIN_ALTMAN_Z = 1.81
+GATE_MAX_BENEISH_M = -1.78
+# negative equity allowed when it comes from buybacks and the business is strong
+NEG_EQUITY_EXCEPTION_MIN_COVERAGE = 8.0
+
+# ---- family weights (regular companies) ----
+WEIGHTS = {"quality": 0.35, "value": 0.25, "momentum": 0.15, "resilience": 0.15, "growth": 0.10}
+
+# parameter -> (family, direction) ; direction +1 = higher is better, -1 = lower is better
+PARAMS = {
+    # quality (6)
+    "roic": ("quality", +1),
+    "gross_profit_to_assets": ("quality", +1),
+    "op_margin_level_stability": ("quality", +1),   # pre-combined score, higher better
+    "ocf_to_net_income": ("quality", +1),
+    "accruals": ("quality", -1),
+    "piotroski_f": ("quality", +1),
+    # value (4)
+    "ebit_to_ev": ("value", +1),
+    "fcf_yield": ("value", +1),
+    "shareholder_yield": ("value", +1),
+    "ev_ebit_vs_5y": ("value", -1),
+    # momentum (2)
+    "ret_12_1": ("momentum", +1),
+    "pct_of_52w_high": ("momentum", +1),
+    # resilience (4)
+    "net_debt_to_ebitda": ("resilience", -1),
+    "interest_coverage": ("resilience", +1),
+    "current_ratio": ("resilience", +1),
+    "volatility_1y": ("resilience", -1),
+    # growth (5)
+    "revenue_cagr_3y": ("growth", +1),
+    "fcf_per_share_cagr_3y": ("growth", +1),
+    "share_change_1y": ("growth", -1),
+    "incremental_roic_3y": ("growth", +1),
+    "debt_vs_growth_3y": ("growth", -1),
+}
+
+MISSING_PERCENTILE = 40.0
+MAX_MISSING_PARAMS = 4
+MIN_SECTOR_SIZE = 10
+
+# ---- special models ----
+BANK_WEIGHTS = {"quality": 0.45, "value": 0.30, "momentum": 0.15, "growth": 0.10}
+BANK_PARAMS = {
+    "roe": ("quality", +1), "roa": ("quality", +1), "efficiency_ratio": ("quality", -1),
+    "nim_proxy": ("quality", +1), "provision_to_loans": ("quality", -1),
+    "earnings_yield": ("value", +1), "roe_to_ptbv": ("value", +1),
+    "ret_12_1": ("momentum", +1), "pct_of_52w_high": ("momentum", +1),
+    "bvps_cagr_3y": ("growth", +1),
+}
+INS_WEIGHTS = {"quality": 0.45, "value": 0.30, "momentum": 0.15, "growth": 0.10}
+INS_PARAMS = {
+    "combined_ratio_proxy": ("quality", -1), "roe": ("quality", +1), "investment_yield": ("quality", +1),
+    "earnings_yield": ("value", +1), "price_to_book": ("value", -1),
+    "ret_12_1": ("momentum", +1), "pct_of_52w_high": ("momentum", +1),
+    "bvps_cagr_3y": ("growth", +1),
+}
+REIT_WEIGHTS = {"quality": 0.35, "value": 0.30, "momentum": 0.15, "resilience": 0.20}
+REIT_PARAMS = {
+    "ffo_payout": ("quality", -1), "ffo_per_share_cagr_3y": ("quality", +1),
+    "ffo_yield": ("value", +1),
+    "ret_12_1": ("momentum", +1), "pct_of_52w_high": ("momentum", +1),
+    "net_debt_to_ebitda": ("resilience", -1), "interest_coverage": ("resilience", +1),
+}
+
+TOP_N = 25
+HISTORY_TOP_N = 200
