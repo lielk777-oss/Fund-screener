@@ -5,8 +5,20 @@ import pandas as pd
 from . import config as C
 
 
+def share_count_suspect(m: dict):
+    """Market cap far below what earnings/sales imply = wrong share count (multi-class)."""
+    mc, ni, rev = m.get("market_cap"), m.get("net_income_ttm"), m.get("revenue_ttm")
+    if not mc:
+        return False
+    if ni and ni > 0 and mc / ni < 1.5:
+        return True
+    return bool(rev and rev > 0 and mc / rev < 0.02)
+
+
 def gate_regular(m: dict):
     """Return the first failed gate (Hebrew-friendly code) or None."""
+    if share_count_suspect(m):
+        return "share_count_suspect_check_manually"
     if (m.get("market_cap") or 0) < C.MIN_MARKET_CAP:
         return "market_cap_below_2B"
     if (m.get("avg_dollar_volume") or 0) < C.MIN_DOLLAR_VOLUME:
@@ -16,7 +28,9 @@ def gate_regular(m: dict):
     if (m.get("neg_ocf_years_5") or 0) >= C.GATE_NEG_OCF_YEARS:
         return "negative_operating_cash_flow_3_of_5_years"
     cov = m.get("interest_coverage")
-    if cov is not None and cov < C.GATE_MIN_INTEREST_COVERAGE:
+    net_debt = (m.get("debt") or 0) - (m.get("cash_and_sti") or 0)
+    # coverage matters only when the company actually carries net debt
+    if cov is not None and cov < C.GATE_MIN_INTEREST_COVERAGE and net_debt > 0:
         return "interest_coverage_below_1.5"
     nde = m.get("net_debt_to_ebitda")
     if nde is not None and nde > C.GATE_MAX_NET_DEBT_EBITDA:
@@ -43,6 +57,8 @@ def gate_regular(m: dict):
 
 
 def gate_financial(m: dict):
+    if share_count_suspect(m):
+        return "share_count_suspect_check_manually"
     if (m.get("market_cap") or 0) < C.MIN_MARKET_CAP:
         return "market_cap_below_2B"
     if (m.get("avg_dollar_volume") or 0) < C.MIN_DOLLAR_VOLUME:

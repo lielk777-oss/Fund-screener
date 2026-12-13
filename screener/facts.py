@@ -9,7 +9,8 @@ tags and merges them period by period (earlier tag in the list wins).
 """
 from datetime import date, timedelta
 
-GOOD_FORMS = {"10-K", "10-Q", "10-K/A", "10-Q/A", "10-KT", "10-KT/A"}
+GOOD_FORMS = {"10-K", "10-Q", "10-K/A", "10-Q/A", "10-KT", "10-KT/A",
+              "20-F", "20-F/A", "40-F", "40-F/A"}  # foreign filers that report in US GAAP
 
 
 def _d(s):

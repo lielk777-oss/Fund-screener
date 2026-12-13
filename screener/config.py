@@ -6,7 +6,7 @@ Every number here matches the approved parameter document
 import os
 
 SEC_USER_AGENT = os.environ.get(
-    "SEC_USER_AGENT", "Liel Fund Screener Liel.k.777@gmail.com"
+    "SEC_USER_AGENT", ""   # set as a GitHub repository secret (Settings -> Secrets -> Actions)
 )
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
 SEC_FACTS_ZIP_URL = "https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip"

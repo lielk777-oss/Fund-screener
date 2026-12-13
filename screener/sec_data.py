@@ -11,6 +11,9 @@ import requests
 from . import config
 
 log = logging.getLogger("screener")
+if not config.SEC_USER_AGENT:
+    raise SystemExit("SEC_USER_AGENT is not set: add it as a GitHub repository secret "
+                     "(Settings -> Secrets and variables -> Actions), e.g. 'Name Surname you@example.com'")
 HEADERS = {"User-Agent": config.SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}
 
 
