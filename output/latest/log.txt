@@ -1,13 +1,6 @@
-2026-12-13 17:55:31,741 ERROR RUN FAILED
-Traceback (most recent call last):
-  File "/home/runner/work/Fund-screener/Fund-screener/screener/run.py", line 241, in <module>
-    main()
-  File "/home/runner/work/Fund-screener/Fund-screener/screener/run.py", line 67, in main
-    tick = SD.tickers()
-           ^^^^^^^^^^^^
-  File "/home/runner/work/Fund-screener/Fund-screener/screener/sec_data.py", line 37, in tickers
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers_exchange.json
-
+2026-12-13 18:01:49,870 INFO tickers on main exchanges: 6032 companies
+2026-12-13 18:02:35,235 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1585 MB)
+2026-12-13 18:02:58,100 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
+2026-12-13 18:05:14,274 INFO after prefilter: 2358
+2026-12-13 18:10:47,523 INFO prices: 2349 of 2358 tickers
+2026-12-13 18:12:42,353 INFO done: 774 ranked
