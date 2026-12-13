@@ -1,40 +1,5 @@
 {
-  "run_utc": "2026-12-13T18:01:49+00:00",
-  "stages": {
-    "tickers": 6032,
-    "after_prefilter": 2358,
-    "with_prices": 2349,
-    "with_metrics": 2349,
-    "passed_gates_regular": 597,
-    "passed_gates_bank": 70,
-    "passed_gates_insurance": 57,
-    "passed_gates_reit": 69,
-    "ranked": 774
-  },
-  "gate_failures": {
-    "market_cap_below_2B": 1062,
-    "net_debt_to_ebitda_above_4": 163,
-    "interest_coverage_below_1.5": 102,
-    "negative_operating_cash_flow_3_of_5_years": 76,
-    "debt_to_equity_above_2": 48,
-    "beneish_m_manipulation_risk": 28,
-    "negative_equity": 26,
-    "altman_z_distress_zone": 25,
-    "too_many_missing_parameters": 19,
-    "liquidity_below_10M": 11,
-    "losses_3_of_5_years": 9,
-    "restatement_non_reliance_8K_4.02": 6
-  },
-  "prefilter_exclusions": {
-    "too_small_prefilter": 2041,
-    "no_us_gaap_xbrl": 706,
-    "model_financial_other": 434,
-    "model_excluded": 276,
-    "less_than_5_years_of_reports": 194,
-    "no_share_count": 23,
-    "no_price_data": 9
-  },
-  "latest_price_date": "2026-12-11",
-  "new_in_top": [],
-  "left_top": []
+  "run_utc": "2026-12-13T18:26:16+00:00",
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/home/runner/work/Fund-screener/Fund-screener/screener/run.py\", line 259, in <module>\n    main()\n  File \"/home/runner/work/Fund-screener/Fund-screener/screener/run.py\", line 67, in main\n    tick = SD.tickers()\n           ^^^^^^^^^^^^\n  File \"/home/runner/work/Fund-screener/Fund-screener/screener/sec_data.py\", line 40, in tickers\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers_exchange.json\n"
 }
