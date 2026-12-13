@@ -8,26 +8,22 @@ HSBC,HSBC HOLDINGS PLC,Financials,bank,no_us_gaap_xbrl
 SHEL,Shell plc,Energy,regular,no_us_gaap_xbrl
 MS,MORGAN STANLEY,Financials,financial_other,model_financial_other
 RY,ROYAL BANK OF CANADA,Financials,bank,no_us_gaap_xbrl
-TM,TOYOTA MOTOR CORP/,Consumer Discretionary,regular,too_small_prefilter
+TM,TOYOTA MOTOR CORP/,Consumer Discretionary,regular,less_than_5_years_of_reports
 SAP,SAP SE,Technology,regular,no_us_gaap_xbrl
 GS,GOLDMAN SACHS GROUP INC,Financials,financial_other,model_financial_other
 MUFG,MITSUBISHI UFJ FINANCIAL GROUP INC,Financials,bank,too_small_prefilter
-BABA,Alibaba Group Holding Ltd,Industrials,regular,too_small_prefilter
 AXP,AMERICAN EXPRESS CO,Financials,financial_other,model_financial_other
 BHP,BHP Group Ltd,Materials,regular,too_small_prefilter
 TTE,TotalEnergies SE,Energy,regular,too_small_prefilter
 GEV,GE Vernova Inc.,Technology,regular,less_than_5_years_of_reports
-SHOP,SHOPIFY INC.,Technology,regular,less_than_5_years_of_reports
 TD,TORONTO DOMINION BANK,Financials,bank,no_us_gaap_xbrl
 NVO,NOVO NORDISK A S,Health Care,regular,no_us_gaap_xbrl
 BLK,"BlackRock, Inc.",Financials,financial_other,model_financial_other
 SAN,"Banco Santander, S.A.",Financials,bank,too_small_prefilter
-ARM,ARM HOLDINGS PLC /UK,Technology,regular,too_small_prefilter
 SCHW,SCHWAB CHARLES CORP,Financials,financial_other,model_financial_other
 BUD,Anheuser-Busch InBev SA/NV,Consumer Staples,regular,no_us_gaap_xbrl
 SONY,Sony Group Corp,Technology,regular,too_small_prefilter
 BX,Blackstone Inc.,Financials,financial_other,model_financial_other
-HDB,HDFC BANK LTD,Financials,bank,too_small_prefilter
 UL,UNILEVER PLC,Consumer Staples,regular,no_us_gaap_xbrl
 SMFG,"SUMITOMO MITSUI FINANCIAL GROUP, INC.",Financials,bank,no_us_gaap_xbrl
 IBN,ICICI BANK LTD,Financials,bank,no_us_gaap_xbrl
@@ -38,13 +34,12 @@ RIO,RIO TINTO PLC,Materials,regular,no_us_gaap_xbrl
 BTI,British American Tobacco p.l.c.,Consumer Staples,regular,too_small_prefilter
 IBKR,"Interactive Brokers Group, Inc.",Financials,financial_other,model_financial_other
 SNY,Sanofi,Health Care,regular,no_us_gaap_xbrl
-PDD,PDD Holdings Inc.,Industrials,regular,too_small_prefilter
 MFG,MIZUHO FINANCIAL GROUP INC,Financials,bank,too_small_prefilter
 CME,CME GROUP INC.,Financials,financial_other,model_financial_other
 BP,BP PLC,Energy,regular,no_us_gaap_xbrl
 BMO,BANK OF MONTREAL /CAN/,Financials,bank,no_us_gaap_xbrl
 ENB,ENBRIDGE INC,Industrials,regular,too_small_prefilter
-PBR,PETROBRAS - PETROLEO BRASILEIRO SA,Energy,regular,too_small_prefilter
+PBR,PETROBRAS - PETROLEO BRASILEIRO SA,Energy,regular,less_than_5_years_of_reports
 GSK,GSK plc,Health Care,regular,no_us_gaap_xbrl
 SNDK,Sandisk Corp,Technology,regular,less_than_5_years_of_reports
 BNS,BANK OF NOVA SCOTIA,Financials,bank,too_small_prefilter
@@ -53,7 +48,7 @@ CM,CANADIAN IMPERIAL BANK OF COMMERCE /CAN/,Financials,bank,no_us_gaap_xbrl
 CNQ,CANADIAN NATURAL RESOURCES Ltd,Energy,regular,no_us_gaap_xbrl
 EQNR,EQUINOR ASA,Energy,regular,too_small_prefilter
 BN,Brookfield Corp Ltd.,Real Estate,regular,no_us_gaap_xbrl
-AEM,AGNICO EAGLE MINES LTD,Materials,regular,too_small_prefilter
+AEM,AGNICO EAGLE MINES LTD,Materials,regular,less_than_5_years_of_reports
 SPG,SIMON PROPERTY GROUP INC.,Real Estate,reit,no_share_count
 KKR,KKR & Co. Inc.,Financials,financial_other,model_financial_other
 ING,ING GROEP NV,Financials,bank,too_small_prefilter
@@ -74,13 +69,12 @@ BCS,BARCLAYS PLC,Financials,bank,no_us_gaap_xbrl
 APO,"Apollo Global Management, Inc.",Financials,financial_other,model_financial_other
 LYG,Lloyds Banking Group plc,Financials,bank,too_small_prefilter
 MFC,MANULIFE FINANCIAL CORP,Financials,insurance,no_us_gaap_xbrl
-NTES,"NetEase, Inc.",Technology,regular,too_small_prefilter
 WPM,Wheaton Precious Metals Corp.,Materials,regular,no_us_gaap_xbrl
 NDAQ,"NASDAQ, INC.",Financials,financial_other,model_financial_other
 HOOD,"Robinhood Markets, Inc.",Financials,financial_other,model_financial_other
 DB,DEUTSCHE BANK AKTIENGESELLSCHAFT,Financials,bank,no_us_gaap_xbrl
 NWG,NatWest Group plc,Financials,bank,no_us_gaap_xbrl
-B,BARRICK MINING CORP,Materials,regular,too_small_prefilter
+B,BARRICK MINING CORP,Materials,regular,less_than_5_years_of_reports
 DEO,DIAGEO PLC,Consumer Staples,regular,too_small_prefilter
 NU,Nu Holdings Ltd.,Financials,financial_other,model_financial_other
 IMO,IMPERIAL OIL LTD,Energy,regular,too_small_prefilter
@@ -101,27 +95,21 @@ VIK,Viking Holdings Ltd,Industrials,regular,no_us_gaap_xbrl
 ARES,Ares Management Corp,Financials,financial_other,model_financial_other
 FMX,MEXICAN ECONOMIC DEVELOPMENT INC,Consumer Staples,regular,no_us_gaap_xbrl
 NOK,NOKIA CORP,Technology,regular,no_us_gaap_xbrl
-SE,Sea Ltd,Industrials,regular,too_small_prefilter
 ABEV,AMBEV S.A.,Consumer Staples,regular,no_us_gaap_xbrl
-VALE,Vale S.A.,Materials,regular,too_small_prefilter
 FER,Ferrovial N.V.,Industrials,regular,no_us_gaap_xbrl
 RKT,"Rocket Companies, Inc.",Financials,financial_other,model_financial_other
 AMP,AMERIPRISE FINANCIAL INC,Financials,financial_other,model_financial_other
 HLN,Haleon plc,Consumer Staples,regular,no_us_gaap_xbrl
 AU,AngloGold Ashanti PLC,Materials,regular,no_us_gaap_xbrl
 CBOE,"Cboe Global Markets, Inc.",Financials,financial_other,model_financial_other
-KB,KB Financial Group Inc.,Financials,bank,too_small_prefilter
+KB,KB Financial Group Inc.,Financials,bank,less_than_5_years_of_reports
 CHT,CHUNGHWA TELECOM CO LTD,Communication Services,regular,no_us_gaap_xbrl
 SLF,SUN LIFE FINANCIAL INC,Financials,insurance,no_us_gaap_xbrl
-SN,"SharkNinja, Inc.",Technology,regular,less_than_5_years_of_reports
-ALC,ALCON INC,Technology,regular,too_small_prefilter
-STM,STMicroelectronics N.V.,Technology,regular,too_small_prefilter
+ALC,ALCON INC,Technology,regular,less_than_5_years_of_reports
 BSBR,Banco Santander (Brasil) S.A.,Financials,bank,no_us_gaap_xbrl
 IX,ORIX CORP,Financials,financial_other,model_financial_other
-JD,"JD.com, Inc.",Consumer Discretionary,regular,too_small_prefilter
 GMAB,GENMAB A/S,Health Care,regular,no_us_gaap_xbrl
 ERIC,ERICSSON LM TELEPHONE CO,Technology,regular,too_small_prefilter
-ESLT,ELBIT SYSTEMS LTD,Industrials,regular,too_small_prefilter
 UMC,UNITED MICROELECTRONICS CORP,Technology,regular,no_us_gaap_xbrl
 SUNB,"Sunbelt Rentals Holdings, Inc.",Industrials,regular,less_than_5_years_of_reports
 ROIV,Roivant Sciences Ltd.,Health Care,regular,too_small_prefilter
@@ -130,7 +118,7 @@ VOD,VODAFONE GROUP PUBLIC LTD CO,Communication Services,regular,too_small_prefil
 ALAB,"Astera Labs, Inc.",Technology,regular,less_than_5_years_of_reports
 GFI,GOLD FIELDS LTD,Materials,regular,too_small_prefilter
 NTR,Nutrien Ltd.,Materials,regular,no_us_gaap_xbrl
-SHG,SHINHAN FINANCIAL GROUP CO LTD,Financials,bank,too_small_prefilter
+SHG,SHINHAN FINANCIAL GROUP CO LTD,Financials,bank,less_than_5_years_of_reports
 FTS,Fortis Inc.,Utilities,regular,too_small_prefilter
 RJF,RAYMOND JAMES FINANCIAL INC,Financials,financial_other,model_financial_other
 PUK,PRUDENTIAL PLC,Financials,insurance,too_small_prefilter
@@ -144,12 +132,9 @@ CCJ,CAMECO CORP,Materials,regular,no_us_gaap_xbrl
 TW,Tradeweb Markets Inc.,Financials,financial_other,model_financial_other
 MSTR,Strategy Inc,Financials,financial_other,model_financial_other
 BAP,CREDICORP LTD,Financials,bank,too_small_prefilter
-NBIS,Nebius Group N.V.,Technology,regular,too_small_prefilter
 FWONA,Liberty Media Corp,Communication Services,regular,no_share_count
 TECK,TECK RESOURCES LTD,Materials,regular,no_us_gaap_xbrl
 BBD,BANK BRADESCO,Financials,bank,too_small_prefilter
-AER,AerCap Holdings N.V.,Industrials,regular,too_small_prefilter
-TCOM,Trip.com Group Ltd,Industrials,regular,too_small_prefilter
 IHG,INTERCONTINENTAL HOTELS GROUP PLC /NEW/,Consumer Discretionary,regular,no_us_gaap_xbrl
 COIN,"Coinbase Global, Inc.",Financials,financial_other,model_financial_other
 EC,ECOPETROL S.A.,Energy,regular,too_small_prefilter
@@ -172,11 +157,9 @@ ARXS,"Arxis, Inc.",Industrials,regular,too_small_prefilter
 WIT,WIPRO LTD,Technology,regular,no_us_gaap_xbrl
 TROW,PRICE T ROWE GROUP INC,Financials,financial_other,model_financial_other
 SW,Smurfit Westrock plc,Materials,regular,less_than_5_years_of_reports
-BIDU,"Baidu, Inc.",Technology,regular,too_small_prefilter
 AFRM,"Affirm Holdings, Inc.",Financials,financial_other,model_financial_other
 LPLA,LPL Financial Holdings Inc.,Financials,financial_other,model_financial_other
 SYF,Synchrony Financial,Financials,financial_other,model_financial_other
-BEKE,KE Holdings Inc.,Real Estate,regular,too_small_prefilter
 GFS,GLOBALFOUNDRIES Inc.,Technology,regular,no_us_gaap_xbrl
 BCE,BCE INC,Communication Services,regular,no_us_gaap_xbrl
 RCI,ROGERS COMMUNICATIONS INC,Communication Services,regular,no_us_gaap_xbrl
@@ -189,28 +172,22 @@ GFL,GFL Environmental Inc.,Utilities,regular,too_small_prefilter
 FDXF,"FedEx Freight Holding Company, Inc.",Industrials,regular,less_than_5_years_of_reports
 BCH,BANK OF CHILE,Financials,bank,too_small_prefilter
 ASND,Ascendis Pharma A/S,Health Care,regular,no_us_gaap_xbrl
-CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,Technology,regular,too_small_prefilter
 TPG,TPG Inc.,Financials,financial_other,model_financial_other
-WF,WOORI FINANCIAL GROUP INC.,Financials,bank,too_small_prefilter
+WF,WOORI FINANCIAL GROUP INC.,Financials,bank,less_than_5_years_of_reports
 SBS,COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO-SABESP,Utilities,regular,no_us_gaap_xbrl
 GIB,CGI INC,Industrials,regular,no_us_gaap_xbrl
 AS,"Amer Sports, Inc.",Consumer Discretionary,regular,no_us_gaap_xbrl
 BEN,FRANKLIN TEMPLETON INC,Financials,financial_other,model_financial_other
 KSPI,Joint Stock Co Kaspi.kz,Industrials,regular,too_small_prefilter
-HTHT,H World Group Ltd,Consumer Discretionary,regular,too_small_prefilter
 ULS,UL Solutions Inc.,Industrials,regular,less_than_5_years_of_reports
-MGA,MAGNA INTERNATIONAL INC,Consumer Discretionary,regular,too_small_prefilter
 SOFI,"SoFi Technologies, Inc.",Financials,financial_other,model_financial_other
 TME,Tencent Music Entertainment Group,Communication Services,regular,no_us_gaap_xbrl
 TU,TELUS CORP,Communication Services,regular,too_small_prefilter
 EMA,EMERA INC,Utilities,regular,too_small_prefilter
 EWBC,EAST WEST BANCORP INC,Financials,bank,less_than_5_years_of_reports
-JHX,James Hardie Industries plc,Materials,regular,less_than_5_years_of_reports
 TLN,Talen Energy Corp,Utilities,regular,less_than_5_years_of_reports
-ICLR,ICON PLC,Industrials,regular,too_small_prefilter
 PKX,POSCO HOLDINGS INC.,Materials,regular,no_us_gaap_xbrl
 APA,APA Corp,Energy,regular,too_small_prefilter
-ZTO,ZTO Express (Cayman) Inc.,Industrials,regular,too_small_prefilter
 SOLV,Solventum Corp,Health Care,regular,less_than_5_years_of_reports
 PAAS,PAN AMERICAN SILVER CORP,Materials,regular,no_us_gaap_xbrl
 MAIR,Madison Air Solutions Corp,Industrials,regular,too_small_prefilter
@@ -221,7 +198,6 @@ PS,PERSHING SQUARE INC.,Financials,financial_other,model_financial_other
 OWL,BLUE OWL CAPITAL INC.,Financials,financial_other,model_financial_other
 CX,CEMEX SAB DE CV,Materials,regular,no_us_gaap_xbrl
 JBS,JBS N.V.,Consumer Staples,regular,no_us_gaap_xbrl
-TSEM,TOWER SEMICONDUCTOR LTD,Technology,regular,too_small_prefilter
 SAIL,"SailPoint, Inc.",Technology,regular,less_than_5_years_of_reports
 CG,Carlyle Group Inc.,Financials,financial_other,model_financial_other
 PNFP,"Pinnacle Financial Partners, Inc.",Financials,bank,less_than_5_years_of_reports
@@ -254,16 +230,14 @@ JAN,"Janus Living, Inc.",Real Estate,reit,less_than_5_years_of_reports
 EQX,Equinox Gold Corp.,Materials,regular,no_us_gaap_xbrl
 CRCL,"Circle Internet Group, Inc.",Financials,financial_other,model_financial_other
 SKM,SK TELECOM CO LTD,Communication Services,regular,no_us_gaap_xbrl
-WSE,Wise Group plc,Industrials,regular,too_small_prefilter
+WSE,Wise Group plc,Industrials,regular,less_than_5_years_of_reports
 SUZ,Suzano S.A.,Materials,regular,no_us_gaap_xbrl
-LI,Li Auto Inc.,Consumer Discretionary,regular,too_small_prefilter
 SOLS,Solstice Advanced Materials Inc.,Materials,regular,less_than_5_years_of_reports
 GRAB,Grab Holdings Ltd,Industrials,regular,too_small_prefilter
 TLK,PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK,Communication Services,regular,too_small_prefilter
-FRO,Frontline plc,Industrials,regular,too_small_prefilter
 PRAX,"Praxis Precision Medicines, Inc.",Health Care,regular,too_small_prefilter
 EVR,Evercore Inc.,Financials,financial_other,model_financial_other
-FMS,Fresenius Medical Care AG,Health Care,regular,too_small_prefilter
+FMS,Fresenius Medical Care AG,Health Care,regular,less_than_5_years_of_reports
 FLS,FLOWSERVE CORP,Industrials,regular,too_small_prefilter
 INIO,INNIO N.V.,Technology,regular,too_small_prefilter
 ENLT,Enlight Renewable Energy Ltd.,Utilities,regular,no_us_gaap_xbrl
@@ -271,8 +245,6 @@ IAG,IAMGOLD CORP,Materials,regular,too_small_prefilter
 ONON,On Holding AG,Materials,regular,no_us_gaap_xbrl
 LLYVA,"Liberty Live Holdings, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
 PSO,PEARSON PLC,Consumer Discretionary,regular,no_us_gaap_xbrl
-NVMI,NOVA LTD.,Technology,regular,too_small_prefilter
-QGEN,QIAGEN N.V.,Health Care,regular,too_small_prefilter
 RML,Resolution Minerals Ltd,Materials,regular,no_us_gaap_xbrl
 STN,STANTEC INC,Industrials,regular,no_us_gaap_xbrl
 SF,STIFEL FINANCIAL CORP,Financials,financial_other,model_financial_other
@@ -280,7 +252,6 @@ AMG,"AFFILIATED MANAGERS GROUP, INC.",Financials,financial_other,model_financial
 STLA,Stellantis N.V.,Consumer Discretionary,regular,no_us_gaap_xbrl
 HNGE,"Hinge Health, Inc.",Technology,regular,less_than_5_years_of_reports
 SYRE,"Spyre Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-YMM,Full Truck Alliance Co. Ltd.,Technology,regular,too_small_prefilter
 JEF,Jefferies Financial Group Inc.,Financials,financial_other,model_financial_other
 SARO,"StandardAero, Inc.",Industrials,regular,less_than_5_years_of_reports
 HLI,"HOULIHAN LOKEY, INC.",Financials,financial_other,model_financial_other
@@ -308,28 +279,25 @@ PCVX,"Vaxcyte, Inc.",Health Care,regular,too_small_prefilter
 ELPC,ENERGY CO OF PARANA,Utilities,regular,no_us_gaap_xbrl
 SSL,SASOL LTD,Energy,regular,too_small_prefilter
 VCTR,"Victory Capital Holdings, Inc.",Financials,financial_other,model_financial_other
-XPEV,XPENG INC.,Consumer Discretionary,regular,too_small_prefilter
+XPEV,XPENG INC.,Consumer Discretionary,regular,less_than_5_years_of_reports
 TFII,TFI International Inc.,Industrials,regular,no_us_gaap_xbrl
 XP,XP Inc.,Financials,financial_other,model_financial_other
 IMVT,"Immunovant, Inc.",Health Care,regular,too_small_prefilter
 PACS,"PACS Group, Inc.",Health Care,regular,less_than_5_years_of_reports
-DSGX,DESCARTES SYSTEMS GROUP INC,Technology,regular,too_small_prefilter
 AUR,"Aurora Innovation, Inc.",Technology,regular,too_small_prefilter
 KOD,Kodiak Sciences Inc.,Health Care,regular,too_small_prefilter
 TTAN,"ServiceTitan, Inc.",Technology,regular,less_than_5_years_of_reports
 NAVN,"Navan, Inc.",Technology,regular,less_than_5_years_of_reports
 CGON,"CG Oncology, Inc.",Health Care,regular,too_small_prefilter
 BMNR,"BITMINE IMMERSION TECHNOLOGIES, INC.",Financials,financial_other,model_financial_other
-SOBO,South Bow Corp,Industrials,regular,too_small_prefilter
+SOBO,South Bow Corp,Industrials,regular,less_than_5_years_of_reports
 MBGL,Mobility Global Inc.,Industrials,regular,too_small_prefilter
-EDU,New Oriental Education & Technology Group Inc.,Consumer Discretionary,regular,too_small_prefilter
 TAP,MOLSON COORS BEVERAGE CO,Consumer Staples,regular,no_share_count
-VFS,VinFast Auto Ltd.,Consumer Discretionary,regular,too_small_prefilter
+VFS,VinFast Auto Ltd.,Consumer Discretionary,regular,less_than_5_years_of_reports
 OR,OR Royalties Inc.,Materials,regular,no_us_gaap_xbrl
 ORKA,"Oruka Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 HUT,Hut 8 Corp.,Financials,financial_other,model_financial_other
 COGT,"Cogent Biosciences, Inc.",Health Care,regular,too_small_prefilter
-FSV,FirstService Corp,Real Estate,regular,too_small_prefilter
 MAAS,Maase Inc.,Financials,financial_other,model_financial_other
 PDI,PIMCO Dynamic Income Fund,Other,regular,too_small_prefilter
 BTG,B2GOLD CORP,Materials,regular,no_us_gaap_xbrl
@@ -343,10 +311,8 @@ ERAS,"Erasca, Inc.",Health Care,regular,too_small_prefilter
 SRRK,Scholar Rock Holding Corp,Health Care,regular,too_small_prefilter
 BEPC,Brookfield Renewable Corp,Utilities,regular,no_us_gaap_xbrl
 SUPN,"Supernus, Inc.",Health Care,regular,less_than_5_years_of_reports
-GLBE,Global-E Online Ltd.,Technology,regular,too_small_prefilter
 JMKE,Jersey Mike's Subs Inc.,Consumer Discretionary,regular,too_small_prefilter
 SBSW,Sibanye Stillwater Ltd,Materials,regular,no_us_gaap_xbrl
-BZ,Kanzhun Ltd,Technology,regular,too_small_prefilter
 OMF,"OneMain Holdings, Inc.",Financials,financial_other,model_financial_other
 GIL,Gildan Activewear Inc.,Consumer Discretionary,regular,no_us_gaap_xbrl
 INGM,Ingram Micro Holding Corp,Industrials,regular,less_than_5_years_of_reports
@@ -361,7 +327,6 @@ WPP,WPP plc,Industrials,regular,no_us_gaap_xbrl
 AUGO,Aura Minerals Inc.,Materials,regular,no_us_gaap_xbrl
 BBUC,Brookfield Business Corp,Industrials,regular,too_small_prefilter
 STEP,StepStone Group Inc.,Financials,financial_other,model_financial_other
-NIO,NIO Inc.,Consumer Discretionary,regular,too_small_prefilter
 OCTV,Octave Intelligence plc,Technology,regular,too_small_prefilter
 OGC,OceanaGold Corp,Materials,regular,no_us_gaap_xbrl
 MKTX,MARKETAXESS HOLDINGS INC,Financials,financial_other,model_financial_other
@@ -369,13 +334,13 @@ ENIC,Enel Chile S.A.,Utilities,regular,too_small_prefilter
 UGP,ULTRAPAR HOLDINGS INC,Utilities,regular,no_us_gaap_xbrl
 MWH,"SOLV Energy, Inc.",Industrials,regular,too_small_prefilter
 CMBT,CMB.TECH NV,Industrials,regular,no_us_gaap_xbrl
-VIPS,Vipshop Holdings Ltd,Consumer Discretionary,regular,too_small_prefilter
+VIPS,Vipshop Holdings Ltd,Consumer Discretionary,regular,no_share_count
 HLNE,Hamilton Lane INC,Financials,financial_other,model_financial_other
 CON,"Concentra Group Holdings Parent, Inc.",Health Care,regular,less_than_5_years_of_reports
 BVN,BUENAVENTURA MINING CO INC,Materials,regular,too_small_prefilter
 IREN,IREN Ltd,Financials,financial_other,model_financial_other
 BLTE,"BELITE BIO, INC",Health Care,regular,too_small_prefilter
-ATAT,Atour Lifestyle Holdings Ltd,Consumer Discretionary,regular,too_small_prefilter
+ATAT,Atour Lifestyle Holdings Ltd,Consumer Discretionary,regular,less_than_5_years_of_reports
 KLAR,Klarna Group plc,Financials,financial_other,model_financial_other
 CIG,ENERGY CO OF MINAS GERAIS,Utilities,regular,too_small_prefilter
 PJT,PJT Partners Inc.,Financials,financial_other,model_financial_other
@@ -389,7 +354,6 @@ WFG,"WEST FRASER TIMBER CO., LTD",Consumer Discretionary,regular,too_small_prefi
 MMED,"MiniMed Group, Inc.",Health Care,regular,less_than_5_years_of_reports
 VEON,VEON Ltd.,Communication Services,regular,no_us_gaap_xbrl
 BXSL,Blackstone Secured Lending Fund,Other,regular,too_small_prefilter
-TAL,TAL Education Group,Consumer Discretionary,regular,too_small_prefilter
 OBDC,Blue Owl Capital Corp,Other,regular,too_small_prefilter
 IFS,Intercorp Financial Services Inc.,Financials,bank,no_us_gaap_xbrl
 NIQ,NIQ Global Intelligence plc,Technology,regular,less_than_5_years_of_reports
@@ -400,8 +364,6 @@ LGN,Legence Corp.,Industrials,regular,less_than_5_years_of_reports
 OMAB,Central North Airport Group,Industrials,regular,no_us_gaap_xbrl
 SSRM,SSR MINING INC.,Financials,financial_other,model_financial_other
 EWTX,"Edgewise Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-NICE,NICE Ltd.,Technology,regular,too_small_prefilter
-SIMO,Silicon Motion Technology CORP,Technology,regular,too_small_prefilter
 DPC,DPC Holdings PLC,Materials,regular,too_small_prefilter
 HAFN,Hafnia Ltd,Industrials,regular,no_us_gaap_xbrl
 MDA,MDA Space Ltd.,Consumer Discretionary,regular,no_us_gaap_xbrl
@@ -412,26 +374,21 @@ OZK,Bank OZK,Other,regular,no_us_gaap_xbrl
 VSNT,"Versant Media Group, Inc.",Communication Services,regular,less_than_5_years_of_reports
 HASI,"HA Sustainable Infrastructure Capital, Inc.",Financials,financial_other,model_financial_other
 GRAL,"GRAIL, Inc.",Health Care,regular,less_than_5_years_of_reports
-CIGI,Colliers International Group Inc.,Real Estate,regular,too_small_prefilter
 GRFS,Grifols SA,Health Care,regular,too_small_prefilter
 CACC,CREDIT ACCEPTANCE CORP,Financials,financial_other,model_financial_other
 MEOH,METHANEX CORP,Materials,regular,no_us_gaap_xbrl
-BILI,Bilibili Inc.,Technology,regular,too_small_prefilter
 DNTH,"Dianthus Therapeutics, Inc. /DE/",Health Care,regular,too_small_prefilter
 TNGX,"Tango Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 DFTX,"Definium Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 BLLN,"BillionToOne, Inc.",Health Care,regular,less_than_5_years_of_reports
 PBLS,"Parabilis Medicines, Inc.",Health Care,regular,too_small_prefilter
 MRX,Marex Group Ltd,Financials,financial_other,model_financial_other
-DOX,AMDOCS LTD,Technology,regular,too_small_prefilter
 FHI,"FEDERATED HERMES, INC.",Financials,financial_other,model_financial_other
 TAC,TRANSALTA CORP,Utilities,regular,no_us_gaap_xbrl
 GPGI,"GPGI, Inc.",Financials,financial_other,model_financial_other
 SKT,TANGER INC.,Real Estate,reit,less_than_5_years_of_reports
 GGAL,GRUPO FINANCIERO GALICIA SA,Financials,bank,no_us_gaap_xbrl
-AQN,ALGONQUIN POWER & UTILITIES CORP.,Utilities,regular,too_small_prefilter
 SNEX,StoneX Group Inc.,Financials,financial_other,model_financial_other
-CAMT,CAMTEK LTD,Technology,regular,too_small_prefilter
 TXR,Torex Resources Inc.,Materials,regular,no_us_gaap_xbrl
 HWC,HANCOCK WHITNEY CORP,Financials,bank,less_than_5_years_of_reports
 CRSP,CRISPR Therapeutics AG,Health Care,regular,too_small_prefilter
@@ -440,7 +397,6 @@ EQPT,EquipmentShare.com Inc,Industrials,regular,less_than_5_years_of_reports
 ARX,Accelerant Holdings,Financials,regular,less_than_5_years_of_reports
 ECG,"Everus Construction Group, Inc.",Industrials,regular,less_than_5_years_of_reports
 PIPR,PIPER SANDLER COMPANIES,Financials,financial_other,model_financial_other
-GLNG,GOLAR LNG LTD,Industrials,regular,too_small_prefilter
 MRP,"Millrose Properties, Inc.",Real Estate,regular,less_than_5_years_of_reports
 RLAY,"Relay Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 NNI,NELNET INC,Financials,financial_other,model_financial_other
@@ -468,7 +424,6 @@ ELVN,"Enliven Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 AGXI,"ACE GREEN HOLDINGS, INC.",Utilities,regular,too_small_prefilter
 GLXY,Galaxy Digital Inc.,Financials,financial_other,model_financial_other
 STVN,Stevanato Group S.p.A.,Health Care,regular,no_us_gaap_xbrl
-JOYY,JOYY Inc.,Technology,regular,too_small_prefilter
 ZIM,ZIM Integrated Shipping Services Ltd.,Industrials,regular,no_us_gaap_xbrl
 NP,Neptune Insurance Holdings Inc.,Financials,regular,less_than_5_years_of_reports
 MC,Moelis & Co,Financials,financial_other,model_financial_other
@@ -508,13 +463,11 @@ DYN,"Dyne Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 GRDN,"Guardian Pharmacy Services, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
 BFH,"BREAD FINANCIAL HOLDINGS, INC.",Financials,financial_other,model_financial_other
 VTMX,"Vesta Real Estate Corporation, S.A.B. de C.V.",Real Estate,regular,no_us_gaap_xbrl
-SBLK,Star Bulk Carriers Corp.,Industrials,regular,too_small_prefilter
 ECO,Okeanis Eco Tankers Corp.,Industrials,regular,no_us_gaap_xbrl
 BMA,Macro Bank Inc.,Financials,bank,no_us_gaap_xbrl
 PAM,Pampa Energy Inc.,Utilities,regular,no_us_gaap_xbrl
 PPLI,People Inc,Technology,regular,no_share_count
 PFSI,"PennyMac Financial Services, Inc.",Financials,financial_other,model_financial_other
-TNK,TEEKAY TANKERS LTD.,Industrials,regular,too_small_prefilter
 GBDC,"GOLUB CAPITAL BDC, Inc.",Other,regular,too_small_prefilter
 AAUC,Allied Gold Corp,Materials,regular,no_us_gaap_xbrl
 WT,"WisdomTree, Inc.",Financials,financial_other,model_financial_other
@@ -540,13 +493,11 @@ MCHB,Mechanics Bancorp,Financials,bank,less_than_5_years_of_reports
 NAMS,NewAmsterdam Pharma Co N.V.,Health Care,regular,too_small_prefilter
 CSQ,CALAMOS STRATEGIC TOTAL RETURN FUND,Other,regular,too_small_prefilter
 MBX,"MBX Biosciences, Inc.",Health Care,regular,too_small_prefilter
-CLBT,Cellebrite DI Ltd.,Technology,regular,too_small_prefilter
 ADX,"ADAMS DIVERSIFIED EQUITY FUND, INC.",Other,regular,no_us_gaap_xbrl
 UEC,URANIUM ENERGY CORP,Materials,regular,too_small_prefilter
 NEA,Nuveen AMT-Free Quality Municipal Income Fund,Other,regular,no_us_gaap_xbrl
 UTG,REAVES UTILITY INCOME FUND,Other,regular,no_us_gaap_xbrl
 SLDE,"Slide Insurance Holdings, Inc.",Financials,insurance,less_than_5_years_of_reports
-MNDY,monday.com Ltd.,Technology,regular,too_small_prefilter
 IHS,IHS Holding Ltd,Communication Services,regular,no_us_gaap_xbrl
 SLM,SLM Corp,Financials,financial_other,model_financial_other
 CLBK,"Columbia Financial, Inc./MD/",Financials,bank,less_than_5_years_of_reports
@@ -557,8 +508,6 @@ AB,ALLIANCEBERNSTEIN HOLDING L.P.,Financials,financial_other,model_financial_oth
 CLMT,"Calumet, Inc. /DE",Energy,regular,less_than_5_years_of_reports
 CSTM,CONSTELLIUM SE,Materials,regular,less_than_5_years_of_reports
 IDYA,"IDEAYA Biosciences, Inc.",Health Care,regular,too_small_prefilter
-DAC,Danaos Corp,Industrials,regular,too_small_prefilter
-WIX,Wix.com Ltd.,Technology,regular,too_small_prefilter
 TR,TOOTSIE ROLL INDUSTRIES INC,Consumer Staples,regular,no_share_count
 AMBP,Ardagh Metal Packaging S.A.,Materials,regular,no_us_gaap_xbrl
 BTE,BAYTEX ENERGY CORP.,Energy,regular,no_us_gaap_xbrl
@@ -568,23 +517,20 @@ CSQR,"Csquare, Inc.",Technology,regular,too_small_prefilter
 GDS,GDS Holdings Ltd,Technology,regular,too_small_prefilter
 EEFT,"EURONET WORLDWIDE, INC.",Financials,financial_other,model_financial_other
 FSM,FORTUNA MINING CORP.,Materials,regular,no_us_gaap_xbrl
-SDRL,SEADRILL Ltd,Energy,regular,less_than_5_years_of_reports
-HCM,HUTCHMED (China) Ltd,Health Care,regular,too_small_prefilter
 REPL,"Replimune Group, Inc.",Health Care,regular,too_small_prefilter
 KYIV,Kyivstar Group Ltd.,Communication Services,regular,no_us_gaap_xbrl
 ATHM,Autohome Inc.,Technology,regular,too_small_prefilter
 USAR,"USA Rare Earth, Inc.",Materials,regular,too_small_prefilter
 SA,SEABRIDGE GOLD INC,Materials,regular,too_small_prefilter
 AERO,"Grupo Aeromexico, S.A.B. de C.V.",Industrials,regular,no_us_gaap_xbrl
-NMM,Navios Maritime Partners L.P.,Industrials,regular,too_small_prefilter
 RNW,ReNew Energy Global plc,Utilities,regular,no_us_gaap_xbrl
 MH,"McGraw Hill, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
 APAM,Artisan Partners Asset Management Inc.,Financials,financial_other,model_financial_other
 LIFE,Ethos Technologies Inc.,Financials,regular,less_than_5_years_of_reports
 JPC,Nuveen Preferred & Income Opportunities Fund,Other,regular,too_small_prefilter
 LKFT,Lakefront Biotherapeutics NV,Health Care,regular,too_small_prefilter
-CHA,Chagee Holdings Ltd.,Consumer Discretionary,regular,too_small_prefilter
-LPL,"LG Display Co., Ltd.",Technology,regular,too_small_prefilter
+CHA,Chagee Holdings Ltd.,Consumer Discretionary,regular,less_than_5_years_of_reports
+LPL,"LG Display Co., Ltd.",Technology,regular,less_than_5_years_of_reports
 PRCH,"Porch Group, Inc.",Financials,insurance,too_small_prefilter
 BOH,BANK OF HAWAII CORP,Financials,bank,less_than_5_years_of_reports
 EFXT,Enerflex Ltd.,Industrials,regular,no_us_gaap_xbrl
@@ -618,7 +564,6 @@ PPTA,PERPETUA RESOURCES CORP.,Materials,regular,too_small_prefilter
 ATEX,Anterix Inc.,Communication Services,regular,too_small_prefilter
 ALMR,"Alamar Biosciences, Inc.",Technology,regular,too_small_prefilter
 ECPG,ENCORE CAPITAL GROUP INC,Financials,financial_other,model_financial_other
-PLGO,Pelagos Insurance Capital Ltd,Financials,insurance,too_small_prefilter
 PAGS,PagSeguro Digital Ltd.,Technology,regular,no_us_gaap_xbrl
 AGLT,"Agility Robotics, Inc.",Industrials,regular,too_small_prefilter
 EXK,ENDEAVOUR SILVER CORP,Materials,regular,no_us_gaap_xbrl
@@ -626,20 +571,17 @@ BUSE,FIRST BUSEY CORP /NV/,Financials,bank,less_than_5_years_of_reports
 UWMC,UWM Holdings Corp,Financials,financial_other,model_financial_other
 TOP,TOP Financial Group Ltd,Financials,financial_other,model_financial_other
 CLOV,"CLOVER HEALTH INVESTMENTS, CORP. /DE",Financials,insurance,too_small_prefilter
-KC,Kingsoft Cloud Holdings Ltd,Technology,regular,too_small_prefilter
 SSMR,Sunshine Silver Mining & Refining Co,Materials,regular,too_small_prefilter
 MFP,"Midera Food Processing, Inc.",Industrials,regular,too_small_prefilter
 TRVI,"Trevi Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 RVT,"ROYCE SMALL-CAP TRUST, INC.",Other,regular,no_us_gaap_xbrl
 BULL,Webull Corp,Financials,financial_other,model_financial_other
-NTB,Bank of N.T. Butterfield & Son Ltd,Financials,bank,too_small_prefilter
 BGSI,Boyd Group Services Inc.,Consumer Discretionary,regular,no_us_gaap_xbrl
 TRAX,"First Tracks Biotherapeutics, Inc.",Health Care,regular,too_small_prefilter
 NZF,Nuveen Municipal Credit Income Fund,Other,regular,no_us_gaap_xbrl
 INFQ,"Infleqtion, Inc.",Technology,regular,too_small_prefilter
 TV,"GRUPO TELEVISA, S.A.B.",Communication Services,regular,no_us_gaap_xbrl
 ALM,Almonty Industries Inc.,Materials,regular,no_us_gaap_xbrl
-DAO,"Youdao, Inc.",Consumer Discretionary,regular,too_small_prefilter
 GLOB,Globant S.A.,Technology,regular,no_us_gaap_xbrl
 CTRI,"Centuri Holdings, Inc.",Utilities,regular,less_than_5_years_of_reports
 FLOC,Flowco Holdings Inc.,Industrials,regular,less_than_5_years_of_reports
@@ -649,17 +591,14 @@ CDLR,Cadeler plc,Industrials,regular,no_us_gaap_xbrl
 EVT,Eaton Vance Tax-Advantaged Dividend Income Fund,Other,regular,no_us_gaap_xbrl
 PURR,Hyperliquid Strategies Inc,Financials,financial_other,model_financial_other
 EROC,"ERock, Inc.",Technology,regular,too_small_prefilter
-NESR,National Energy Services Reunited Corp.,Energy,regular,less_than_5_years_of_reports
 DRD,DRDGOLD LTD,Materials,regular,no_us_gaap_xbrl
-FORTY,FORMULA SYSTEMS (1985) LTD,Technology,regular,too_small_prefilter
 HTH,Hilltop Holdings Inc.,Financials,bank,less_than_5_years_of_reports
 NYAX,Nayax Ltd.,Technology,regular,no_us_gaap_xbrl
 TTAM,Titan America SA,Materials,regular,no_us_gaap_xbrl
-HSAI,Hesai Group,Industrials,regular,too_small_prefilter
+HSAI,Hesai Group,Industrials,regular,less_than_5_years_of_reports
 KRSA,"Korsana Biosciences, Inc.",Health Care,regular,too_small_prefilter
 RXRX,"RECURSION PHARMACEUTICALS, INC.",Health Care,regular,too_small_prefilter
 STUB,"StubHub Holdings, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
-RLX,RLX Technology Inc.,Consumer Staples,regular,too_small_prefilter
 GOF,GUGGENHEIM STRATEGIC OPPORTUNITIES FUND,Other,regular,too_small_prefilter
 KARO,Karooooo Ltd.,Technology,regular,no_us_gaap_xbrl
 CHRN,ChronoScale Holdings Corp,Industrials,regular,too_small_prefilter
@@ -690,12 +629,10 @@ RQI,COHEN & STEERS QUALITY INCOME REALTY FUND INC,Other,regular,too_small_prefil
 NN,NEXTNAV INC.,Technology,regular,too_small_prefilter
 DMRA,"Damora Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 BBAR,Banco BBVA Argentina S.A.,Financials,bank,no_us_gaap_xbrl
-RDWR,RADWARE LTD,Industrials,regular,too_small_prefilter
 STNE,StoneCo Ltd.,Technology,regular,too_small_prefilter
 GABC,"GERMAN AMERICAN BANCORP, INC.",Financials,bank,less_than_5_years_of_reports
 IQMX,IQM Quantum Computers Oyj,Technology,regular,no_us_gaap_xbrl
 PDO,PIMCO Dynamic Income Opportunities Fund,Other,regular,no_us_gaap_xbrl
-SFL,SFL Corp Ltd.,Industrials,regular,too_small_prefilter
 HAPN,"Happen, Inc.",Financials,financial_other,model_financial_other
 SVM,SILVERCORP METALS INC,Materials,regular,too_small_prefilter
 NUV,NUVEEN MUNICIPAL VALUE FUND INC,Other,regular,no_us_gaap_xbrl
@@ -715,14 +652,11 @@ GENB,"Generate Biomedicines, Inc.",Health Care,regular,too_small_prefilter
 VET,VERMILION ENERGY INC.,Energy,regular,too_small_prefilter
 TSLX,"Sixth Street Specialty Lending, Inc.",Other,regular,too_small_prefilter
 NAC,Nuveen California Quality Municipal Income Fund,Other,regular,too_small_prefilter
-CMRE,Costamare Inc.,Industrials,regular,too_small_prefilter
 KMTS,"KESTRA MEDICAL TECHNOLOGIES, LTD.",Health Care,regular,less_than_5_years_of_reports
 PAX,Patria Investments Ltd,Financials,financial_other,model_financial_other
 ETV,Eaton Vance Tax-Managed Buy-Write Opportunities Fund,Other,regular,no_us_gaap_xbrl
 LYNX,Lyntris Inc.,Technology,regular,too_small_prefilter
-BRSL,Brightstar Lottery PLC,Consumer Discretionary,regular,too_small_prefilter
 CSWC,CAPITAL SOUTHWEST CORP,Other,regular,too_small_prefilter
-GENI,Genius Sports Ltd,Consumer Discretionary,regular,too_small_prefilter
 BXDC,Blackstone Digital Infrastructure Trust Inc.,Real Estate,regular,too_small_prefilter
 WLTH,WEALTHFRONT CORP,Financials,financial_other,model_financial_other
 QURE,uniQure N.V.,Health Care,regular,too_small_prefilter
@@ -733,31 +667,24 @@ AEHR,AEHR TEST SYSTEMS,Technology,regular,too_small_prefilter
 MQY,"BLACKROCK MUNIYIELD QUALITY FUND, INC.",Other,regular,no_us_gaap_xbrl
 BDJ,BlackRock Enhanced Equity Dividend Trust,Other,regular,no_us_gaap_xbrl
 NTLA,"Intellia Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-GSL,"Global Ship Lease, Inc.",Industrials,regular,too_small_prefilter
 ANAB,"ANAPTYSBIO, INC",Health Care,regular,too_small_prefilter
-NAT,NORDIC AMERICAN TANKERS Ltd,Industrials,regular,too_small_prefilter
 AAPG,ASCENTAGE PHARMA GROUP INTERNATIONAL,Health Care,regular,no_us_gaap_xbrl
 AVLN,Avalyn Pharma Inc.,Health Care,regular,too_small_prefilter
 MESO,MESOBLAST LTD,Health Care,regular,too_small_prefilter
 PBT,"PBT Land & Minerals, Inc.",Financials,financial_other,model_financial_other
 WWB,WINDWARD BIO GROUP AG,Health Care,regular,no_us_gaap_xbrl
 EFC,Ellington Financial Inc.,Real Estate,regular,too_small_prefilter
-MLCO,Melco Resorts & Entertainment LTD,Consumer Discretionary,regular,too_small_prefilter
 HYT,"BLACKROCK CORPORATE HIGH YIELD FUND, INC.",Other,regular,too_small_prefilter
 NEXA,Nexa Resources S.A.,Materials,regular,no_us_gaap_xbrl
 LUXE,LuxExperience B.V.,Consumer Discretionary,regular,no_us_gaap_xbrl
-ARCO,Arcos Dorados Holdings Inc.,Consumer Discretionary,regular,too_small_prefilter
 RAPP,"Rapport Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 IMOS,CHIPMOS TECHNOLOGIES INC,Technology,regular,too_small_prefilter
 ETOR,eToro Group Ltd.,Financials,financial_other,model_financial_other
-TEN,TSAKOS ENERGY NAVIGATION LTD,Industrials,regular,too_small_prefilter
-BORR,Borr Drilling Ltd,Energy,regular,too_small_prefilter
 LMRI,"Lumexa Imaging Holdings, Inc.",Health Care,regular,too_small_prefilter
 ESBA,"Empire State Realty OP, L.P.",Real Estate,reit,no_share_count
 BTT,BlackRock Municipal 2030 Target Term Trust,Other,regular,no_us_gaap_xbrl
 LKFN,LAKELAND FINANCIAL CORP,Financials,bank,less_than_5_years_of_reports
 LBRX,LB PHARMACEUTICALS INC,Health Care,regular,too_small_prefilter
-RSKD,RISKIFIED LTD.,Industrials,regular,too_small_prefilter
 AADX,"Applied Aerospace & Defense, Inc.",Industrials,regular,too_small_prefilter
 XPRO,Expro Ltd,Energy,regular,too_small_prefilter
 FRMI,Fermi Inc.,Real Estate,reit,less_than_5_years_of_reports
@@ -779,7 +706,6 @@ XZO,"Exzeo Group, Inc.",Technology,regular,less_than_5_years_of_reports
 PONY,Pony AI Inc.,Technology,regular,too_small_prefilter
 RHLD,"Resolute Holdings Management, Inc.",Financials,financial_other,model_financial_other
 VOYG,"Voyager Technologies, Inc./TX",Consumer Discretionary,regular,less_than_5_years_of_reports
-HIMX,"Himax Technologies, Inc.",Technology,regular,too_small_prefilter
 JBIO,"Jade Biosciences, Inc.",Health Care,regular,too_small_prefilter
 INR,"INFINITY NATURAL RESOURCES, INC.",Energy,regular,less_than_5_years_of_reports
 ALVO,Alvotech,Health Care,regular,too_small_prefilter
@@ -798,16 +724,11 @@ SLN,Silence Therapeutics plc,Health Care,regular,too_small_prefilter
 SENEA,Seneca Foods Corp,Consumer Staples,regular,too_small_prefilter
 PGY,Pagaya Technologies Ltd.,Financials,financial_other,model_financial_other
 QUBT,Quantum Computing Inc.,Technology,regular,too_small_prefilter
-FLNG,Flex LNG Ltd.,Industrials,regular,too_small_prefilter
 PDS,PRECISION DRILLING Corp,Energy,regular,too_small_prefilter
-WB,WEIBO Corp,Technology,regular,too_small_prefilter
 TMC,TMC the metals Co Inc.,Materials,regular,too_small_prefilter
-TK,TEEKAY CORP LTD,Industrials,regular,too_small_prefilter
 ECAT,BlackRock ESG Capital Allocation Term Trust,Other,regular,no_us_gaap_xbrl
-CCEC,Capital Clean Energy Carriers Corp.,Industrials,regular,too_small_prefilter
 CLSK,"CLEANSPARK, INC.",Financials,financial_other,model_financial_other
 LIME,"Neutron Holdings, Inc.",Technology,regular,too_small_prefilter
-DOLE,Dole plc,Other,regular,less_than_5_years_of_reports
 FUN,Six Flags Entertainment Corporation/NEW,Consumer Discretionary,regular,less_than_5_years_of_reports
 MUC,"BLACKROCK MUNIHOLDINGS CALIFORNIA QUALITY FUND, INC.",Other,regular,no_us_gaap_xbrl
 CBIO,"CRESCENT BIOPHARMA, INC.",Health Care,regular,too_small_prefilter
@@ -862,9 +783,7 @@ AOD,abrdn Total Dynamic Dividend Fund,Other,regular,too_small_prefilter
 PRME,"Prime Medicine, Inc.",Health Care,regular,too_small_prefilter
 EOS,Eaton Vance Enhanced Equity Income Fund II,Other,regular,no_us_gaap_xbrl
 AIIR,AIR Global PLC,Consumer Staples,regular,no_us_gaap_xbrl
-IGIC,International General Insurance Holdings Ltd.,Financials,insurance,too_small_prefilter
 AFYA,Afya Ltd,Consumer Discretionary,regular,no_us_gaap_xbrl
-ITRN,Ituran Location & Control Ltd.,Industrials,regular,too_small_prefilter
 AKTS,"Aktis Oncology, Inc.",Health Care,regular,too_small_prefilter
 DJT,Trump Media & Technology Group Corp.,Technology,regular,too_small_prefilter
 ETW,Eaton Vance Tax-Managed Global Buy-Write Opportunities Fund,Other,regular,no_us_gaap_xbrl
@@ -907,10 +826,8 @@ LXRX,"LEXICON PHARMACEUTICALS, INC.",Health Care,regular,too_small_prefilter
 FSSL,FS Specialty Lending Fund,Other,regular,no_us_gaap_xbrl
 WINA,WINMARK CORP,Consumer Discretionary,regular,too_small_prefilter
 GLUE,"Monte Rosa Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-TUYA,Tuya Inc.,Technology,regular,too_small_prefilter
 BBN,BlackRock Taxable Municipal Bond Trust,Other,regular,no_us_gaap_xbrl
 SBR,SABINE ROYALTY TRUST,Financials,financial_other,model_financial_other
-YALA,Yalla Group Ltd,Technology,regular,too_small_prefilter
 CII,"BlackRock Enhanced Large Cap Core Fund, Inc.",Other,regular,no_us_gaap_xbrl
 CRF,CORNERSTONE TOTAL RETURN FUND INC,Other,regular,no_us_gaap_xbrl
 STK,"Columbia Seligman Premium Technology Growth Fund, Inc.",Other,regular,no_us_gaap_xbrl
@@ -958,8 +875,7 @@ OMDA,"Omada Health, Inc.",Health Care,regular,less_than_5_years_of_reports
 CPAC,CEMENTOS PACASMAYO SAA,Materials,regular,too_small_prefilter
 IVA,Inventiva S.A.,Health Care,regular,no_us_gaap_xbrl
 AVZO,"Avenzo Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-DDI,"DoubleDown Interactive Co., Ltd.",Technology,regular,too_small_prefilter
-HSHP,Himalaya Shipping Ltd.,Industrials,regular,too_small_prefilter
+HSHP,Himalaya Shipping Ltd.,Industrials,regular,less_than_5_years_of_reports
 KBDC,"Kayne Anderson BDC, Inc.",Other,regular,too_small_prefilter
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund,Other,regular,no_us_gaap_xbrl
 SCZM,Santacruz Silver Mining Ltd.,Materials,regular,no_us_gaap_xbrl
@@ -973,7 +889,6 @@ THQ,abrdn Healthcare Opportunities Fund,Other,regular,no_us_gaap_xbrl
 SANA,"Sana Biotechnology, Inc.",Health Care,regular,too_small_prefilter
 TIGR,UP Fintech Holding Ltd,Financials,financial_other,model_financial_other
 APC,ARKO Petroleum Corp.,Industrials,regular,too_small_prefilter
-ASC,Ardmore Shipping Corp,Industrials,regular,too_small_prefilter
 NANO,"Forge Nano Holdings, Inc.",Industrials,regular,too_small_prefilter
 PEO,"ADAMS NATURAL RESOURCES FUND, INC.",Other,regular,no_us_gaap_xbrl
 YSWY,"Yesway, Inc.",Consumer Staples,regular,too_small_prefilter
@@ -987,9 +902,7 @@ AIFU,AIFU Inc.,Financials,regular,too_small_prefilter
 PHK,PIMCO HIGH INCOME FUND,Other,regular,too_small_prefilter
 EOI,Eaton Vance Enhanced Equity Income Fund,Other,regular,no_us_gaap_xbrl
 VRTS,"VIRTUS INVESTMENT PARTNERS, INC.",Financials,financial_other,model_financial_other
-SMWB,SIMILARWEB LTD.,Technology,regular,too_small_prefilter
 CGBD,"Carlyle Secured Lending, Inc.",Other,regular,too_small_prefilter
-INMD,InMode Ltd.,Health Care,regular,too_small_prefilter
 SID,NATIONAL STEEL CO,Materials,regular,too_small_prefilter
 PXED,"Phoenix Education Partners, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
 KURA,"Kura Oncology, Inc.",Health Care,regular,too_small_prefilter
@@ -1048,12 +961,11 @@ ASGI,abrdn Global Infrastructure Income Fund,Other,regular,too_small_prefilter
 PFLT,PennantPark Floating Rate Capital Ltd.,Other,regular,too_small_prefilter
 ACNB,ACNB CORP,Financials,bank,less_than_5_years_of_reports
 ENTX,Entera Bio Ltd.,Health Care,regular,too_small_prefilter
-KRNT,Kornit Digital Ltd.,Industrials,regular,too_small_prefilter
 JMIA,Jumia Technologies AG,Consumer Discretionary,regular,too_small_prefilter
 NKX,NUVEEN CALIFORNIA AMT-FREE QUALITY MUNICIPAL INCOME FUND,Other,regular,too_small_prefilter
 TIPT,TIPTREE INC.,Financials,insurance,too_small_prefilter
 OIO,OIO Group,Utilities,regular,no_us_gaap_xbrl
-ODD,Oddity Tech Ltd,Consumer Staples,regular,too_small_prefilter
+ODD,Oddity Tech Ltd,Consumer Staples,regular,no_share_count
 BIT,BlackRock Multi-Sector Income Trust,Other,regular,too_small_prefilter
 MUA,"BLACKROCK MUNIASSETS FUND, INC.",Other,regular,no_us_gaap_xbrl
 WCCB,West Coast Community Bancorp,Financials,bank,less_than_5_years_of_reports
@@ -1065,8 +977,6 @@ DLY,DoubleLine Yield Opportunities Fund,Other,regular,too_small_prefilter
 NIE,Virtus Equity & Convertible Income Fund,Other,regular,no_us_gaap_xbrl
 EVAC,EQV Ventures Acquisition Corp. II,Financials,excluded,model_excluded
 ELRY,"Elroy Air, Inc.",Technology,regular,too_small_prefilter
-VNET,"VNET Group, Inc.",Technology,regular,too_small_prefilter
-DQ,DAQO NEW ENERGY CORP.,Technology,regular,too_small_prefilter
 MOBI,"Mobia Medical, Inc.",Health Care,regular,too_small_prefilter
 BCSS,Bain Capital GSS Investment Corp.,Financials,excluded,model_excluded
 VINP,Vinci Compass Investments Ltd.,Financials,financial_other,model_financial_other
@@ -1088,7 +998,6 @@ AII,"American Integrity Insurance Group, Inc.",Financials,insurance,less_than_5_
 CCD,Calamos Dynamic Convertible & Income Fund,Other,regular,too_small_prefilter
 GAU,Galiano Gold Inc.,Materials,regular,no_us_gaap_xbrl
 AVR,Anteris Technologies Global Corp.,Health Care,regular,too_small_prefilter
-CGNT,Cognyte Software Ltd.,Technology,regular,too_small_prefilter
 DC,Dakota Gold Corp.,Materials,regular,too_small_prefilter
 LAR,Lithium Argentina AG,Materials,regular,no_us_gaap_xbrl
 WDI,Western Asset Diversified Income Fund (WDI),Other,regular,no_us_gaap_xbrl
@@ -1108,11 +1017,10 @@ WRLD,WORLD ACCEPTANCE CORP,Financials,financial_other,model_financial_other
 IGR,CBRE GLOBAL REAL ESTATE INCOME FUND,Other,regular,no_us_gaap_xbrl
 NML,Neuberger Energy Infrastructure & Income Fund Inc.,Other,regular,no_us_gaap_xbrl
 UMAC,"Unusual Machines, Inc.",Technology,regular,too_small_prefilter
-MOMO,Hello Group Inc.,Technology,regular,too_small_prefilter
 EVO,Evotec SE,Health Care,regular,no_us_gaap_xbrl
 NCDL,Nuveen Churchill Direct Lending Corp.,Other,regular,too_small_prefilter
 ALMS,ALUMIS INC.,Health Care,regular,too_small_prefilter
-VTEX,VTEX,Technology,regular,too_small_prefilter
+VTEX,VTEX,Technology,regular,less_than_5_years_of_reports
 DSU,"BLACKROCK DEBT STRATEGIES FUND, INC.",Other,regular,no_us_gaap_xbrl
 ETRA,"Electra Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 OXLC,Oxford Lane Capital Corp.,Other,regular,no_us_gaap_xbrl
@@ -1122,7 +1030,6 @@ MTC,"MMTEC, INC.",Financials,financial_other,model_financial_other
 THW,abrdn World Healthcare Fund,Other,regular,too_small_prefilter
 YB,Yuanbao Inc.,Financials,regular,too_small_prefilter
 NEXN,Nexxen International Ltd.,Technology,regular,no_us_gaap_xbrl
-TATT,TAT TECHNOLOGIES LTD,Industrials,regular,too_small_prefilter
 PKE,PARK AEROSPACE CORP,Industrials,regular,too_small_prefilter
 KOPN,KOPIN CORP,Technology,regular,too_small_prefilter
 UHT,UNIVERSAL HEALTH REALTY INCOME TRUST,Real Estate,reit,too_small_prefilter
@@ -1194,10 +1101,8 @@ VKQ,Invesco Municipal Trust,Other,regular,no_us_gaap_xbrl
 VCV,Invesco California Value Municipal Income Trust,Other,regular,too_small_prefilter
 GCGR,General Catalyst Global Resilience Merger Corp.,Financials,excluded,model_excluded
 BCCQ,Bleichroeder Acquisition Corp. III,Consumer Discretionary,regular,too_small_prefilter
-ALLT,Allot Ltd.,Technology,regular,too_small_prefilter
 PROK,PROKIDNEY CORP.,Health Care,regular,too_small_prefilter
 OLP,ONE LIBERTY PROPERTIES INC,Real Estate,reit,too_small_prefilter
-HUYA,HUYA Inc.,Technology,regular,too_small_prefilter
 TECX,"Tectonic Therapeutic, Inc.",Health Care,regular,too_small_prefilter
 LWLG,"Lightwave Logic, Inc.",Materials,regular,too_small_prefilter
 BALY,Bally's Corp,Consumer Discretionary,regular,too_small_prefilter
@@ -1215,7 +1120,6 @@ WYFI,"WhiteFiber, Inc.",Financials,financial_other,model_financial_other
 AGCC,Agencia Comercial Spirits Ltd.,Industrials,regular,too_small_prefilter
 IQI,Invesco Quality Municipal Income Trust,Other,regular,no_us_gaap_xbrl
 ZOAR,Zoar Ltd,Health Care,regular,too_small_prefilter
-GOTU,Gaotu Techedu Inc.,Consumer Discretionary,regular,too_small_prefilter
 ITIC,INVESTORS TITLE CO,Financials,insurance,too_small_prefilter
 CTNM,"Contineum Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 LAC,LITHIUM AMERICAS CORP.,Materials,regular,too_small_prefilter
@@ -1223,18 +1127,16 @@ PCQ,PIMCO CALIFORNIA MUNICIPAL INCOME FUND,Other,regular,too_small_prefilter
 IACO,Idea Acquisition Corp.,Financials,excluded,model_excluded
 IEAG,Infinite Eagle Acquisition Corp.,Financials,excluded,model_excluded
 SPPP,SPROTT PHYSICAL PLATINUM & PALLADIUM TRUST,Financials,financial_other,model_financial_other
-SSYS,STRATASYS LTD.,Technology,regular,too_small_prefilter
 MESH,Meshflow Acquisition Corp,Financials,excluded,model_excluded
 DBCA,D. Boral Acquisition I Corp.,Financials,excluded,model_excluded
 AVTX,"Avalo Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 YDES,YD Bio Ltd,Health Care,regular,too_small_prefilter
-CMDB,Costamare Bulkers Holdings Ltd,Industrials,regular,too_small_prefilter
+CMDB,Costamare Bulkers Holdings Ltd,Industrials,regular,less_than_5_years_of_reports
 FPI,Farmland Partners Inc.,Real Estate,reit,too_small_prefilter
 PBAM,"Private Bancorp of America, Inc.",Financials,bank,less_than_5_years_of_reports
 XRPN,Evernorth Holdings Inc.,Financials,financial_other,model_financial_other
 MNTN,"MNTN, Inc.",Industrials,regular,less_than_5_years_of_reports
 KRAQ,KRAKacquisition Corp,Financials,excluded,model_excluded
-ESEA,EUROSEAS LTD.,Industrials,regular,too_small_prefilter
 VVR,Invesco Senior Income Trust,Other,regular,no_us_gaap_xbrl
 BLW,BLACKROCK Ltd DURATION INCOME TRUST,Other,regular,no_us_gaap_xbrl
 BGR,BlackRock Energy & Resources Trust,Other,regular,no_us_gaap_xbrl
@@ -1280,7 +1182,6 @@ CLBR,Colombier Acquisition Corp. III,Financials,excluded,model_excluded
 RLMD,"RELMADA THERAPEUTICS, INC.",Health Care,regular,too_small_prefilter
 KIO,KKR Income Opportunities Fund,Other,regular,no_us_gaap_xbrl
 FCBM,"First Carolina Financial Services, Inc.",Financials,bank,less_than_5_years_of_reports
-IQ,"iQIYI, Inc.",Communication Services,regular,too_small_prefilter
 TACO,Berto Acquisition Corp.,Industrials,regular,too_small_prefilter
 BWAY,Brainsway Ltd.,Health Care,regular,too_small_prefilter
 NPFD,Nuveen Variable Rate Preferred & Income Fund,Other,regular,no_us_gaap_xbrl
@@ -1288,7 +1189,6 @@ ZKP,Lafayette Digital Acquisition Corp. I,Financials,excluded,model_excluded
 ELVR,Elevra Lithium Ltd,Materials,regular,no_us_gaap_xbrl
 RDAG,Republic Digital Acquisition Co,Financials,excluded,model_excluded
 WENN,WEN Acquisition Corp,Financials,excluded,model_excluded
-GILT,GILAT SATELLITE NETWORKS LTD,Technology,regular,too_small_prefilter
 GUAC,Berto Acquisition Corp. II,Financials,excluded,model_excluded
 BTGO,"BITGO HOLDINGS, INC.",Financials,financial_other,model_financial_other
 PSNY,Polestar Automotive Holding UK PLC,Consumer Discretionary,regular,no_us_gaap_xbrl
@@ -1318,7 +1218,6 @@ ARQQ,Arqit Quantum Inc.,Technology,regular,no_us_gaap_xbrl
 FCRS,FutureCrest Acquisition Corp.,Financials,excluded,model_excluded
 FDMM,Freedom Metals Acquisition Corp.,Financials,excluded,model_excluded
 AVBH,"Avidbank Holdings, Inc.",Financials,bank,less_than_5_years_of_reports
-PERI,Perion Network Ltd.,Technology,regular,too_small_prefilter
 GBC,GEORGIA BANKING CO INC,Financials,bank,less_than_5_years_of_reports
 GIX,GigCapital9 Corp.,Financials,excluded,model_excluded
 SLDP,"Solid Power, Inc.",Technology,regular,too_small_prefilter
@@ -1334,12 +1233,9 @@ EVMN,"Evommune, Inc.",Health Care,regular,too_small_prefilter
 HPS,JOHN HANCOCK PREFERRED INCOME FUND III,Other,regular,no_us_gaap_xbrl
 CMCL,Caledonia Mining Corp Plc,Materials,regular,no_us_gaap_xbrl
 BTQ,BTQ Technologies Corp.,Technology,regular,no_us_gaap_xbrl
-ECX,ECARX Holdings Inc.,Technology,regular,too_small_prefilter
-SHIP,Seanergy Maritime Holdings Corp.,Industrials,regular,too_small_prefilter
+ECX,ECARX Holdings Inc.,Technology,regular,less_than_5_years_of_reports
 ZKH,ZKH Group Ltd,Consumer Discretionary,regular,too_small_prefilter
 EVN,Eaton Vance Municipal Income Trust,Other,regular,no_us_gaap_xbrl
-DDL,Dingdong (Cayman) Ltd,Consumer Discretionary,regular,too_small_prefilter
-WDH,Waterdrop Inc.,Financials,regular,too_small_prefilter
 HVT,HAVERTY FURNITURE COMPANIES INC,Consumer Discretionary,regular,no_share_count
 BLSM,"BlossomHill Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 CTGO,Contango Silver & Gold Inc.,Materials,regular,too_small_prefilter
@@ -1362,7 +1258,6 @@ BDCI,BTC Development Corp.,Financials,excluded,model_excluded
 IA,INNOVATIVE SOLUTIONS & SUPPORT INC,Technology,regular,too_small_prefilter
 SATL,Satellogic Inc.,Technology,regular,too_small_prefilter
 QSPC,"Quantum Space, Inc.",Consumer Discretionary,regular,no_us_gaap_xbrl
-AFRI,Forafric Global PLC,Consumer Staples,regular,too_small_prefilter
 MPLT,"MapLight Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 SBXE,SilverBox Corp V,Financials,excluded,model_excluded
 ABTC,American Bitcoin Corp.,Financials,financial_other,model_financial_other
@@ -1377,14 +1272,11 @@ QTTB,Q32 Bio Inc.,Health Care,regular,too_small_prefilter
 FRPH,"FRP HOLDINGS, INC.",Real Estate,regular,too_small_prefilter
 CDRO,"Codere Online Luxembourg, S.A.",Consumer Discretionary,regular,no_us_gaap_xbrl
 MIY,"BLACKROCK MUNIYIELD MICHIGAN QUALITY FUND, INC.",Other,regular,no_us_gaap_xbrl
-SOHU,Sohu.com Ltd,Technology,regular,too_small_prefilter
 LVWR,"LiveWire Group, Inc.",Consumer Discretionary,regular,too_small_prefilter
 EAD,ALLSPRING INCOME OPPORTUNITIES FUND,Other,regular,no_us_gaap_xbrl
-KNOP,KNOT Offshore Partners LP,Industrials,regular,too_small_prefilter
 MTLS,MATERIALISE NV,Technology,regular,no_us_gaap_xbrl
 AACI,Armada Acquisition Corp. III,Financials,excluded,model_excluded
 DSAC,Daedalus Special Acquisition Corp.,Financials,excluded,model_excluded
-JKS,Jinko Holdings Ltd,Technology,regular,too_small_prefilter
 BSRT,BSR Real Estate Investment Trust,Real Estate,reit,no_us_gaap_xbrl
 TCPC,BlackRock TCP Capital Corp.,Other,regular,too_small_prefilter
 CAII,Collective Acquisition Corp. II,Financials,excluded,model_excluded
@@ -1427,7 +1319,6 @@ FDGX,First Digital Acquisition Corp Ltd.,Financials,excluded,model_excluded
 CEPV,"Cantor Equity Partners V, Inc.",Financials,excluded,model_excluded
 LZM,Lifezone Metals Ltd,Materials,regular,no_us_gaap_xbrl
 ZTR,Virtus Total Return Fund Inc.,Other,regular,no_us_gaap_xbrl
-DSX,DIANA SHIPPING INC.,Industrials,regular,too_small_prefilter
 PMTR,Perimeter Acquisition Corp. I,Financials,excluded,model_excluded
 JACS,Jackson Acquisition Co II,Financials,excluded,model_excluded
 IACQ,Irenic Acquisition Corp.,Financials,excluded,model_excluded
@@ -1546,12 +1437,10 @@ MLP,MAUI LAND & PINEAPPLE CO INC,Real Estate,regular,too_small_prefilter
 XSLL,Xsolla SPAC 1,Financials,excluded,model_excluded
 MTAK,Market Technology Acquisition Corp,Financials,excluded,model_excluded
 ISNR,Snow Rothschild Acquisition Corp.,Financials,excluded,model_excluded
-API,"Agora, Inc.",Technology,regular,too_small_prefilter
 RFMZ,"RiverNorth Flexible Municipal Income Fund II, Inc.",Other,regular,no_us_gaap_xbrl
 SSII,"SS Innovations International, Inc.",Health Care,regular,too_small_prefilter
 CEPO,"Cantor Equity Partners I, Inc.",Financials,excluded,model_excluded
 ALCO,"ALICO, INC.",Real Estate,regular,too_small_prefilter
-FVRR,Fiverr International Ltd.,Industrials,regular,too_small_prefilter
 INO,"INOVIO PHARMACEUTICALS, INC.",Health Care,regular,too_small_prefilter
 PSBD,Palmer Square Capital BDC Inc.,Other,regular,too_small_prefilter
 MUZE,Muzero Acquisition Corp,Financials,excluded,model_excluded
@@ -1582,7 +1471,6 @@ NMG,Nouveau Monde Graphite Inc.,Materials,regular,no_us_gaap_xbrl
 XTER,Xterax Corp II,Financials,excluded,model_excluded
 TRX,TRX GOLD Corp,Materials,regular,too_small_prefilter
 BRAI,Braiin Ltd,Technology,regular,no_us_gaap_xbrl
-GASS,StealthGas Inc.,Industrials,regular,too_small_prefilter
 NCA,NUVEEN CALIFORNIA MUNICIPAL INCOME FUND,Other,regular,no_us_gaap_xbrl
 DMAA,Drugs Made In America Acquisition Corp.,Financials,excluded,model_excluded
 JOF,JAPAN SMALLER CAPITALIZATION FUND INC,Other,regular,too_small_prefilter
@@ -1635,7 +1523,6 @@ RMM,"RiverNorth Managed Duration Municipal Income Fund, Inc.",Other,regular,no_u
 RLTY,Cohen & Steers Real Estate Opportunities & Income Fund,Other,regular,too_small_prefilter
 CPZ,Calamos Long/Short Equity & Dynamic Income Trust,Other,regular,too_small_prefilter
 IGAC,Invest Green Acquisition Corp,Financials,excluded,model_excluded
-AUTL,Autolus Therapeutics plc,Health Care,regular,less_than_5_years_of_reports
 DAAQ,Digital Asset Acquisition Corp.,Financials,bank,too_small_prefilter
 XFLT,XAI Floating Rate & Alternative Income Trust,Other,regular,too_small_prefilter
 TDWD,Tailwind 2.0 Acquisition Corp.,Financials,excluded,model_excluded
@@ -1651,8 +1538,6 @@ TRDA,"Entrada Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 LATA,Galata Acquisition Corp. II,Financials,excluded,model_excluded
 BIII,Black Spade Acquisition III Co,Communication Services,regular,too_small_prefilter
 MAGH,Magnitude International Ltd,Industrials,regular,no_us_gaap_xbrl
-CSIQ,Canadian Solar Inc.,Technology,regular,too_small_prefilter
-ZH,Zhihu Inc.,Industrials,regular,too_small_prefilter
 DYOR,Insight Digital Partners II,Financials,excluded,model_excluded
 SUMA,SUMA Acquisition Corp,Financials,excluded,model_excluded
 FBLA,"FB Bancorp, Inc. /MD/",Financials,bank,less_than_5_years_of_reports
@@ -1674,7 +1559,6 @@ BRT,BRT Apartments Corp.,Real Estate,reit,too_small_prefilter
 ENRD,Einride AB,Technology,regular,no_us_gaap_xbrl
 SVCC,Stellar V Capital Corp. (Cayman Islands),Financials,excluded,model_excluded
 ADCT,ADC Therapeutics SA,Health Care,regular,too_small_prefilter
-MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,Consumer Discretionary,regular,too_small_prefilter
 QSI,Quantum-Si Inc,Technology,regular,too_small_prefilter
 MRCO,Mercator Acquisition Corp.,Financials,excluded,model_excluded
 CLPT,"ClearPoint Neuro, Inc.",Health Care,regular,too_small_prefilter
@@ -1705,7 +1589,6 @@ KF,KOREA FUND INC,Other,regular,no_us_gaap_xbrl
 MMT,ABERDEEN MULTI-MARKET INCOME FUND,Other,regular,no_us_gaap_xbrl
 GSHR,Gesher Acquisition Corp. II,Financials,excluded,model_excluded
 BCYC,BICYCLE THERAPEUTICS PLC,Health Care,regular,too_small_prefilter
-YSG,Yatsen Holding Ltd,Consumer Staples,regular,too_small_prefilter
 CGEN,COMPUGEN LTD,Health Care,regular,too_small_prefilter
 PALI,"PALISADE BIO, INC.",Health Care,regular,too_small_prefilter
 REFI,"Chicago Atlantic Real Estate Finance, Inc.",Real Estate,reit,too_small_prefilter
@@ -1713,7 +1596,6 @@ AESP,Aeon Acquisition I Corp.,Financials,excluded,model_excluded
 EGHA,EGH Acquisition Corp.,Financials,excluded,model_excluded
 ACOG,Alpha Cognition Inc.,Health Care,regular,too_small_prefilter
 BETR,Better Home & Finance Holding Co,Financials,financial_other,model_financial_other
-AUDC,AUDIOCODES LTD,Technology,regular,too_small_prefilter
 TTRX,Turn Therapeutics Inc.,Health Care,regular,too_small_prefilter
 NNDM,Nano Dimension Ltd.,Technology,regular,less_than_5_years_of_reports
 DGXX,Digi Power X Inc.,Financials,financial_other,model_financial_other
@@ -1740,14 +1622,11 @@ MDWD,MediWound Ltd.,Health Care,regular,no_us_gaap_xbrl
 ASYS,AMTECH SYSTEMS INC,Industrials,regular,too_small_prefilter
 CNCK,Coincheck Group N.V.,Financials,financial_other,model_financial_other
 WLII,Willow Lane Acquisition Corp. II,Financials,excluded,model_excluded
-CRNT,CERAGON NETWORKS LTD,Technology,regular,too_small_prefilter
 ARTV,"Artiva Biotherapeutics, Inc.",Health Care,regular,too_small_prefilter
 KTWO,K2 Capital Acquisition Corp,Financials,excluded,model_excluded
-NEGG,"Newegg Commerce, Inc.",Consumer Discretionary,regular,too_small_prefilter
 BEBE,TGE Value Creative Solutions Corp,Financials,excluded,model_excluded
 FIGX,FIGX Capital Acquisition Corp.,Financials,excluded,model_excluded
 MFM,ABERDEEN MUNICIPAL INCOME FUND,Other,regular,no_us_gaap_xbrl
-SY,So-Young International Inc.,Technology,regular,too_small_prefilter
 ALTI,"AlTi Global, Inc.",Financials,financial_other,model_financial_other
 SABA,Saba Capital Income & Opportunities Fund II,Other,regular,no_us_gaap_xbrl
 APMC,AmperCap Acquisition Co,Financials,excluded,model_excluded
@@ -1759,7 +1638,7 @@ UTMD,UTAH MEDICAL PRODUCTS INC,Health Care,regular,too_small_prefilter
 LFAC,Leapfrog Acquisition Corp,Financials,excluded,model_excluded
 ETSS,Energy Transition Special Opportunities,Financials,excluded,model_excluded
 BXBL,BOXABL Inc.,Industrials,regular,too_small_prefilter
-GCL,GCL Global Holdings Ltd,Technology,regular,too_small_prefilter
+GCL,GCL Global Holdings Ltd,Technology,regular,less_than_5_years_of_reports
 GWRS,"Global Water Resources, Inc.",Utilities,regular,too_small_prefilter
 RNAC,"Cartesian Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 MIAC,Meridian3 Industrials Acquisition Corp,Financials,excluded,model_excluded
@@ -1776,7 +1655,6 @@ LEDR,Leader's Advantage Acquisition Corp.,Financials,excluded,model_excluded
 KXIN,Kaixin Holdings,Consumer Discretionary,regular,too_small_prefilter
 HITI,High Tide Inc.,Consumer Discretionary,regular,no_us_gaap_xbrl
 BTBT,"Bit Digital, Inc",Financials,financial_other,model_financial_other
-XNET,Xunlei Ltd,Technology,regular,too_small_prefilter
 LIEN,"Chicago Atlantic BDC, Inc.",Other,regular,too_small_prefilter
 PRE,Prenetics Global Ltd,Health Care,regular,no_us_gaap_xbrl
 FINW,Finwise Bancorp,Financials,bank,too_small_prefilter
@@ -1784,7 +1662,6 @@ XPOF,"Xponential Fitness, Inc.",Consumer Discretionary,regular,too_small_prefilt
 BID,Tribeca Strategic Acquisition Corp.,Financials,excluded,model_excluded
 RNTZ,Rantizo,Industrials,regular,too_small_prefilter
 TARA,"Protara Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-GLAS,Glass House Brands Inc.,Health Care,regular,too_small_prefilter
 GIBO,GIBO HOLDINGS Ltd,Technology,regular,too_small_prefilter
 AMRO,Amaero Inc.,Materials,regular,too_small_prefilter
 BRBI,BRBI BR Partners S.A.,Financials,financial_other,model_financial_other
@@ -1802,13 +1679,11 @@ AEHL,Antelope Enterprise Holdings Ltd,Communication Services,regular,too_small_p
 INBK,First Internet Bancorp,Financials,bank,less_than_5_years_of_reports
 DMB,"BNY Mellon Municipal Bond Infrastructure Fund, Inc.",Other,regular,no_us_gaap_xbrl
 XYF,X Financial,Financials,financial_other,model_financial_other
-UXIN,Uxin Ltd,Industrials,regular,too_small_prefilter
 SPCE,"Virgin Galactic Holdings, Inc",Industrials,regular,too_small_prefilter
 ECBK,"ECB Bancorp, Inc. /MD/",Financials,bank,less_than_5_years_of_reports
 ARCL,ARC Group Acquisition I Corp.,Financials,financial_other,model_financial_other
 KFII,K&F GROWTH ACQUISITION CORP. II,Financials,excluded,model_excluded
 NPV,NUVEEN VIRGINIA QUALITY MUNICIPAL INCOME FUND,Other,regular,no_us_gaap_xbrl
-BZUN,Baozun Inc.,Consumer Discretionary,regular,too_small_prefilter
 SUPX,SuperX AI Technology Ltd,Industrials,regular,too_small_prefilter
 MINE,MAYFAIR GOLD CORP.,Materials,regular,no_us_gaap_xbrl
 CHEC,Chenghe Acquisition III Co.,Financials,excluded,model_excluded
@@ -1816,7 +1691,6 @@ PAAC,Proem Acquisition Corp. I,Financials,excluded,model_excluded
 STRO,"SUTRO BIOPHARMA, INC.",Health Care,regular,too_small_prefilter
 EPRX,EUPRAXIA PHARMACEUTICALS INC.,Health Care,regular,too_small_prefilter
 BWIV,Blue Water Acquisition Corp. IV,Financials,excluded,model_excluded
-IMPP,Imperial Petroleum Inc./Marshall Islands,Industrials,regular,too_small_prefilter
 WHWK,"Whitehawk Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 ABEO,ABEONA THERAPEUTICS INC.,Health Care,regular,too_small_prefilter
 NPWR,Net Power Inc.,Technology,regular,too_small_prefilter
@@ -1939,16 +1813,14 @@ UAC,United Acquisition Corp. I,Financials,excluded,model_excluded
 AIBZ,Bitzero Holdings Inc.,Financials,financial_other,model_financial_other
 SCPQ,Social Commerce Partners Corp,Financials,excluded,model_excluded
 FTHA,Forefront Tech Holdings Acquisition Corp,Financials,excluded,model_excluded
-PSFE,Paysafe Ltd,Industrials,regular,too_small_prefilter
 XFLH,XFLH Capital Corp,Financials,excluded,model_excluded
 TLAC,Three Lions Acquisition Corp.,Financials,excluded,model_excluded
 NSLR,Neostellar Capital Corp.,Other,regular,too_small_prefilter
 MXCT,"MAXCYTE, INC.",Industrials,regular,too_small_prefilter
-TOYO,"TOYO Co., Ltd",Technology,regular,too_small_prefilter
+TOYO,"TOYO Co., Ltd",Technology,regular,less_than_5_years_of_reports
 OPRX,OptimizeRx Corp,Industrials,regular,too_small_prefilter
 EDF,Virtus Stone Harbor Emerging Markets Income Fund,Other,regular,no_us_gaap_xbrl
 NAZ,NUVEEN ARIZONA QUALITY MUNICIPAL INCOME FUND,Other,regular,no_us_gaap_xbrl
-ABLV,Able View Global Inc.,Consumer Discretionary,regular,too_small_prefilter
 SPMC,"Sound Point Meridian Capital, Inc.",Other,regular,no_us_gaap_xbrl
 BMN,BlackRock 2037 Municipal Target Term Trust,Other,regular,no_us_gaap_xbrl
 IMUX,"IMMUNIC, INC.",Health Care,regular,too_small_prefilter
@@ -1967,7 +1839,6 @@ MHF,WESTERN ASSET MUNICIPAL HIGH INCOME FUND INC.,Other,regular,no_us_gaap_xbrl
 ALF,Centurion Acquisition Corp.,Financials,excluded,model_excluded
 TVA,Texas Ventures Acquisition III Corp,Financials,excluded,model_excluded
 SOC,Sable Offshore Corp.,Energy,regular,less_than_5_years_of_reports
-LOT,Lotus Technology Inc.,Consumer Discretionary,regular,too_small_prefilter
 SPRB,"SPRUCE BIOSCIENCES, INC.",Health Care,regular,too_small_prefilter
 TONX,TON Strategy Co,Financials,financial_other,model_financial_other
 NEN,NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP,Real Estate,regular,too_small_prefilter
@@ -1985,7 +1856,7 @@ FOCL,EDAP TMS SA,Health Care,regular,too_small_prefilter
 SION,"Sionna Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 NERV,"Minerva Neurosciences, Inc.",Health Care,regular,too_small_prefilter
 MOVE,"Corvex, Inc.",Technology,regular,too_small_prefilter
-CAAS,"China Automotive Systems, Inc.",Consumer Discretionary,regular,too_small_prefilter
+CAAS,"China Automotive Systems, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
 SLSN,"SOLESENCE, INC.",Consumer Staples,regular,too_small_prefilter
 BBCI,Bradbury Capital Inc.,Industrials,regular,no_us_gaap_xbrl
 SHMD,SCHMID Group N.V.,Industrials,regular,no_us_gaap_xbrl
@@ -2051,13 +1922,12 @@ IAF,"ABRDN AUSTRALIA EQUITY FUND, INC.",Other,regular,no_us_gaap_xbrl
 BCV,BANCROFT FUND LTD,Other,regular,no_us_gaap_xbrl
 ANVS,"Annovis Bio, Inc.",Health Care,regular,too_small_prefilter
 LGCY,Legacy Education Inc.,Consumer Discretionary,regular,too_small_prefilter
-FLX,BingEx Ltd,Industrials,regular,too_small_prefilter
+FLX,BingEx Ltd,Industrials,regular,less_than_5_years_of_reports
 CRDL,Cardiol Therapeutics Inc.,Health Care,regular,no_us_gaap_xbrl
 MCN,XAI Madison Equity Premium Income Fund,Other,regular,too_small_prefilter
 RSSS,"Research Solutions, Inc.",Industrials,regular,too_small_prefilter
 SEER,"Seer, Inc.",Technology,regular,too_small_prefilter
 RNAQ,Rainier Acquisition Corp,Financials,excluded,model_excluded
-NIU,Niu Technologies,Consumer Discretionary,regular,too_small_prefilter
 FEAM,"5E Advanced Materials, Inc.",Materials,regular,too_small_prefilter
 QSEA,Quartzsea Acquisition Corp,Financials,excluded,model_excluded
 XGN,EXAGEN INC.,Health Care,regular,too_small_prefilter
@@ -2088,7 +1958,7 @@ HGLB,HIGHLAND GLOBAL ALLOCATION FUND,Other,regular,no_us_gaap_xbrl
 RACD,Research Alliance Corp IV,Financials,excluded,model_excluded
 ZSQR,Z Squared Inc.,Financials,financial_other,model_financial_other
 DSC,DSC Holdings Ltd.,Technology,regular,no_us_gaap_xbrl
-MWC,"Micware Co., Ltd.",Technology,regular,too_small_prefilter
+MWC,"Micware Co., Ltd.",Technology,regular,less_than_5_years_of_reports
 TRAK,"ReposiTrak, Inc.",Technology,regular,too_small_prefilter
 RGT,"ROYCE GLOBAL TRUST, INC.",Other,regular,no_us_gaap_xbrl
 ADAG,Adagene Inc.,Health Care,regular,too_small_prefilter
@@ -2104,10 +1974,9 @@ BNAI,Brand Engagement Network Inc.,Technology,regular,too_small_prefilter
 NLOP,Net Lease Office Properties,Real Estate,reit,too_small_prefilter
 GOW,GOWell Energy Technology,Industrials,regular,no_us_gaap_xbrl
 FLSC,Frazier Life Sciences Acquisition Corp. II,Financials,excluded,model_excluded
-WYHG,Wing Yip Food Holdings Group Ltd,Consumer Staples,regular,too_small_prefilter
+WYHG,Wing Yip Food Holdings Group Ltd,Consumer Staples,regular,less_than_5_years_of_reports
 QXL,QUANTUM X LABS INC.,Technology,regular,too_small_prefilter
 AMAN,Amanat Acquisition Corp.,Financials,excluded,model_excluded
-DOYU,DouYu International Holdings Ltd,Technology,regular,too_small_prefilter
 BGM,BGM Group Ltd.,Health Care,regular,too_small_prefilter
 SBI,WESTERN ASSET INTERMEDIATE MUNI FUND INC.,Other,regular,no_us_gaap_xbrl
 PCF,HIGH INCOME SECURITIES FUND,Other,regular,no_us_gaap_xbrl
@@ -2127,7 +1996,7 @@ ORIQ,Origin Investment Corp I,Financials,excluded,model_excluded
 GRO,Brazil Potash Corp.,Materials,regular,no_us_gaap_xbrl
 EARN,Ellington Credit Co,Real Estate,reit,too_small_prefilter
 PMVP,"PMV Pharmaceuticals, Inc.",Health Care,regular,too_small_prefilter
-GHG,GreenTree Hospitality Group Ltd.,Consumer Discretionary,regular,too_small_prefilter
+GHG,GreenTree Hospitality Group Ltd.,Consumer Discretionary,regular,no_share_count
 HOVR,New Horizon Aircraft Ltd.,Industrials,regular,too_small_prefilter
 LUD,Luda Technology Group Ltd,Materials,regular,too_small_prefilter
 CODA,"Coda Octopus Group, Inc.",Technology,regular,too_small_prefilter
@@ -2162,7 +2031,7 @@ PGP,PIMCO Global StocksPLUS & Income Fund,Other,regular,too_small_prefilter
 CEPL,"Capstone Energy Plus, Inc.",Industrials,regular,too_small_prefilter
 NICM,NICOLA MINING INC.,Materials,regular,no_us_gaap_xbrl
 JLS,Nuveen Mortgage & Income Fund/MA/,Other,regular,no_us_gaap_xbrl
-HTLM,HomesToLife Ltd,Consumer Discretionary,regular,too_small_prefilter
+HTLM,HomesToLife Ltd,Consumer Discretionary,regular,less_than_5_years_of_reports
 MDRN,Modern Mining Technology Corp.,Utilities,regular,no_us_gaap_xbrl
 EVF,Eaton Vance Senior Income Trust,Other,regular,no_us_gaap_xbrl
 MGF,ABERDEEN GOVERNMENT MARKETS INCOME FUND,Other,regular,no_us_gaap_xbrl
@@ -2197,7 +2066,6 @@ MGN,Megan Holdings Ltd.,Other,regular,too_small_prefilter
 PAL,"Proficient Auto Logistics, Inc",Industrials,regular,too_small_prefilter
 CATX,"Perspective Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 EJH,E-Home Household Service Holdings Ltd,Other,regular,too_small_prefilter
-VIOT,"Viomi Technology Co., Ltd",Technology,regular,too_small_prefilter
 BUDA,"BUDA JUICE, INC.",Consumer Staples,regular,too_small_prefilter
 ZKIN,"ZK International Group Co., Ltd.",Materials,regular,too_small_prefilter
 HERE,Here Group Ltd,Consumer Discretionary,regular,too_small_prefilter
@@ -2328,7 +2196,6 @@ CRDF,"Cardiff Oncology, Inc.",Health Care,regular,too_small_prefilter
 CVU,CPI AEROSTRUCTURES INC,Industrials,regular,too_small_prefilter
 NORD,Nordicus Partners Corp,Health Care,regular,too_small_prefilter
 AISP,"Airship AI Holdings, Inc.",Technology,regular,too_small_prefilter
-YIBO,Planet Image International Ltd,Technology,regular,too_small_prefilter
 ICG,Intchains Group Ltd,Technology,regular,too_small_prefilter
 MB,MASTERBEEF GROUP,Consumer Discretionary,regular,no_us_gaap_xbrl
 QTEX,QTREX Quantum Ltd.,Health Care,regular,too_small_prefilter
@@ -2343,7 +2210,7 @@ PCLA,PicoCELA Inc.,Technology,regular,too_small_prefilter
 TZOO,TRAVELZOO,Industrials,regular,too_small_prefilter
 CHAR,Charlton Aria Acquisition Corp,Financials,excluded,model_excluded
 GRAN,Grande Group Ltd/HK,Financials,financial_other,model_financial_other
-GMHS,Gamehaus Holdings Inc.,Technology,regular,too_small_prefilter
+GMHS,Gamehaus Holdings Inc.,Technology,regular,less_than_5_years_of_reports
 NRT,NORTH EUROPEAN OIL ROYALTY TRUST,Financials,financial_other,model_financial_other
 FTLF,"FITLIFE BRANDS, INC.",Health Care,regular,too_small_prefilter
 POM,POMDOCTOR Ltd,Consumer Discretionary,regular,too_small_prefilter
@@ -2357,7 +2224,6 @@ GMM,Global Mofy AI Ltd,Technology,regular,too_small_prefilter
 PGAC,PANTAGES CAPITAL ACQUISITION Corp,Financials,excluded,model_excluded
 WQEY,WISeQey Corp.,Technology,regular,too_small_prefilter
 CAN,Canaan Inc.,Financials,financial_other,model_financial_other
-CMCM,Cheetah Mobile Inc.,Technology,regular,too_small_prefilter
 CLNN,Clene Inc.,Health Care,regular,too_small_prefilter
 CRBP,"Corbus Pharmaceuticals Holdings, Inc.",Health Care,regular,too_small_prefilter
 KZIA,KAZIA THERAPEUTICS LTD,Health Care,regular,no_us_gaap_xbrl
@@ -2376,7 +2242,6 @@ COCH,"Envoy Medical, Inc.",Health Care,regular,too_small_prefilter
 NVX,NOVONIX Ltd,Technology,regular,too_small_prefilter
 PODC,"PodcastOne, Inc.",Technology,regular,too_small_prefilter
 EMPD,Empery Digital Inc.,Financials,financial_other,model_financial_other
-IH,iHuman Inc.,Consumer Discretionary,regular,too_small_prefilter
 SAIQ,WISeSat.Space Holdings Corp.,Communication Services,regular,no_us_gaap_xbrl
 IBAC,IB Acquisition Corp.,Industrials,regular,too_small_prefilter
 NAKA,Nakamoto Inc.,Financials,financial_other,model_financial_other
@@ -2384,7 +2249,6 @@ LNSR,"LENSAR, Inc.",Health Care,regular,too_small_prefilter
 INKT,"MiNK Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 DGNX,Diginex Ltd,Technology,regular,no_us_gaap_xbrl
 IBIO,"iBio, Inc.",Health Care,regular,too_small_prefilter
-LITB,"LightInTheBox Holding Co., Ltd.",Consumer Discretionary,regular,too_small_prefilter
 JMM,Nuveen Multi-Market Income Fund,Other,regular,no_us_gaap_xbrl
 TCBS,"Texas Community Bancshares, Inc.",Financials,bank,too_small_prefilter
 INVE,"INVE Technologies, Inc.",Technology,regular,too_small_prefilter
@@ -2394,7 +2258,6 @@ USIO,"Usio, Inc.",Financials,financial_other,model_financial_other
 SRFM,SURF AIR MOBILITY INC.,Industrials,regular,less_than_5_years_of_reports
 IMA,"ImageneBio, Inc.",Health Care,regular,too_small_prefilter
 YTRA,"Yatra Online, Inc.",Industrials,regular,no_us_gaap_xbrl
-MYND,"Mynd.ai, Inc.",Technology,regular,too_small_prefilter
 JZXN,"Jiuzi Holdings, Inc.",Consumer Discretionary,regular,too_small_prefilter
 CNXU,Conexeu Sciences Inc.,Health Care,regular,too_small_prefilter
 ALDX,"Aldeyra Therapeutics, Inc.",Health Care,regular,too_small_prefilter
@@ -2436,8 +2299,6 @@ TRT,TRIO-TECH INTERNATIONAL,Industrials,regular,too_small_prefilter
 PDCC,Pearl Diver Credit Co Inc.,Other,regular,no_us_gaap_xbrl
 OCCI,"OFS Credit Company, Inc.",Other,regular,too_small_prefilter
 INCR,Intercure Ltd.,Health Care,regular,no_us_gaap_xbrl
-SJ,Scienjoy Holding Corp,Technology,regular,too_small_prefilter
-CSTE,Caesarstone Ltd.,Materials,regular,too_small_prefilter
 GRDX,GridAI Power Corp.,Utilities,regular,too_small_prefilter
 SDEV,Stablecoin Development Corp,Financials,financial_other,model_financial_other
 WWR,"WESTWATER RESOURCES, INC.",Materials,regular,too_small_prefilter
@@ -2459,7 +2320,7 @@ MBBC,"Marathon Bancorp, Inc. /MD/",Financials,bank,too_small_prefilter
 MVIS,"MICROVISION, INC.",Technology,regular,too_small_prefilter
 DTSQ,DT Cloud Star Acquisition Corp,Financials,excluded,model_excluded
 WATT,Energous Corp,Technology,regular,too_small_prefilter
-APWC,ASIA PACIFIC WIRE & CABLE CORP LTD,Materials,regular,too_small_prefilter
+APWC,ASIA PACIFIC WIRE & CABLE CORP LTD,Materials,regular,less_than_5_years_of_reports
 DTCX,"Datacentrex, Inc.",Technology,regular,too_small_prefilter
 TREO,Tactical Resources Corp.,Materials,regular,too_small_prefilter
 GRCE,"Grace Therapeutics, Inc.",Health Care,regular,less_than_5_years_of_reports
@@ -2467,7 +2328,7 @@ GANX,"Gain Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 PXLW,"PIXELWORKS, INC",Communication Services,regular,too_small_prefilter
 TLPH,"TALPHERA, INC.",Health Care,regular,too_small_prefilter
 CAST,"FreeCast, Inc.",Technology,regular,too_small_prefilter
-NAAS,NaaS Technology Inc.,Consumer Discretionary,regular,too_small_prefilter
+NAAS,NaaS Technology Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 ELUT,ELUTIA INC.,Health Care,regular,too_small_prefilter
 SAIH,SAIHEAT Ltd,Financials,financial_other,model_financial_other
 FBDT,"First Breach, Inc.",Materials,regular,too_small_prefilter
@@ -2482,7 +2343,7 @@ YSXT,"YSX Tech Co., Ltd",Consumer Discretionary,regular,too_small_prefilter
 ELBM,Electra Battery Materials Corp,Materials,regular,no_us_gaap_xbrl
 FSHP,Flag Ship Acquisition Corp,Financials,excluded,model_excluded
 RFL,"Rafael Holdings, Inc.",Health Care,regular,too_small_prefilter
-NPT,Texxon Holding Ltd,Industrials,regular,too_small_prefilter
+NPT,Texxon Holding Ltd,Industrials,regular,less_than_5_years_of_reports
 SOWG,Sow Good Inc.,Consumer Staples,regular,too_small_prefilter
 FSP,FRANKLIN STREET PROPERTIES CORP /MA/,Real Estate,reit,too_small_prefilter
 NXTC,"NextCure, Inc.",Health Care,regular,too_small_prefilter
@@ -2536,13 +2397,11 @@ AIB,AIB Data Centers Inc.,Financials,financial_other,model_financial_other
 WETH,Wetouch Technology Inc.,Technology,regular,too_small_prefilter
 NSYS,NORTECH SYSTEMS INC,Technology,regular,too_small_prefilter
 UPXI,"UPEXI, INC.",Financials,financial_other,model_financial_other
-ZEPP,Zepp Health Corp,Technology,regular,too_small_prefilter
 MWYN,"Marwynn Holdings, Inc.",Industrials,regular,too_small_prefilter
 NTIP,"NETWORK-1 TECHNOLOGIES, INC.",Financials,financial_other,model_financial_other
 IXHL,Incannex Healthcare Inc.,Health Care,regular,too_small_prefilter
 LIDR,"AEye, Inc.",Consumer Discretionary,regular,too_small_prefilter
 MBOT,Microbot Medical Inc.,Health Care,regular,too_small_prefilter
-SOGP,Sound Group Inc.,Technology,regular,too_small_prefilter
 VERI,"Veritone, Inc.",Technology,regular,too_small_prefilter
 IPWR,Ideal Power Inc.,Technology,regular,too_small_prefilter
 STKE,SOL Strategies Inc.,Financials,financial_other,model_financial_other
@@ -2610,11 +2469,10 @@ CNF,CNFinance Holdings Ltd.,Financials,financial_other,model_financial_other
 ATNM,"Actinium Pharmaceuticals, Inc.",Health Care,regular,too_small_prefilter
 GROW,U S GLOBAL INVESTORS INC,Financials,financial_other,model_financial_other
 PFAI,Pinnacle Food Group Ltd,Other,regular,too_small_prefilter
-NSRX,Nasus Pharma Ltd,Health Care,regular,too_small_prefilter
+NSRX,Nasus Pharma Ltd,Health Care,regular,less_than_5_years_of_reports
 BTCS,BTCS Inc.,Financials,financial_other,model_financial_other
 PHUN,"Phunware, Inc.",Technology,regular,too_small_prefilter
 AYTU,"AYTU BIOPHARMA, INC",Health Care,regular,too_small_prefilter
-SFWL,SHENGFENG DEVELOPMENT Ltd,Industrials,regular,too_small_prefilter
 NXB,NextBoat Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 KNDI,"Kandi Technologies Group, Inc.",Consumer Discretionary,regular,too_small_prefilter
 EYPT,"EyePoint, Inc.",Technology,regular,too_small_prefilter
@@ -2652,7 +2510,7 @@ NA,Nano Labs Ltd,Technology,regular,too_small_prefilter
 AAME,ATLANTIC AMERICAN CORP,Financials,insurance,too_small_prefilter
 MDAI,"Spectral AI, Inc.",Health Care,regular,too_small_prefilter
 BLIV,BeLive Holdings,Technology,regular,no_us_gaap_xbrl
-SDA,SunCar Technology Group Inc.,Consumer Discretionary,regular,too_small_prefilter
+SDA,SunCar Technology Group Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 SCYX,SCYNEXIS INC,Health Care,regular,too_small_prefilter
 KMRK,K-TECH SOLUTIONS CO LTD,Consumer Discretionary,regular,too_small_prefilter
 HERZ,"Herzfeld Credit Income Fund, Inc",Other,regular,no_us_gaap_xbrl
@@ -2661,12 +2519,10 @@ ROLR,"High Roller Technologies, Inc.",Consumer Discretionary,regular,too_small_p
 RYOJ,"rYojbaba Co., Ltd.",Industrials,regular,too_small_prefilter
 YQ,17 Education & Technology Group Inc.,Consumer Discretionary,regular,too_small_prefilter
 FGC,FG Communities Holdings Inc.,Financials,financial_other,model_financial_other
-YI,"111, Inc.",Consumer Discretionary,regular,too_small_prefilter
 SMJF,SMJ International Holdings Inc.,Industrials,regular,too_small_prefilter
 REKR,"Rekor Systems, Inc.",Technology,regular,too_small_prefilter
 EURK,Eureka Acquisition Corp,Industrials,regular,too_small_prefilter
 EXOZ,EXOZYMES INC.,Health Care,regular,too_small_prefilter
-HUIZ,Huize Holding Ltd,Financials,regular,too_small_prefilter
 CRWS,CROWN CRAFTS INC,Consumer Discretionary,regular,too_small_prefilter
 AXIL,"Axil Brands, Inc.",Consumer Staples,regular,too_small_prefilter
 AARD,"Aardvark Therapeutics, Inc.",Health Care,regular,too_small_prefilter
@@ -2676,7 +2532,6 @@ IPM,INTELLIGENT PROTECTION MANAGEMENT CORP.,Technology,regular,too_small_prefilt
 MNDO,MIND CTI LTD,Technology,regular,too_small_prefilter
 RMTI,"ROCKWELL MEDICAL, INC.",Health Care,regular,too_small_prefilter
 LGO,Largo Inc.,Materials,regular,no_us_gaap_xbrl
-CLPS,CLPS Inc,Technology,regular,too_small_prefilter
 FIEE,"FiEE, Inc.",Technology,regular,too_small_prefilter
 HOLO,MicroCloud Hologram Inc.,Technology,regular,too_small_prefilter
 GENK,"GEN Restaurant Group, Inc.",Consumer Discretionary,regular,less_than_5_years_of_reports
@@ -2739,7 +2594,7 @@ AIFA,"All In FutureTech Alliance, Inc.",Consumer Discretionary,regular,too_small
 FNUC,Frontier Nuclear & Minerals Inc.,Materials,regular,too_small_prefilter
 JF,J & Friends Holdings Ltd,Technology,regular,too_small_prefilter
 DOMH,Dominari Holdings Inc.,Financials,financial_other,model_financial_other
-AZI,Autozi Internet Technology (Global) Ltd.,Consumer Discretionary,regular,too_small_prefilter
+AZI,Autozi Internet Technology (Global) Ltd.,Consumer Discretionary,regular,less_than_5_years_of_reports
 LPCN,Lipocine Inc.,Health Care,regular,too_small_prefilter
 NNOX,Nano-X Imaging Ltd.,Health Care,regular,too_small_prefilter
 BEAT,"HeartBeam, Inc.",Health Care,regular,too_small_prefilter
@@ -2791,9 +2646,7 @@ LEDS,SemiLEDs Corp,Technology,regular,too_small_prefilter
 CCM,Concord Medical Services Holdings Ltd,Health Care,regular,too_small_prefilter
 EONR,EON Resources Inc.,Energy,regular,too_small_prefilter
 TC,Token Cat Ltd,Industrials,regular,too_small_prefilter
-STG,Sunlands Technology Group,Consumer Discretionary,regular,too_small_prefilter
 EDTK,Skillful Craftsman Education Technology Ltd,Consumer Discretionary,regular,too_small_prefilter
-FENG,Phoenix New Media Ltd,Communication Services,regular,too_small_prefilter
 ESLA,"Estrella Immunopharma, Inc.",Health Care,regular,too_small_prefilter
 AURE,Aurelion Inc.,Financials,financial_other,model_financial_other
 SNWV,"SANUWAVE Health, Inc.",Health Care,regular,too_small_prefilter
@@ -2804,12 +2657,11 @@ NXTT,Next Technology Holding Inc.,Technology,regular,too_small_prefilter
 MOGU,MOGU Inc.,Industrials,regular,too_small_prefilter
 MOB,Mobilicom Ltd,Industrials,regular,too_small_prefilter
 FRSX,Foresight Autonomous Holdings Ltd.,Technology,regular,too_small_prefilter
-BANL,CBL International Ltd,Industrials,regular,too_small_prefilter
 LOCL,Local Bounti Corporation/DE,Other,regular,too_small_prefilter
 INV,"Innventure, Inc.",Financials,excluded,model_excluded
 ARBK,Argo Blockchain Plc,Financials,financial_other,model_financial_other
 SNSC,SunScout Holding Ltd,Technology,regular,too_small_prefilter
-YOUL,Youlife Group Inc.,Consumer Discretionary,regular,too_small_prefilter
+YOUL,Youlife Group Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 ATHR,"Aether Holdings, Inc.",Technology,regular,too_small_prefilter
 NEUP,Neuphoria Therapeutics Inc.,Health Care,regular,too_small_prefilter
 DAVI,DAVION HEALTHCARE PLC,Health Care,regular,too_small_prefilter
@@ -2829,7 +2681,7 @@ BRAG,Bragg Gaming Group Inc.,Technology,regular,no_us_gaap_xbrl
 TVRD,"Tvardi Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 DOGZ,Dogness (International) Corp,Consumer Discretionary,regular,too_small_prefilter
 BAER,"Bridger Aerospace Group Holdings, Inc.",Industrials,regular,less_than_5_years_of_reports
-GAUZ,Gauzy Ltd.,Technology,regular,too_small_prefilter
+GAUZ,Gauzy Ltd.,Technology,regular,less_than_5_years_of_reports
 NTRP,"NextTrip, Inc.",Industrials,regular,too_small_prefilter
 AKTX,Akari Therapeutics Plc,Health Care,regular,too_small_prefilter
 ENGS,Energys Group Ltd,Industrials,regular,too_small_prefilter
@@ -2899,9 +2751,8 @@ DLPN,"Dolphin Entertainment, Inc.",Consumer Discretionary,regular,too_small_pref
 BRN,BARNWELL INDUSTRIES INC,Energy,regular,too_small_prefilter
 TURB,"Turbo Energy, S.A.",Technology,regular,no_us_gaap_xbrl
 GRSD,GRANDSTAND Ltd,Consumer Discretionary,regular,no_us_gaap_xbrl
-TMDE,TMD Energy Ltd,Industrials,regular,too_small_prefilter
+TMDE,TMD Energy Ltd,Industrials,regular,less_than_5_years_of_reports
 LEXX,Lexaria Bioscience Corp.,Health Care,regular,too_small_prefilter
-HTCO,High-Trend International Group,Industrials,regular,too_small_prefilter
 BIOX,Bioceres Crop Solutions Corp.,Materials,regular,no_us_gaap_xbrl
 DDC,DDC Enterprise Ltd,Consumer Staples,regular,too_small_prefilter
 TCRT,"Alaunos Therapeutics, Inc.",Health Care,regular,too_small_prefilter
@@ -2927,7 +2778,6 @@ HSCS,HeartSciences Inc.,Financials,financial_other,model_financial_other
 SINT,"Sintx Technologies, Inc.",Health Care,regular,too_small_prefilter
 EPSM,Epsium Enterprise Ltd,Industrials,regular,too_small_prefilter
 BFRI,Biofrontera Inc.,Health Care,regular,too_small_prefilter
-QH,QUHUO Ltd,Industrials,regular,too_small_prefilter
 XCUR,"EXICURE, INC.",Health Care,regular,too_small_prefilter
 BON,Bon Natural Life Ltd,Health Care,regular,too_small_prefilter
 BIYA,Baiya International Group Inc.,Industrials,regular,too_small_prefilter
@@ -3010,10 +2860,8 @@ EDUC,EDUCATIONAL DEVELOPMENT CORP,Industrials,regular,too_small_prefilter
 HYFM,"HYDROFARM HOLDINGS GROUP, INC.",Industrials,regular,too_small_prefilter
 PLSM,Pulsenmore Ltd.,Health Care,regular,no_us_gaap_xbrl
 PTIV,Pineapple Financial Inc.,Financials,financial_other,model_financial_other
-UPC,Universe Pharmaceuticals INC,Health Care,regular,too_small_prefilter
 LFWD,Lifeward Ltd.,Health Care,regular,too_small_prefilter
-TKLF,"Tokyo Lifestyle Co., Ltd.",Consumer Discretionary,regular,too_small_prefilter
-LZMH,LZ Technology Holdings Ltd,Technology,regular,too_small_prefilter
+LZMH,LZ Technology Holdings Ltd,Technology,regular,less_than_5_years_of_reports
 HIND,"Vyome Holdings, Inc",Health Care,regular,too_small_prefilter
 CVKD,"Cadrenal Therapeutics, Inc.",Health Care,regular,too_small_prefilter
 SKYE,"Skye Bioscience, Inc.",Health Care,regular,too_small_prefilter
@@ -3133,7 +2981,7 @@ ICU,SeaStar Medical Holding Corp,Health Care,regular,too_small_prefilter
 BKYI,BIO KEY INTERNATIONAL INC,Technology,regular,too_small_prefilter
 RVSN,Rail Vision Ltd.,Consumer Discretionary,regular,too_small_prefilter
 SNTG,Sentage Holdings Inc.,Financials,financial_other,model_financial_other
-UFG,Uni-Fuels Holdings Ltd,Industrials,regular,too_small_prefilter
+UFG,Uni-Fuels Holdings Ltd,Industrials,regular,less_than_5_years_of_reports
 MASK,3 E Network Technology Group Ltd,Technology,regular,too_small_prefilter
 SILO,"Silo Pharma, Inc.",Health Care,regular,too_small_prefilter
 NCI,Neo-Concept International Group Holdings Ltd,Consumer Discretionary,regular,too_small_prefilter
@@ -3141,7 +2989,7 @@ BFRG,"BullFrog AI Holdings, Inc.",Health Care,regular,too_small_prefilter
 TWAV,"TaoWeave, Inc.",Technology,regular,too_small_prefilter
 CANF,Can-Fite BioPharma Ltd.,Health Care,regular,too_small_prefilter
 CELZ,"CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",Health Care,regular,too_small_prefilter
-DLXY,Delixy Holdings Ltd,Industrials,regular,too_small_prefilter
+DLXY,Delixy Holdings Ltd,Industrials,regular,less_than_5_years_of_reports
 VIVS,"VivoSim Labs, INC.",Health Care,regular,too_small_prefilter
 TRIB,TRINITY BIOTECH PLC,Health Care,regular,no_us_gaap_xbrl
 KPRX,KIORA PHARMACEUTICALS INC,Health Care,regular,too_small_prefilter
@@ -3156,7 +3004,6 @@ NCRA,"NOCERA, INC.",Other,regular,too_small_prefilter
 CYN,Cyngn Inc.,Technology,regular,too_small_prefilter
 CXAI,CXApp Inc.,Technology,regular,too_small_prefilter
 APRE,"Aprea Therapeutics, Inc.",Health Care,regular,too_small_prefilter
-CPOP,"Pop Culture Group Co., Ltd",Consumer Discretionary,regular,too_small_prefilter
 AQMS,"Aqua Metals, Inc.",Materials,regular,too_small_prefilter
 JYD,Jayud Global Logistics Ltd,Industrials,regular,too_small_prefilter
 IBG,Innovation Beverage Group Ltd,Consumer Staples,regular,too_small_prefilter
@@ -3179,12 +3026,10 @@ MYSE,"Myseum.AI, Inc.",Communication Services,regular,too_small_prefilter
 DFLI,Dragonfly Energy Holdings Corp.,Technology,regular,too_small_prefilter
 QNME,"Quanome Technologies, Inc.",Industrials,regular,too_small_prefilter
 MOBX,"MOBIX LABS, INC",Technology,regular,too_small_prefilter
-RDGT,Ridgetech Inc.,Consumer Discretionary,regular,too_small_prefilter
 CWD,CaliberCos Inc.,Real Estate,regular,too_small_prefilter
 AGRZ,Agroz Inc.,Other,regular,no_us_gaap_xbrl
 NRSN,NeuroSense Therapeutics Ltd.,Health Care,regular,too_small_prefilter
 BQ,Boqii Holding Ltd,Consumer Discretionary,regular,too_small_prefilter
-JWEL,Jowell Global Ltd.,Consumer Discretionary,regular,too_small_prefilter
 SCNX,"Scienture Holdings, Inc.",Health Care,regular,too_small_prefilter
 SDOT,Sadot Group Inc.,Consumer Discretionary,regular,too_small_prefilter
 BIAF,"bioAffinity Technologies, Inc.",Industrials,regular,too_small_prefilter
@@ -3217,7 +3062,6 @@ NUWE,"Nuwellis, Inc.",Health Care,regular,too_small_prefilter
 MRM,Medirom Healthcare Technologies Inc.,Consumer Discretionary,regular,too_small_prefilter
 BGLC,BioNexus Gene Lab Corp,Health Care,regular,too_small_prefilter
 ICON,Icon Energy Corp,Industrials,regular,too_small_prefilter
-CHR,"Cheer Holding, Inc.",Technology,regular,too_small_prefilter
 MKDW,MKDWELL Tech Inc.,Technology,regular,too_small_prefilter
 GDC,GD Culture Group Ltd,Industrials,regular,too_small_prefilter
 RMSG,Real Messenger Corp,Technology,regular,too_small_prefilter
@@ -3276,7 +3120,7 @@ FCDH,Forcendra Holding Ltd,Industrials,regular,too_small_prefilter
 CHAI,"Core AI Holdings, Inc.",Communication Services,regular,too_small_prefilter
 CTNT,CHEETAH NET SUPPLY CHAIN SERVICE INC.,Industrials,regular,too_small_prefilter
 DFSC,DEFSEC Technologies Inc.,Technology,regular,no_us_gaap_xbrl
-IZM,ICZOOM Group Inc.,Consumer Discretionary,regular,too_small_prefilter
+IZM,ICZOOM Group Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 SBFM,Sunshine Biopharma Inc.,Health Care,regular,too_small_prefilter
 DXST,Decent Holding Inc.,Utilities,regular,too_small_prefilter
 PAVS,Paranovus Entertainment Technology Ltd.,Technology,regular,too_small_prefilter
@@ -3317,7 +3161,7 @@ IVF,"INVO Fertility, Inc.",Health Care,regular,too_small_prefilter
 KUST,"KUSTOM ENTERTAINMENT, INC.",Consumer Discretionary,regular,too_small_prefilter
 CMND,Clearmind Medicine Inc.,Health Care,regular,too_small_prefilter
 NXGL,"NEXGEL, INC.",Health Care,regular,too_small_prefilter
-LGCL,Lucas GC Ltd,Technology,regular,too_small_prefilter
+LGCL,Lucas GC Ltd,Technology,regular,less_than_5_years_of_reports
 ADGM,"Adagio Medical Holdings, Inc.",Health Care,regular,too_small_prefilter
 TNMG,TNL Mediagene,Industrials,regular,no_us_gaap_xbrl
 ZNB,Zeta Network Group,Financials,financial_other,model_financial_other
@@ -3434,7 +3278,6 @@ PFO,Flaherty & Crumrine PREFERRED & INCOME OPPORTUNITY FUND INC,Other,regular,no
 HQL,abrdn Life Sciences Investors,Other,regular,no_us_gaap_xbrl
 SPY,SPDR S&P 500 ETF TRUST,Other,regular,no_us_gaap_xbrl
 CCU,UNITED BREWERIES CO INC,Consumer Staples,regular,no_us_gaap_xbrl
-BLX,"BLADEX, INC.",Financials,bank,too_small_prefilter
 NMT,NUVEEN MASSACHUSETTS QUALITY MUNICIPAL INCOME FUND,Other,regular,no_us_gaap_xbrl
 PMO,FRANKLIN MUNICIPAL OPPORTUNITIES TRUST,Other,regular,no_us_gaap_xbrl
 KOF,COCA COLA FEMSA SAB DE CV,Consumer Staples,regular,too_small_prefilter
@@ -3446,7 +3289,6 @@ ICL,ICL Group Ltd.,Materials,regular,no_us_gaap_xbrl
 DIA,SPDR DOW JONES INDUSTRIAL AVERAGE ETF TRUST,Other,regular,no_us_gaap_xbrl
 TSM,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,Technology,regular,no_us_gaap_xbrl
 MUJ,"BLACKROCK MUNIHOLDINGS NEW JERSEY QUALITY FUND, INC.",Other,regular,no_us_gaap_xbrl
-SVA,SINOVAC BIOTECH LTD,Health Care,regular,too_small_prefilter
 ARL,AMERICAN REALTY INVESTORS INC,Real Estate,regular,too_small_prefilter
 JRS,NUVEEN REAL ESTATE INCOME FUND,Other,regular,no_us_gaap_xbrl
 BHK,BLACKROCK CORE BOND TRUST,Other,regular,no_us_gaap_xbrl
@@ -3633,7 +3475,6 @@ VII,Viking Acquisition Corp. II,Financials,excluded,model_excluded
 SMDS,DS SMITH PLC,Materials,regular,no_us_gaap_xbrl
 CTA-PB,"EIDP, Inc.",Materials,regular,too_small_prefilter
 TRP,TC ENERGY CORP,Utilities,regular,too_small_prefilter
-BNT,Brookfield Wealth Solutions Ltd.,Financials,insurance,too_small_prefilter
 PCG-PE,PACIFIC GAS & ELECTRIC Co,Utilities,regular,too_small_prefilter
 TRTN-PA,Triton International Ltd,Industrials,regular,too_small_prefilter
 PSNL,"Personalis, Inc.",Health Care,regular,too_small_prefilter
@@ -3659,7 +3500,6 @@ CHSCL,CHS INC,Industrials,regular,no_share_count
 BNH,BROOKFIELD Corp /ON/,Real Estate,regular,no_us_gaap_xbrl
 GLDI,CREDIT SUISSE AG,Financials,financial_other,model_financial_other
 AMUB,UBS AG,Financials,bank,no_us_gaap_xbrl
-SEAL-PA,Seapeak LLC,Industrials,regular,too_small_prefilter
 ELC,"ENTERGY LOUISIANA, LLC",Utilities,regular,no_us_gaap_xbrl
 OAK-PA,"Brookfield Oaktree Holdings, LLC",Financials,financial_other,model_financial_other
 BIPF-PA,Brookfield Infrastructure Partners L.P.,Industrials,regular,no_us_gaap_xbrl
@@ -3674,6 +3514,8 @@ YSAG,Texas Precious Metals Trust,Financials,financial_other,model_financial_othe
 FBLLU,Football Manager SPAC Inc.,Financials,excluded,model_excluded
 BHAIU,BHAV Acquisition Corp II,Financials,excluded,model_excluded
 OGN,Organon & Co.,Health Care,regular,no_price_data
+SVA,SINOVAC BIOTECH LTD,Health Care,regular,no_price_data
+BNT,Brookfield Wealth Solutions Ltd.,Financials,insurance,no_price_data
 TECH,BIO-TECHNE Corp,Health Care,regular,no_price_data
 AES,AES CORP,Utilities,regular,no_price_data
 VAL,Valaris Ltd,Energy,regular,no_price_data
