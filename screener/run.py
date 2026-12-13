@@ -230,6 +230,24 @@ def write_outputs(allm, rk, excluded, summary, today):
                     lines.append(f"| {r.ticker} | {r.name} | {r.score:.1f} | {r.flags or ''} |")
         lines += ["", f"New in top {C.TOP_N}: {', '.join(summary['new_in_top']) or '-'}",
                   f"Left top {C.TOP_N}: {', '.join(summary['left_top']) or '-'}"]
+    # theme tables (e.g. cyber): where each name stands, or why it is out
+    ex_reason = {r["ticker"]: r["exclusion_reason"] for r in excluded}
+    if len(allm):
+        ex_reason.update({r.ticker: r.exclusion_reason for r in allm.itertuples() if r.exclusion_reason})
+    for theme, names in C.THEMES.items():
+        lines += ["", f"## Theme: {theme}", "",
+                  "| ticker | model rank | score | Q | V | M | R | G | status |", "|---|---|---|---|---|---|---|---|---|"]
+        for t in names:
+            hit = rk[rk["ticker"] == t] if len(rk) else rk
+            if len(hit):
+                r = hit.iloc[0]
+                same = rk[rk["model"] == r["model"]]
+                pos = int((same["score"] > r["score"]).sum()) + 1
+                fam = [r.get(f"{f}_score") for f in ("quality", "value", "momentum", "resilience", "growth")]
+                fam = ["" if v is None or (isinstance(v, float) and math.isnan(v)) else f"{v:.0f}" for v in fam]
+                lines.append(f"| {t} | {pos}/{len(same)} | {r['score']:.1f} | " + " | ".join(fam) + f" | ranked {r.get('flags') or ''} |")
+            else:
+                lines.append(f"| {t} | - | - | | | | | | {ex_reason.get(t, 'not in universe (foreign filer / IFRS / not listed)')} |")
     with open(os.path.join(OUT, "top.md"), "w") as fh:
         fh.write("\n".join(lines) + "\n")
     with open(os.path.join(OUT, "run_summary.json"), "w") as fh:

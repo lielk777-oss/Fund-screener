@@ -6,7 +6,7 @@ Every number here matches the approved parameter document
 import os
 
 SEC_USER_AGENT = os.environ.get(
-    "SEC_USER_AGENT", "fund-screener lielk777-oss@users.noreply.github.com"
+    "SEC_USER_AGENT", "Liel Fund Screener Liel.k.777@gmail.com"
 )
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
 SEC_FACTS_ZIP_URL = "https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip"
@@ -93,3 +93,9 @@ REIT_PARAMS = {
 
 TOP_N = 25
 HISTORY_TOP_N = 200
+
+# themes Liel follows closely: shown as a separate table in top.md
+THEMES = {
+    "cyber": ["CRWD", "PANW", "FTNT", "ZS", "NET", "OKTA", "S", "CHKP", "CYBR", "QLYS",
+              "TENB", "RPD", "VRNS", "GEN", "AKAM", "FFIV", "CVLT", "SAIL"],
+}

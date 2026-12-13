@@ -35,7 +35,7 @@ jobs:
         id: run
         continue-on-error: true
         env:
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || 'fund-screener lielk777-oss@users.noreply.github.com' }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || 'Liel Fund Screener Liel.k.777@gmail.com' }}
           WORK_DIR: /tmp/screener
         run: python -m screener.run
 
