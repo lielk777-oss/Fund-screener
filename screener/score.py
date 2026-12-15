@@ -95,11 +95,14 @@ def score(df: pd.DataFrame, params: dict, weights: dict, group_col: str | None):
     if df.empty:
         return df
     groups = [("all", df.index)]
+    df["peer_group"] = "all"
     if group_col:
         sizes = df[group_col].value_counts()
         big = set(sizes[sizes >= C.MIN_SECTOR_SIZE].index)
         df["_grp"] = df[group_col].where(df[group_col].isin(big), "_pooled")
         groups = list(df.groupby("_grp").groups.items())
+        # small sectors are ranked against the whole universe; show it in the output
+        df["peer_group"] = df["_grp"].where(df["_grp"] != "_pooled", "all (sector too small)")
     for p, (fam, direction) in params.items():
         col = pd.Series(np.nan, index=df.index)
         for g, ix in groups:

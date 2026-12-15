@@ -50,3 +50,39 @@ def sector_for(sic):
     if t in (22, 23, 24, 25, 27, 31, 37, 39, 52, 53, 55, 56, 57, 58, 59, 70, 72, 75, 79, 82):
         return "Consumer Discretionary"
     return "Other"
+
+
+# ---- sector resolution: override file -> yfinance -> SIC ----
+
+def load_overrides(path):
+    """{ticker: sector} from the manual override CSV (ticker,sector,reason)."""
+    import csv
+    import os
+    out = {}
+    if not path or not os.path.exists(path):
+        return out
+    with open(path, newline="") as fh:
+        for row in csv.DictReader(fh):
+            t = (row.get("ticker") or "").strip().upper()
+            s = (row.get("sector") or "").strip()
+            if t and s:
+                out[t] = s
+    return out
+
+
+def map_yf_sector(name, mapping):
+    """Translate a yfinance sector name to the model's sector name; None if unknown."""
+    if not name or not isinstance(name, str):
+        return None
+    return mapping.get(name.strip())
+
+
+def resolve_sector(ticker, sic, yf_sector, overrides, mapping):
+    """Return (sector, source). source is 'override', 'yfinance' or 'sic'."""
+    t = (ticker or "").upper()
+    if t in overrides:
+        return overrides[t], "override"
+    s = map_yf_sector(yf_sector, mapping)
+    if s:
+        return s, "yfinance"
+    return sector_for(sic), "sic"
