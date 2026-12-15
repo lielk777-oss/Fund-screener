@@ -19,7 +19,7 @@ from . import prices as P
 from . import score as S
 from . import sec_data as SD
 from .facts import Facts
-from .sectors import model_for, sector_for
+from .sectors import load_overrides, model_for, resolve_sector, sector_for
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "output", "latest")
@@ -27,16 +27,17 @@ HIST = os.path.join(ROOT, "output", "history")
 WORK = os.environ.get("WORK_DIR", "/tmp/screener")
 log = logging.getLogger("screener")
 
-KEY_COLS = ["ticker", "name", "sector", "sic", "sic_description", "model", "score",
+KEY_COLS = ["ticker", "name", "sector", "sector_source", "industry", "peer_group", "sic", "sic_description",
+            "model", "score",
             "quality_score", "value_score", "momentum_score", "resilience_score", "growth_score",
             "market_cap", "pe_ttm", "ev_to_ebit", "ebit_to_ev", "fcf_yield", "shareholder_yield",
-            "roic", "operating_margin_ttm", "gross_profit_to_assets", "ocf_to_net_income", "accruals",
+            "roic", "op_margin_level_stability", "operating_margin_ttm", "gross_profit_to_assets", "ocf_to_net_income", "accruals",
             "piotroski_f", "altman_z", "beneish_m", "net_debt_to_ebitda", "interest_coverage",
             "current_ratio", "debt_to_equity", "revenue_cagr_3y", "fcf_per_share_cagr_3y",
             "share_change_1y", "incremental_roic_3y", "debt_vs_growth_3y", "ev_ebit_vs_5y",
             "ret_12_1", "pct_of_52w_high", "volatility_1y", "avg_dollar_volume",
             "roe", "roa", "nim_proxy", "efficiency_ratio", "provision_to_loans", "loans_to_deposits",
-            "price_to_tangible_book", "price_to_book", "earnings_yield", "combined_ratio_proxy",
+            "price_to_tangible_book", "roe_to_ptbv", "price_to_book", "earnings_yield", "combined_ratio_proxy",
             "investment_yield", "bvps_cagr_3y", "ffo_yield", "ffo_payout", "ffo_per_share_cagr_3y",
             "revenue_ttm", "ebit_ttm", "net_income_ttm", "ocf_ttm", "fcf_ttm", "debt", "cash_and_sti",
             "equity", "assets", "flags", "reaction_last_report", "last_report_date", "price",
@@ -58,6 +59,25 @@ def clean(v):
     return v
 
 
+def assign_sectors(keep, tickers, summary):
+    """Replace the SIC-based sector of each company by override/yfinance when available."""
+    overrides = load_overrides(os.path.join(ROOT, C.SECTOR_OVERRIDES_FILE))
+    try:
+        prof = P.sector_profiles(tickers, os.path.join(ROOT, C.SECTOR_CACHE_FILE),
+                                 C.SECTOR_CACHE_MAX_AGE_DAYS, C.SECTOR_RETRY_FAILED_DAYS,
+                                 C.SECTOR_FETCH_WORKERS, C.SECTOR_FETCH_BUDGET_MINUTES)
+    except Exception as e:   # never fail the run over sectors
+        log.warning("sectors: yfinance lookup failed (%s); using SIC sectors", e)
+        prof = {}
+    for b in keep:
+        yf_sec, yf_ind = prof.get(b["ticker"], (None, None))
+        b["sector"], b["sector_source"] = resolve_sector(b["ticker"], b["sic"], yf_sec, overrides, C.YF_SECTOR_MAP)
+        b["industry"] = yf_ind
+    src = pd.Series([b["sector_source"] for b in keep]).value_counts().to_dict() if keep else {}
+    summary["sector_sources"] = src
+    log.info("sector sources: %s", src)
+
+
 def main():
     setup_logging()
     today = date.today()
@@ -76,7 +96,7 @@ def main():
         ss = SD.submission_summary(subs.get(cik), today)
         sic = ss.get("sic")
         base = {"ticker": row["ticker"], "name": row["name"], "cik": cik, "exchange": row["exchange"],
-                "sic": sic, "sic_description": ss.get("sic_description"), "sector": sector_for(sic),
+                "sic": sic, "sic_description": ss.get("sic_description"), "sector": sector_for(sic), "sector_source": "sic",
                 "model": model_for(sic), "filing_flags": ss.get("filing_flags", []),
                 "last_report_date": ss.get("last_report_date")}
         if base["model"] in ("excluded", "financial_other"):
@@ -111,6 +131,9 @@ def main():
     # ---- prices ----
     px_all = P.download([b["ticker"] for b in keep])
     summary["stages"]["with_prices"] = len(px_all)
+
+    # ---- sectors: override file -> yfinance -> SIC (see sectors.py) ----
+    assign_sectors(keep, [t for t in px_all], summary)
 
     # ---- pass 2: full metrics ----
     rows = []

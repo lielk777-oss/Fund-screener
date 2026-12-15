@@ -67,6 +67,29 @@ MISSING_PERCENTILE = 40.0
 MAX_MISSING_PARAMS = 4
 MIN_SECTOR_SIZE = 10
 
+# ---- sector classification (CLAUDE.md, section 7, task 2) ----
+# order: manual override file -> yfinance sector -> SEC SIC code
+SECTOR_OVERRIDES_FILE = "screener/sector_overrides.csv"
+SECTOR_CACHE_FILE = "output/cache/yf_sectors.csv"
+SECTOR_CACHE_MAX_AGE_DAYS = 30        # refresh a ticker's yfinance sector after this many days
+SECTOR_RETRY_FAILED_DAYS = 7          # retry tickers yfinance had no sector for
+SECTOR_FETCH_WORKERS = 2
+SECTOR_FETCH_BUDGET_MINUTES = 40      # stop fetching after this; the rest fall back to SIC
+# yfinance sector name -> sector name used in this model
+YF_SECTOR_MAP = {
+    "Technology": "Technology",
+    "Communication Services": "Communication Services",
+    "Healthcare": "Health Care",
+    "Financial Services": "Financials",
+    "Consumer Cyclical": "Consumer Discretionary",
+    "Consumer Defensive": "Consumer Staples",
+    "Industrials": "Industrials",
+    "Basic Materials": "Materials",
+    "Energy": "Energy",
+    "Utilities": "Utilities",
+    "Real Estate": "Real Estate",
+}
+
 # ---- special models ----
 BANK_WEIGHTS = {"quality": 0.45, "value": 0.30, "momentum": 0.15, "growth": 0.10}
 BANK_PARAMS = {
