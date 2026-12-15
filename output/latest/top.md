@@ -1,87 +1,87 @@
-# Screen 2026-12-13
+# Screen 2026-12-15
 
 ## Top regular companies
 
 | # | ticker | name | sector | score | Q | V | M | R | G | flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PGNY | Progyny, Inc. | Health Care | 77.2 | 78 | 86 | 78 | 58 | 80 | goodwill_jump |
-| 2 | AM | Antero Midstream Corp | Utilities | 75.3 | 84 | 89 | 41 | 57 | 91 |  |
-| 3 | EXEL | EXELIXIS, INC. | Health Care | 75.0 | 72 | 80 | 82 | 70 | 67 |  |
-| 4 | CARG | CarGurus, Inc. | Technology | 73.7 | 84 | 87 | 49 | 72 | 44 |  |
-| 5 | ANF | ABERCROMBIE & FITCH CO /DE/ | Consumer Discretionary | 70.8 | 71 | 69 | 85 | 53 | 80 | receivables_outpace_sales |
-| 6 | CART | Maplebear Inc. | Industrials | 69.6 | 72 | 65 | 80 | 73 | 54 |  |
-| 7 | SSD | Simpson Manufacturing Co., Inc. | Materials | 69.4 | 77 | 65 | 65 | 73 | 54 |  |
-| 8 | CRUS | CIRRUS LOGIC, INC. | Technology | 69.3 | 68 | 82 | 31 | 85 | 75 |  |
-| 9 | ABNB | Airbnb, Inc. | Industrials | 68.7 | 71 | 50 | 91 | 69 | 74 |  |
-| 10 | V | VISA INC. | Industrials | 68.3 | 56 | 81 | 86 | 65 | 57 |  |
-| 11 | MAS | MASCO CORP /DE/ | Materials | 68.3 | 77 | 70 | 83 | 46 | 46 | inventory_outpace_sales;debt_funded_growth |
-| 12 | MANH | MANHATTAN ASSOCIATES INC | Technology | 68.2 | 84 | 44 | 86 | 52 | 72 |  |
-| 13 | CROX | Crocs, Inc. | Materials | 67.9 | 54 | 90 | 93 | 38 | 68 |  |
-| 14 | DOCU | DOCUSIGN, INC. | Technology | 67.6 | 70 | 80 | 70 | 53 | 47 | receivables_outpace_sales |
-| 15 | FIGS | FIGS, Inc. | Consumer Discretionary | 67.2 | 79 | 37 | 90 | 70 | 62 |  |
-| 16 | ADBE | ADOBE INC. | Technology | 67.2 | 79 | 96 | 19 | 45 | 58 | debt_jump |
-| 17 | HRMY | Harmony Biosciences Holdings, Inc. | Health Care | 66.9 | 74 | 91 | 16 | 60 | 68 |  |
-| 18 | RSG | REPUBLIC SERVICES, INC. | Utilities | 66.8 | 82 | 43 | 77 | 55 | 77 |  |
-| 19 | RL | RALPH LAUREN CORP | Consumer Discretionary | 66.7 | 78 | 43 | 73 | 66 | 79 |  |
-| 20 | DLTR | DOLLAR TREE, INC. | Consumer Discretionary | 66.7 | 80 | 62 | 77 | 40 | 58 |  |
-| 21 | IPAR | INTERPARFUMS INC | Consumer Staples | 66.5 | 67 | 47 | 96 | 77 | 54 | auditor_change_2026-05-13;late_filing_10-K_2026-03-03;receivables_outpace_sales |
-| 22 | CCK | CROWN HOLDINGS, INC. | Materials | 66.2 | 62 | 83 | 85 | 35 | 56 |  |
-| 23 | EAT | BRINKER INTERNATIONAL, INC | Consumer Discretionary | 66.2 | 80 | 58 | 75 | 26 | 85 |  |
-| 24 | TTC | TORO CO | Industrials | 66.0 | 70 | 55 | 87 | 59 | 59 |  |
-| 25 | VEEV | VEEVA SYSTEMS INC | Technology | 66.0 | 65 | 54 | 68 | 86 | 65 |  |
+| 1 | AM | Antero Midstream Corp | Utilities | 76.7 | 84 | 89 | 50 | 57 | 91 |  |
+| 2 | PGNY | Progyny, Inc. | Health Care | 76.1 | 78 | 87 | 68 | 58 | 80 | goodwill_jump |
+| 3 | EXEL | EXELIXIS, INC. | Health Care | 74.4 | 72 | 81 | 77 | 70 | 67 |  |
+| 4 | CARG | CarGurus, Inc. | Technology | 73.4 | 84 | 87 | 47 | 72 | 44 |  |
+| 5 | ANF | ABERCROMBIE & FITCH CO /DE/ | Consumer Discretionary | 71.6 | 71 | 68 | 91 | 53 | 80 | receivables_outpace_sales |
+| 6 | CART | Maplebear Inc. | Industrials | 69.9 | 72 | 65 | 82 | 73 | 54 |  |
+| 7 | CRUS | CIRRUS LOGIC, INC. | Technology | 69.5 | 68 | 82 | 33 | 85 | 75 |  |
+| 8 | SSD | Simpson Manufacturing Co., Inc. | Materials | 69.3 | 77 | 65 | 64 | 73 | 54 |  |
+| 9 | ABNB | Airbnb, Inc. | Industrials | 68.8 | 71 | 50 | 91 | 69 | 74 |  |
+| 10 | MAS | MASCO CORP /DE/ | Materials | 68.0 | 77 | 70 | 81 | 46 | 46 | inventory_outpace_sales;debt_funded_growth |
+| 11 | MANH | MANHATTAN ASSOCIATES INC | Technology | 67.9 | 84 | 43 | 85 | 52 | 72 |  |
+| 12 | V | VISA INC. | Industrials | 67.8 | 56 | 81 | 83 | 65 | 57 |  |
+| 13 | DOCU | DOCUSIGN, INC. | Technology | 67.4 | 70 | 80 | 68 | 53 | 47 | receivables_outpace_sales |
+| 14 | CROX | Crocs, Inc. | Materials | 67.2 | 54 | 91 | 86 | 38 | 68 |  |
+| 15 | HRMY | Harmony Biosciences Holdings, Inc. | Health Care | 67.2 | 74 | 91 | 18 | 60 | 68 |  |
+| 16 | ADBE | ADOBE INC. | Technology | 67.1 | 79 | 96 | 19 | 45 | 58 | debt_jump |
+| 17 | FIGS | FIGS, Inc. | Consumer Discretionary | 66.9 | 79 | 38 | 88 | 70 | 62 |  |
+| 18 | IPAR | INTERPARFUMS INC | Consumer Staples | 66.5 | 67 | 47 | 98 | 75 | 54 | auditor_change_2026-05-13;late_filing_10-K_2026-03-03;receivables_outpace_sales |
+| 19 | CCK | CROWN HOLDINGS, INC. | Materials | 66.4 | 62 | 84 | 86 | 35 | 56 |  |
+| 20 | CF | CF Industries Holdings, Inc. | Materials | 66.2 | 67 | 80 | 75 | 60 | 26 |  |
+| 21 | TTC | TORO CO | Industrials | 66.2 | 70 | 56 | 86 | 59 | 59 |  |
+| 22 | DLTR | DOLLAR TREE, INC. | Consumer Discretionary | 66.2 | 80 | 63 | 72 | 40 | 58 |  |
+| 23 | RL | RALPH LAUREN CORP | Consumer Discretionary | 66.1 | 78 | 43 | 69 | 66 | 78 |  |
+| 24 | RSG | REPUBLIC SERVICES, INC. | Utilities | 66.1 | 82 | 43 | 73 | 55 | 77 |  |
+| 25 | LULU | lululemon athletica inc. | Consumer Discretionary | 66.0 | 70 | 94 | 3 | 66 | 74 | receivables_outpace_sales;inventory_outpace_sales |
 
 ## Top bank
 
 | ticker | name | score | flags |
 |---|---|---|---|
 | FBP | FIRST BANCORP /PR/ | 80.6 |  |
-| AX | Axos Financial, Inc. | 79.4 |  |
-| ZION | ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/ | 73.2 |  |
-| COLB | COLUMBIA BANKING SYSTEM, INC. | 70.6 |  |
-| UMBF | UMB FINANCIAL CORP | 69.2 |  |
+| AX | Axos Financial, Inc. | 79.9 |  |
+| ZION | ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/ | 73.3 |  |
+| COLB | COLUMBIA BANKING SYSTEM, INC. | 70.5 |  |
+| UMBF | UMB FINANCIAL CORP | 69.5 |  |
 
 ## Top insurance
 
 | ticker | name | score | flags |
 |---|---|---|---|
-| LNC | LINCOLN NATIONAL CORP | 73.8 |  |
-| HCI | HCI Group, Inc. | 72.7 |  |
-| HG | Hamilton Insurance Group, Ltd. | 72.6 |  |
-| NMIH | NMI Holdings, Inc. | 71.4 |  |
-| ALL | ALLSTATE CORP | 69.0 |  |
+| LNC | LINCOLN NATIONAL CORP | 74.4 |  |
+| HG | Hamilton Insurance Group, Ltd. | 72.8 |  |
+| HCI | HCI Group, Inc. | 72.4 |  |
+| NMIH | NMI Holdings, Inc. | 71.5 |  |
+| ALL | ALLSTATE CORP | 68.8 |  |
 
 ## Top reit
 
 | ticker | name | score | flags |
 |---|---|---|---|
-| LTC | LTC PROPERTIES INC | 78.5 |  |
-| AKR | ACADIA REALTY TRUST | 73.8 |  |
+| LTC | LTC PROPERTIES INC | 79.1 |  |
 | HST | HOST HOTELS & RESORTS, INC. | 73.5 |  |
-| FRT | FEDERAL REALTY INVESTMENT TRUST | 71.5 |  |
-| VNO | VORNADO REALTY TRUST | 71.0 |  |
+| AKR | ACADIA REALTY TRUST | 73.5 |  |
+| VNO | VORNADO REALTY TRUST | 70.8 |  |
+| FRT | FEDERAL REALTY INVESTMENT TRUST | 70.5 |  |
 
-New in top 25: EAT, VEEV
-Left top 25: LULU, PYPL
+New in top 25: CF, LULU
+Left top 25: EAT, VEEV
 
 ## Theme: cyber
 
 | ticker | model rank | score | Q | V | M | R | G | status |
 |---|---|---|---|---|---|---|---|---|
-| CRWD | 516/633 | 41.8 | 46 | 17 | 80 | 29 | 51 | ranked goodwill_jump |
-| PANW | 488/633 | 43.2 | 41 | 12 | 91 | 54 | 42 | ranked goodwill_jump |
-| FTNT | 92/633 | 60.3 | 70 | 32 | 83 | 58 | 66 | ranked inventory_outpace_sales |
-| ZS | 615/633 | 32.8 | 35 | 20 | 43 | 26 | 53 | ranked goodwill_jump |
-| NET | 594/633 | 35.4 | 29 | 13 | 72 | 37 | 54 | ranked goodwill_jump |
-| OKTA | 278/633 | 51.9 | 48 | 33 | 84 | 58 | 57 | ranked  |
+| CRWD | 518/632 | 41.8 | 46 | 17 | 80 | 29 | 51 | ranked goodwill_jump |
+| PANW | 494/632 | 42.8 | 41 | 12 | 89 | 54 | 42 | ranked goodwill_jump |
+| FTNT | 97/632 | 60.1 | 70 | 33 | 80 | 57 | 66 | ranked inventory_outpace_sales |
+| ZS | 614/632 | 32.8 | 35 | 20 | 43 | 26 | 53 | ranked goodwill_jump |
+| NET | 590/632 | 35.7 | 29 | 13 | 75 | 37 | 54 | ranked goodwill_jump |
+| OKTA | 272/632 | 52.1 | 48 | 33 | 85 | 59 | 57 | ranked  |
 | S | - | - | | | | | | negative_operating_cash_flow_3_of_5_years |
-| CHKP | 78/633 | 61.4 | 61 | 70 | 41 | 70 | 58 | ranked  |
+| CHKP | 71/632 | 61.7 | 61 | 69 | 44 | 70 | 57 | ranked  |
 | CYBR | - | - | | | | | | not in universe (foreign filer / IFRS / not listed) |
-| QLYS | 43/633 | 64.1 | 75 | 54 | 72 | 54 | 52 | ranked  |
+| QLYS | 45/632 | 63.8 | 75 | 54 | 71 | 54 | 51 | ranked  |
 | TENB | - | - | | | | | | negative_equity |
 | RPD | - | - | | | | | | market_cap_below_2B |
-| VRNS | 485/633 | 43.7 | 35 | 31 | 90 | 30 | 54 | ranked receivables_outpace_sales;goodwill_jump |
+| VRNS | 481/632 | 43.7 | 35 | 31 | 90 | 31 | 54 | ranked receivables_outpace_sales;goodwill_jump |
 | GEN | - | - | | | | | | debt_to_equity_above_2 |
 | AKAM | - | - | | | | | | altman_z_distress_zone |
-| FFIV | 134/633 | 58.1 | 59 | 48 | 64 | 64 | 61 | ranked inventory_outpace_sales |
-| CVLT | 48/633 | 63.4 | 69 | 48 | 83 | 56 | 63 | ranked receivables_outpace_sales |
+| FFIV | 134/632 | 58.0 | 59 | 48 | 64 | 64 | 61 | ranked inventory_outpace_sales |
+| CVLT | 51/632 | 63.0 | 69 | 49 | 79 | 56 | 62 | ranked receivables_outpace_sales |
 | SAIL | - | - | | | | | | less_than_5_years_of_reports |

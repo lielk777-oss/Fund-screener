@@ -1,7 +1,7 @@
-2026-12-13 18:36:31,554 INFO SEC contact check: length=39 has_at=True ascii=True words=4
-2026-12-13 18:36:31,640 INFO tickers on main exchanges: 6032 companies
-2026-12-13 18:36:44,101 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1585 MB)
-2026-12-13 18:36:58,540 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
-2026-12-13 18:39:27,272 INFO after prefilter: 2518
-2026-12-13 18:43:54,724 INFO prices: 2507 of 2518 tickers
-2026-12-13 18:46:04,211 INFO done: 832 ranked
+2026-12-15 14:23:40,564 INFO SEC contact check: length=39 has_at=True ascii=True words=4
+2026-12-15 14:23:40,652 INFO tickers on main exchanges: 6018 companies
+2026-12-15 14:23:54,111 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1585 MB)
+2026-12-15 14:24:18,702 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
+2026-12-15 14:26:47,809 INFO after prefilter: 2508
+2026-12-15 14:29:33,944 INFO prices: 2505 of 2508 tickers
+2026-12-15 14:31:41,767 INFO done: 831 ranked
