@@ -94,8 +94,5 @@ REIT_PARAMS = {
 TOP_N = 25
 HISTORY_TOP_N = 200
 
-# themes Liel follows closely: shown as a separate table in top.md
-THEMES = {
-    "cyber": ["CRWD", "PANW", "FTNT", "ZS", "NET", "OKTA", "S", "CHKP", "CYBR", "QLYS",
-              "TENB", "RPD", "VRNS", "GEN", "AKAM", "FFIV", "CVLT", "SAIL"],
-}
+# no theme tables: Liel wants no emphasis on any sector or theme (see CLAUDE.md, section 2)
+THEMES = {}
