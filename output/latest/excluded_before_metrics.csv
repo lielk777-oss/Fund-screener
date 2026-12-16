@@ -1286,7 +1286,7 @@ HIVE,HIVE Digital Technologies Ltd.,Financials,financial_other,model_financial_o
 RREV,RRE Ventures Acquisition Corp.,Financials,excluded,model_excluded
 BSRT,BSR Real Estate Investment Trust,Real Estate,reit,no_us_gaap_xbrl
 SZZL,Sizzle Acquisition Corp. II,Financials,excluded,model_excluded
-TLWR,Talawar Tx Inc.,Health Care,regular,no_us_gaap_xbrl
+TLWR,Talawar Tx Inc.,Health Care,regular,too_small_prefilter
 OBA,Oxley Bridge Acquisition Ltd,Financials,excluded,model_excluded
 PACH,Pioneer Acquisition I Corp,Financials,excluded,model_excluded
 NB,NIOCORP DEVELOPMENTS LTD,Materials,regular,too_small_prefilter
@@ -2326,7 +2326,7 @@ WWR,"WESTWATER RESOURCES, INC.",Materials,regular,too_small_prefilter
 CITR,CitroTech Inc.,Materials,regular,too_small_prefilter
 LFS,"LEIFRAS Co., Ltd.",Consumer Discretionary,regular,too_small_prefilter
 IMA,"ImageneBio, Inc.",Health Care,regular,too_small_prefilter
-DXR,DAXOR CORP,Other,regular,too_small_prefilter
+DXR,DAXOR CORP,Health Care,regular,too_small_prefilter
 FSHP,Flag Ship Acquisition Corp,Financials,excluded,model_excluded
 SDA,SunCar Technology Group Inc.,Consumer Discretionary,regular,less_than_5_years_of_reports
 MAMO,Massimo Group,Consumer Discretionary,regular,too_small_prefilter
