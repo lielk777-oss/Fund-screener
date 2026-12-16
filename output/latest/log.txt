@@ -1,7 +1,10 @@
-2026-12-15 14:23:40,564 INFO SEC contact check: length=39 has_at=True ascii=True words=4
-2026-12-15 14:23:40,652 INFO tickers on main exchanges: 6018 companies
-2026-12-15 14:23:54,111 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1585 MB)
-2026-12-15 14:24:18,702 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
-2026-12-15 14:26:47,809 INFO after prefilter: 2508
-2026-12-15 14:29:33,944 INFO prices: 2505 of 2508 tickers
-2026-12-15 14:31:41,767 INFO done: 831 ranked
+2026-12-16 04:42:30,946 INFO SEC contact check: length=39 has_at=True ascii=True words=4
+2026-12-16 04:42:31,061 INFO tickers on main exchanges: 6018 companies
+2026-12-16 04:42:46,487 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1585 MB)
+2026-12-16 04:42:55,961 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
+2026-12-16 04:44:49,219 INFO after prefilter: 2508
+2026-12-16 04:47:14,024 INFO prices: 2505 of 2508 tickers
+2026-12-16 04:47:14,032 INFO sectors: 2505 tickers, 0 to fetch from yfinance
+2026-12-16 04:47:14,032 INFO sectors: fetched 0, without sector 0
+2026-12-16 04:47:14,042 INFO sector sources: {'yfinance': 2502, 'sic': 5, 'override': 1}
+2026-12-16 04:48:56,811 INFO done: 831 ranked

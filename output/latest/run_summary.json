@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-15T14:23:40+00:00",
+  "run_utc": "2026-12-16T04:42:30+00:00",
   "stages": {
     "tickers": 6018,
     "after_prefilter": 2508,
@@ -10,6 +10,11 @@
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
     "ranked": 831
+  },
+  "sector_sources": {
+    "yfinance": 2502,
+    "sic": 5,
+    "override": 1
   },
   "gate_failures": {
     "market_cap_below_2B": 1113,
@@ -35,13 +40,19 @@
     "no_share_count": 26,
     "no_price_data": 3
   },
-  "latest_price_date": "2026-12-14",
+  "latest_price_date": "2026-12-15",
   "new_in_top": [
-    "CF",
-    "LULU"
+    "AOS",
+    "BCPC",
+    "MIDD",
+    "PAYC",
+    "TREX"
   ],
   "left_top": [
-    "EAT",
-    "VEEV"
+    "AM",
+    "CCK",
+    "CROX",
+    "IPAR",
+    "RSG"
   ]
 }
