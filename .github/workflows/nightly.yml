@@ -2,8 +2,11 @@ name: nightly-screen
 
 on:
   schedule:
-    # 01:30 UTC Tue-Sat = after every US trading day (Mon-Fri close)
+    # 01:17 UTC Tue-Sat = after every US trading day (Mon-Fri close)
     - cron: "17 1 * * 2-6"
+    # Backup in case GitHub skips the main schedule; it exits early
+    # if today's run already succeeded.
+    - cron: "47 3 * * 2-6"
   workflow_dispatch:
   push:
     paths:
@@ -22,17 +25,33 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Skip backup run if today's run already succeeded
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "47 3 * * 2-6" ] \
+             && git log -50 --format=%s | grep -qxF "screen $(date -u +%F) (success)"; then
+            echo "Today's run already succeeded - backup run skipped."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Run screener
         id: run
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
@@ -40,7 +59,7 @@ jobs:
         run: python -m screener.run
 
       - name: Save results to the repository
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "fund-screener-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
