@@ -1,64 +1,64 @@
-# Screen 2026-12-16
+# Screen 2026-12-17
 
 ## Top regular companies
 
 | # | ticker | name | sector | score | Q | V | M | R | G | flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PGNY | Progyny, Inc. | Health Care | 77.0 | 78 | 88 | 71 | 59 | 81 | goodwill_jump |
-| 2 | EXEL | EXELIXIS, INC. | Health Care | 74.7 | 72 | 83 | 77 | 71 | 67 |  |
-| 3 | SSD | Simpson Manufacturing Co., Inc. | Materials | 72.4 | 81 | 69 | 63 | 75 | 61 |  |
-| 4 | ANF | ABERCROMBIE & FITCH CO /DE/ | Consumer Discretionary | 70.6 | 72 | 65 | 91 | 52 | 78 | receivables_outpace_sales |
-| 5 | MAS | MASCO CORP /DE/ | Industrials | 70.0 | 78 | 74 | 83 | 49 | 44 | inventory_outpace_sales;debt_funded_growth |
-| 6 | CRUS | CIRRUS LOGIC, INC. | Technology | 69.9 | 69 | 82 | 33 | 86 | 76 |  |
-| 7 | CARG | CarGurus, Inc. | Communication Services | 69.6 | 81 | 76 | 50 | 70 | 42 |  |
-| 8 | DLTR | DOLLAR TREE, INC. | Consumer Staples | 67.9 | 79 | 75 | 62 | 42 | 60 |  |
-| 9 | AOS | SMITH A O CORP | Industrials | 67.9 | 63 | 96 | 39 | 67 | 59 |  |
-| 10 | TTC | TORO CO | Industrials | 67.8 | 69 | 63 | 90 | 56 | 61 |  |
-| 11 | DOCU | DOCUSIGN, INC. | Technology | 67.8 | 71 | 81 | 67 | 53 | 47 | receivables_outpace_sales |
-| 12 | MANH | MANHATTAN ASSOCIATES INC | Technology | 67.6 | 85 | 41 | 83 | 53 | 72 |  |
-| 13 | ADBE | ADOBE INC. | Technology | 67.6 | 80 | 96 | 19 | 46 | 59 | debt_jump |
-| 14 | CART | Maplebear Inc. | Consumer Staples | 67.3 | 70 | 67 | 71 | 69 | 52 |  |
-| 15 | CF | CF Industries Holdings, Inc. | Materials | 67.3 | 68 | 79 | 78 | 60 | 31 |  |
-| 16 | ABNB | Airbnb, Inc. | Consumer Discretionary | 67.0 | 69 | 43 | 93 | 70 | 73 |  |
-| 17 | HRMY | Harmony Biosciences Holdings, Inc. | Health Care | 66.9 | 73 | 90 | 18 | 62 | 68 |  |
-| 18 | RL | RALPH LAUREN CORP | Consumer Discretionary | 66.3 | 77 | 42 | 74 | 68 | 76 |  |
-| 19 | FIGS | FIGS, Inc. | Consumer Discretionary | 66.3 | 78 | 36 | 90 | 69 | 61 |  |
-| 20 | LULU | lululemon athletica inc. | Consumer Discretionary | 65.8 | 71 | 94 | 3 | 67 | 69 | receivables_outpace_sales;inventory_outpace_sales |
-| 21 | PAYC | Paycom Software, Inc. | Technology | 65.8 | 61 | 86 | 79 | 43 | 49 | receivables_outpace_sales;inventory_outpace_sales |
-| 22 | V | VISA INC. | Financials | 65.7 | 55 | 80 | 81 | 59 | 56 |  |
-| 23 | MIDD | MIDDLEBY Corp | Industrials | 65.6 | 64 | 84 | 72 | 40 | 53 |  |
-| 24 | BCPC | BALCHEM CORP | Materials | 65.6 | 65 | 58 | 65 | 81 | 66 | receivables_outpace_sales |
-| 25 | TREX | TREX CO INC | Industrials | 65.6 | 69 | 63 | 84 | 54 | 49 |  |
+| 1 | PGNY | Progyny, Inc. | Health Care | 77.2 | 78 | 88 | 73 | 59 | 81 | goodwill_jump |
+| 2 | EXEL | EXELIXIS, INC. | Health Care | 75.3 | 72 | 82 | 82 | 71 | 67 |  |
+| 3 | SSD | Simpson Manufacturing Co., Inc. | Materials | 73.4 | 81 | 71 | 67 | 74 | 60 |  |
+| 4 | MAS | MASCO CORP /DE/ | Industrials | 70.0 | 78 | 76 | 81 | 50 | 44 | inventory_outpace_sales;debt_funded_growth |
+| 5 | ANF | ABERCROMBIE & FITCH CO /DE/ | Consumer Discretionary | 69.9 | 72 | 66 | 86 | 52 | 78 | receivables_outpace_sales |
+| 6 | CRUS | CIRRUS LOGIC, INC. | Technology | 69.5 | 69 | 81 | 31 | 86 | 76 |  |
+| 7 | CARG | CarGurus, Inc. | Communication Services | 69.3 | 81 | 75 | 50 | 70 | 42 |  |
+| 8 | DOCU | DOCUSIGN, INC. | Technology | 68.3 | 71 | 81 | 71 | 53 | 47 | receivables_outpace_sales |
+| 9 | MANH | MANHATTAN ASSOCIATES INC | Technology | 68.1 | 85 | 44 | 82 | 54 | 72 |  |
+| 10 | TTC | TORO CO | Industrials | 67.6 | 69 | 64 | 87 | 56 | 61 |  |
+| 11 | CART | Maplebear Inc. | Consumer Staples | 67.4 | 69 | 67 | 73 | 69 | 52 |  |
+| 12 | ADBE | ADOBE INC. | Technology | 67.4 | 80 | 96 | 17 | 46 | 59 | debt_jump |
+| 13 | DLTR | DOLLAR TREE, INC. | Consumer Staples | 67.3 | 79 | 73 | 63 | 41 | 60 |  |
+| 14 | FIGS | FIGS, Inc. | Consumer Discretionary | 67.2 | 78 | 35 | 97 | 69 | 61 |  |
+| 15 | CF | CF Industries Holdings, Inc. | Materials | 67.1 | 68 | 79 | 76 | 60 | 30 |  |
+| 16 | HRMY | Harmony Biosciences Holdings, Inc. | Health Care | 67.0 | 73 | 90 | 19 | 62 | 68 |  |
+| 17 | ABNB | Airbnb, Inc. | Consumer Discretionary | 67.0 | 69 | 44 | 93 | 70 | 73 |  |
+| 18 | AOS | SMITH A O CORP | Industrials | 67.0 | 63 | 96 | 33 | 67 | 59 |  |
+| 19 | PAYC | Paycom Software, Inc. | Technology | 66.6 | 60 | 86 | 83 | 43 | 49 | receivables_outpace_sales;inventory_outpace_sales |
+| 20 | RL | RALPH LAUREN CORP | Consumer Discretionary | 66.1 | 77 | 41 | 73 | 68 | 76 |  |
+| 21 | BCPC | BALCHEM CORP | Materials | 66.0 | 65 | 60 | 64 | 81 | 66 | receivables_outpace_sales |
+| 22 | TREX | TREX CO INC | Industrials | 65.9 | 69 | 67 | 80 | 54 | 49 |  |
+| 23 | V | VISA INC. | Financials | 65.8 | 55 | 80 | 81 | 59 | 56 |  |
+| 24 | ALRM | Alarm.com Holdings, Inc. | Technology | 65.8 | 53 | 71 | 81 | 75 | 62 | receivables_outpace_sales;goodwill_jump |
+| 25 | LULU | lululemon athletica inc. | Consumer Discretionary | 65.7 | 71 | 94 | 2 | 68 | 69 | receivables_outpace_sales;inventory_outpace_sales |
 
 ## Top bank
 
 | ticker | name | score | flags |
 |---|---|---|---|
-| FBP | FIRST BANCORP /PR/ | 80.6 |  |
-| AX | Axos Financial, Inc. | 79.9 |  |
-| ZION | ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/ | 73.3 |  |
-| COLB | COLUMBIA BANKING SYSTEM, INC. | 70.5 |  |
-| UMBF | UMB FINANCIAL CORP | 69.5 |  |
+| FBP | FIRST BANCORP /PR/ | 80.4 |  |
+| AX | Axos Financial, Inc. | 79.7 |  |
+| ZION | ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/ | 74.4 |  |
+| COLB | COLUMBIA BANKING SYSTEM, INC. | 70.4 |  |
+| UMBF | UMB FINANCIAL CORP | 70.4 |  |
 
 ## Top insurance
 
 | ticker | name | score | flags |
 |---|---|---|---|
 | LNC | LINCOLN NATIONAL CORP | 74.4 |  |
-| HG | Hamilton Insurance Group, Ltd. | 72.8 |  |
-| HCI | HCI Group, Inc. | 72.4 |  |
-| NMIH | NMI Holdings, Inc. | 71.5 |  |
-| ALL | ALLSTATE CORP | 68.8 |  |
+| HCI | HCI Group, Inc. | 72.9 |  |
+| HG | Hamilton Insurance Group, Ltd. | 72.4 |  |
+| NMIH | NMI Holdings, Inc. | 71.8 |  |
+| ALL | ALLSTATE CORP | 68.6 |  |
 
 ## Top reit
 
 | ticker | name | score | flags |
 |---|---|---|---|
-| LTC | LTC PROPERTIES INC | 79.1 |  |
-| HST | HOST HOTELS & RESORTS, INC. | 73.5 |  |
-| AKR | ACADIA REALTY TRUST | 73.5 |  |
-| VNO | VORNADO REALTY TRUST | 70.8 |  |
-| FRT | FEDERAL REALTY INVESTMENT TRUST | 70.5 |  |
+| LTC | LTC PROPERTIES INC | 78.3 |  |
+| HST | HOST HOTELS & RESORTS, INC. | 73.2 |  |
+| AKR | ACADIA REALTY TRUST | 73.1 |  |
+| VNO | VORNADO REALTY TRUST | 70.5 |  |
+| FRT | FEDERAL REALTY INVESTMENT TRUST | 70.0 |  |
 
-New in top 25: -
-Left top 25: -
+New in top 25: ALRM
+Left top 25: MIDD

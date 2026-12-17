@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-16T12:26:10+00:00",
+  "run_utc": "2026-12-17T04:42:11+00:00",
   "stages": {
-    "tickers": 6018,
+    "tickers": 6020,
     "after_prefilter": 2508,
     "with_prices": 2505,
     "with_metrics": 2505,
-    "passed_gates_regular": 651,
+    "passed_gates_regular": 648,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 831
+    "ranked": 828
   },
   "sector_sources": {
     "yfinance": 2502,
@@ -17,15 +17,15 @@
     "override": 1
   },
   "gate_failures": {
-    "market_cap_below_2B": 1112,
-    "net_debt_to_ebitda_above_4": 167,
-    "interest_coverage_below_1.5": 81,
-    "negative_operating_cash_flow_3_of_5_years": 74,
-    "share_count_suspect_check_manually": 50,
+    "market_cap_below_2B": 1108,
+    "net_debt_to_ebitda_above_4": 166,
+    "interest_coverage_below_1.5": 82,
+    "negative_operating_cash_flow_3_of_5_years": 76,
+    "share_count_suspect_check_manually": 53,
     "debt_to_equity_above_2": 48,
-    "beneish_m_manipulation_risk": 32,
+    "beneish_m_manipulation_risk": 33,
+    "negative_equity": 29,
     "altman_z_distress_zone": 29,
-    "negative_equity": 28,
     "too_many_missing_parameters": 19,
     "liquidity_below_10M": 19,
     "losses_3_of_5_years": 9,
@@ -33,14 +33,18 @@
   },
   "prefilter_exclusions": {
     "too_small_prefilter": 1841,
-    "no_us_gaap_xbrl": 705,
+    "no_us_gaap_xbrl": 706,
     "model_financial_other": 433,
-    "model_excluded": 276,
+    "model_excluded": 277,
     "less_than_5_years_of_reports": 229,
     "no_share_count": 26,
     "no_price_data": 3
   },
-  "latest_price_date": "2026-12-15",
-  "new_in_top": [],
-  "left_top": []
+  "latest_price_date": "2026-12-16",
+  "new_in_top": [
+    "ALRM"
+  ],
+  "left_top": [
+    "MIDD"
+  ]
 }
