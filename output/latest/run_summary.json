@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-17T04:42:11+00:00",
+  "run_utc": "2026-12-17T07:19:34+00:00",
   "stages": {
     "tickers": 6020,
     "after_prefilter": 2508,
     "with_prices": 2505,
     "with_metrics": 2505,
-    "passed_gates_regular": 648,
+    "passed_gates_regular": 647,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 828
+    "ranked": 827
   },
   "sector_sources": {
     "yfinance": 2502,
@@ -23,7 +23,7 @@
     "negative_operating_cash_flow_3_of_5_years": 76,
     "share_count_suspect_check_manually": 53,
     "debt_to_equity_above_2": 48,
-    "beneish_m_manipulation_risk": 33,
+    "beneish_m_manipulation_risk": 34,
     "negative_equity": 29,
     "altman_z_distress_zone": 29,
     "too_many_missing_parameters": 19,
@@ -41,10 +41,6 @@
     "no_price_data": 3
   },
   "latest_price_date": "2026-12-16",
-  "new_in_top": [
-    "ALRM"
-  ],
-  "left_top": [
-    "MIDD"
-  ]
+  "new_in_top": [],
+  "left_top": []
 }
