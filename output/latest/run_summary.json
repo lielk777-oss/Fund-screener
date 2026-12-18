@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-17T07:19:34+00:00",
+  "run_utc": "2026-12-18T04:42:18+00:00",
   "stages": {
     "tickers": 6020,
     "after_prefilter": 2508,
     "with_prices": 2505,
     "with_metrics": 2505,
-    "passed_gates_regular": 647,
+    "passed_gates_regular": 650,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 827
+    "ranked": 829
   },
   "sector_sources": {
     "yfinance": 2502,
@@ -17,17 +17,17 @@
     "override": 1
   },
   "gate_failures": {
-    "market_cap_below_2B": 1108,
-    "net_debt_to_ebitda_above_4": 166,
+    "market_cap_below_2B": 1104,
+    "net_debt_to_ebitda_above_4": 167,
     "interest_coverage_below_1.5": 82,
-    "negative_operating_cash_flow_3_of_5_years": 76,
+    "negative_operating_cash_flow_3_of_5_years": 77,
     "share_count_suspect_check_manually": 53,
     "debt_to_equity_above_2": 48,
     "beneish_m_manipulation_risk": 34,
     "negative_equity": 29,
     "altman_z_distress_zone": 29,
-    "too_many_missing_parameters": 19,
-    "liquidity_below_10M": 19,
+    "too_many_missing_parameters": 20,
+    "liquidity_below_10M": 18,
     "losses_3_of_5_years": 9,
     "restatement_non_reliance_8K_4.02": 6
   },
@@ -40,7 +40,11 @@
     "no_share_count": 26,
     "no_price_data": 3
   },
-  "latest_price_date": "2026-12-16",
-  "new_in_top": [],
-  "left_top": []
+  "latest_price_date": "2026-12-17",
+  "new_in_top": [
+    "ZWS"
+  ],
+  "left_top": [
+    "BCPC"
+  ]
 }
