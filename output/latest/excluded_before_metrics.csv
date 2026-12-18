@@ -1251,7 +1251,7 @@ LEO,"BNY MELLON STRATEGIC MUNICIPALS, INC.",Other,regular,no_us_gaap_xbrl
 ERII,"Energy Recovery, Inc.",Industrials,regular,too_small_prefilter
 CV,"CapsoVision, Inc",Health Care,regular,too_small_prefilter
 JXG,JX Luxventure Group Inc.,Industrials,regular,too_small_prefilter
-ELRY,"Elroy Air, Inc.",Technology,regular,too_small_prefilter
+ELRY,"Elroy Air, Inc.",Industrials,regular,too_small_prefilter
 AMAC,AMR Resources Acquisition Corp.,Financials,excluded,model_excluded
 CDRO,"Codere Online Luxembourg, S.A.",Consumer Discretionary,regular,no_us_gaap_xbrl
 OPI,OFFICE PROPERTIES INCOME TRUST,Real Estate,regular,too_small_prefilter
