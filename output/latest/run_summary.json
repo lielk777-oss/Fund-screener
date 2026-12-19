@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-19T06:13:12+00:00",
+  "run_utc": "2026-12-19T17:09:41+00:00",
   "stages": {
     "tickers": 6021,
     "after_prefilter": 2506,
@@ -41,14 +41,6 @@
     "no_price_data": 3
   },
   "latest_price_date": "2026-12-18",
-  "new_in_top": [
-    "LPG",
-    "MIDD",
-    "SM"
-  ],
-  "left_top": [
-    "ALRM",
-    "PAYC",
-    "V"
-  ]
+  "new_in_top": [],
+  "left_top": []
 }

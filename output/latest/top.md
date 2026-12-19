@@ -60,5 +60,5 @@
 | VNO | VORNADO REALTY TRUST | 71.0 |  |
 | HIW | HIGHWOODS PROPERTIES, INC. | 70.1 |  |
 
-New in top 25: LPG, MIDD, SM
-Left top 25: ALRM, PAYC, V
+New in top 25: -
+Left top 25: -
