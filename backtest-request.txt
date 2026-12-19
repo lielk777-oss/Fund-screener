@@ -1,2 +1,1 @@
-BACKTEST_LIMIT=60
-# trial 2: split + share-count fixes
+# full run (all companies), 2015-01 .. today
