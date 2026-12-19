@@ -19,6 +19,7 @@ FAMILIES = list(C.WEIGHTS)
 def load():
     panel = pd.read_csv(os.path.join(BT, "panel.csv.gz"), parse_dates=["date"])
     px = pd.read_csv(os.path.join(BT, "prices_monthly.csv.gz"), index_col=0, parse_dates=True)
+    px.index.name, px.columns.name = None, None
     return panel, px
 
 
@@ -128,10 +129,10 @@ def main(include_test=False):
               f"(at ~0.2% per trade side this costs about {np.mean(turn) * 12 * 0.004:.1%} a year)."]
 
     # deciles of the score: does a higher score mean a higher return?
-    b = base.merge(fwd3.stack().rename("fwd3").reset_index().rename(columns={"level_0": "date", "level_1": "ticker"}),
-                   on=["date", "ticker"], how="left")
-    b = b.merge(fwd12.stack().rename("fwd12").reset_index().rename(columns={"level_0": "date", "level_1": "ticker"}),
-                on=["date", "ticker"], how="left")
+    def long(f, name):
+        return f.rename_axis(index="date", columns="ticker").stack().rename(name).reset_index()
+    b = base.merge(long(fwd3, "fwd3"), on=["date", "ticker"], how="left")
+    b = b.merge(long(fwd12, "fwd12"), on=["date", "ticker"], how="left")
     b["decile"] = b.groupby("date")["score"].transform(lambda s: pd.qcut(s.rank(method="first"), 10, labels=False) + 1)
     dec = b.groupby(["date", "decile"])[["fwd3", "fwd12"]].mean().groupby("decile").mean()
     lines += ["", "## Return by score decile (10 = highest score)", "",
