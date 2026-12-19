@@ -1,58 +1,54 @@
 {
-  "run_utc": "2026-12-15T19:33:53+00:00",
+  "run_utc": "2026-12-19T06:13:12+00:00",
   "stages": {
-    "tickers": 6018,
-    "after_prefilter": 2508,
-    "with_prices": 2505,
-    "with_metrics": 2505,
-    "passed_gates_regular": 648,
+    "tickers": 6021,
+    "after_prefilter": 2506,
+    "with_prices": 2503,
+    "with_metrics": 2503,
+    "passed_gates_regular": 658,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 828
+    "ranked": 837
   },
   "sector_sources": {
-    "yfinance": 2502,
-    "sic": 5,
+    "yfinance": 2501,
+    "sic": 4,
     "override": 1
   },
   "gate_failures": {
-    "market_cap_below_2B": 1114,
-    "net_debt_to_ebitda_above_4": 167,
+    "market_cap_below_2B": 1095,
+    "net_debt_to_ebitda_above_4": 168,
     "interest_coverage_below_1.5": 81,
-    "negative_operating_cash_flow_3_of_5_years": 75,
-    "share_count_suspect_check_manually": 50,
-    "debt_to_equity_above_2": 48,
-    "beneish_m_manipulation_risk": 32,
-    "negative_equity": 29,
-    "altman_z_distress_zone": 29,
-    "too_many_missing_parameters": 19,
-    "liquidity_below_10M": 18,
+    "negative_operating_cash_flow_3_of_5_years": 77,
+    "share_count_suspect_check_manually": 53,
+    "debt_to_equity_above_2": 47,
+    "beneish_m_manipulation_risk": 35,
+    "negative_equity": 28,
+    "altman_z_distress_zone": 26,
+    "liquidity_below_10M": 21,
+    "too_many_missing_parameters": 20,
     "losses_3_of_5_years": 9,
     "restatement_non_reliance_8K_4.02": 6
   },
   "prefilter_exclusions": {
-    "too_small_prefilter": 1840,
-    "no_us_gaap_xbrl": 706,
+    "too_small_prefilter": 1842,
+    "no_us_gaap_xbrl": 707,
     "model_financial_other": 433,
-    "model_excluded": 276,
-    "less_than_5_years_of_reports": 229,
+    "model_excluded": 279,
+    "less_than_5_years_of_reports": 228,
     "no_share_count": 26,
     "no_price_data": 3
   },
-  "latest_price_date": "2026-12-15",
+  "latest_price_date": "2026-12-18",
   "new_in_top": [
-    "AOS",
-    "BCPC",
-    "LOGI",
-    "PAYC",
-    "ZWS"
+    "LPG",
+    "MIDD",
+    "SM"
   ],
   "left_top": [
-    "AM",
-    "CCK",
-    "CROX",
-    "IPAR",
-    "RSG"
+    "ALRM",
+    "PAYC",
+    "V"
   ]
 }
