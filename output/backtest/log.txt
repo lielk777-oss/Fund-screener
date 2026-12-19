@@ -1,13 +1,11 @@
-2026-12-19 17:24:10,757 INFO backtest: 143 month-ends 2015-01-31 .. 2026-11-30
-2026-12-19 17:24:10,757 INFO SEC contact check: length=39 has_at=True ascii=True words=4
-2026-12-19 17:24:11,077 INFO tickers on main exchanges: 6021 companies
-2026-12-19 17:24:16,866 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
-2026-12-19 17:24:24,075 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1587 MB)
-2026-12-19 17:26:30,919 INFO candidates: 60 companies
-2026-12-19 17:26:31,766 INFO Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
-2026-12-19 17:26:36,243 INFO history: 62 of 62 tickers
-2026-12-19 17:27:05,194 INFO companies done: 0/60, rows 143, 3 min
-2026-12-19 17:27:16,967 INFO panel rows: 2719
-/home/runner/work/Fund-screener/Fund-screener/screener/backtest.py:269: Pandas4Warning: Timestamp.utcnow is deprecated and will be removed in a future version. Use Timestamp.now('UTC') instead.
-  summary = {"limit": limit, "run_utc": pd.Timestamp.utcnow().isoformat(timespec="seconds"), "dates": len(dates),
-2026-12-19 17:27:35,205 INFO backtest done: {'limit': 60, 'run_utc': '2026-12-19T17:27:35+00:00', 'dates': 143, 'first': '2015-01-31', 'last': '2026-11-30', 'candidates': 60, 'with_prices': 60, 'panel_rows': 2719, 'passed_gates_rows': 1910, 'minutes': 3.4}
+2026-12-19 17:29:09,321 INFO backtest: 143 month-ends 2015-01-31 .. 2026-11-30
+2026-12-19 17:29:09,321 INFO SEC contact check: length=39 has_at=True ascii=True words=4
+2026-12-19 17:29:09,495 INFO tickers on main exchanges: 6021 companies
+2026-12-19 17:29:29,294 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
+2026-12-19 17:29:50,252 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1587 MB)
+2026-12-19 17:31:41,122 INFO candidates: 60 companies
+2026-12-19 17:31:41,658 INFO Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-19 17:31:47,979 INFO history: 62 of 62 tickers
+2026-12-19 17:32:10,161 INFO companies done: 0/60, rows 143, 3 min
+2026-12-19 17:32:19,280 INFO panel rows: 2719
+2026-12-19 17:32:33,245 INFO backtest done: {'limit': 60, 'run_utc': '2026-12-19T17:32:33+00:00', 'dates': 143, 'first': '2015-01-31', 'last': '2026-11-30', 'candidates': 60, 'with_prices': 60, 'panel_rows': 2719, 'passed_gates_rows': 1908, 'minutes': 3.4}

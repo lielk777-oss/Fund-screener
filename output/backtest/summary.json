@@ -1,12 +1,12 @@
 {
   "limit": 60,
-  "run_utc": "2026-12-19T17:27:35+00:00",
+  "run_utc": "2026-12-19T17:32:33+00:00",
   "dates": 143,
   "first": "2015-01-31",
   "last": "2026-11-30",
   "candidates": 60,
   "with_prices": 60,
   "panel_rows": 2719,
-  "passed_gates_rows": 1910,
+  "passed_gates_rows": 1908,
   "minutes": 3.4
 }
