@@ -54,3 +54,32 @@ def test_month_ends_and_test_split():
     d = B.month_ends("2015-01-31", "2015-04-15")
     assert d == [date(2015, 1, 31), date(2015, 2, 28), date(2015, 3, 31)]
     assert C.BACKTEST_START < C.BACKTEST_TEST_START
+
+
+def test_report_runs_on_synthetic_panel(tmp_path):
+    from screener import backtest_report as R
+    rng = np.random.default_rng(1)
+    dates = B.month_ends("2016-01-31", "2018-12-31")
+    rows = []
+    for d in dates:
+        for i in range(60):
+            r = {"date": d.isoformat(), "ticker": f"T{i}", "cik": i, "sector": "Technology", "sic": 1,
+                 "market_cap": 3e9, "avg_dollar_volume": 2e7, "price": 10, "revenue_ttm": 1e9,
+                 "fcf_ttm": 1e8, "sbc_ttm": 1e7, "net_income_ttm": 1e8, "exclusion_reason": None}
+            r.update({p: rng.normal() for p in C.PARAMS})
+            rows.append(r)
+    panel = pd.DataFrame(rows)
+    sc = B.score_panel(panel)
+    panel = panel.merge(sc[["date", "ticker", "score", "rank", "peer_group"] + [f"{f}_score" for f in C.WEIGHTS]],
+                        on=["date", "ticker"], how="left")
+    idx = pd.date_range("2015-12-31", "2019-12-31", freq="ME")
+    px = pd.DataFrame({f"T{i}": 100 * np.cumprod(1 + rng.normal(0.005, 0.05, len(idx))) for i in range(60)}, index=idx)
+    px.loc["2017-06-30":, "T3"] = np.nan          # a company that disappears
+    panel.to_csv(tmp_path / "panel.csv.gz", index=False)
+    px.to_csv(tmp_path / "prices_monthly.csv.gz")
+    R.BT = str(tmp_path)
+    R.main()
+    text = (tmp_path / "report_practice.md").read_text()
+    assert "current model: top 25" in text and "decile" in text
+    fwd = R.forward_returns(px, 1)
+    assert np.isnan(fwd.loc["2017-06-30", "T3"])     # no position once prices stop
