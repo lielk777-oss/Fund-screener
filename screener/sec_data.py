@@ -88,7 +88,10 @@ def submission_summary(sub: dict, today: date):
     cutoff = (today - timedelta(days=365)).isoformat()
     flags = []
     last_report = None
+    asof = today.isoformat()
     for f, d, it in zip(forms, dates, items):
+        if d > asof:            # point-in-time (backtests): ignore filings after `today`
+            continue
         if f in ("10-K", "10-Q") and last_report is None:
             last_report = d
         if d < cutoff:

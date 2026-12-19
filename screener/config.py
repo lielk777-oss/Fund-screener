@@ -119,3 +119,11 @@ HISTORY_TOP_N = 200
 
 # no theme tables: Liel wants no emphasis on any sector or theme (see CLAUDE.md, section 2)
 THEMES = {}
+
+# ---- backtest (CLAUDE.md, section 7, task 7) ----
+BACKTEST_START = "2015-01-31"          # first month-end scored
+BACKTEST_TEST_START = "2022-01-01"     # results from here on are the held-out "exam" period
+BACKTEST_PRICE_START = "2009-01-01"    # prices needed for 5-year history and 12-month momentum
+BACKTEST_STALE_DAYS = 200              # skip a company whose latest balance sheet is older than this
+BACKTEST_SURVIVOR_MIN_REVENUE = 500_000_000   # delisted filers this big are counted as missing
+BACKTEST_BENCHMARKS = ["SPY", "RSP"]   # S&P 500, S&P 500 equal weight

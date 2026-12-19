@@ -30,6 +30,7 @@ T = {
     "buyback": ["PaymentsForRepurchaseOfCommonStock"],
     "issue": ["ProceedsFromIssuanceOfCommonStock"],
     "sga": ["SellingGeneralAndAdministrativeExpense"],
+    "sbc": ["ShareBasedCompensation", "AllocatedShareBasedCompensationExpense"],
     "assets": ["Assets"],
     "ca": ["AssetsCurrent"],
     "cl": ["LiabilitiesCurrent"],
@@ -109,6 +110,7 @@ class Fund:
         self.div_ttm = g("div") or 0.0
         self.buyback_ttm = g("buyback") or 0.0
         self.issue_ttm = g("issue") or 0.0
+        self.sbc_ttm = g("sbc")
 
         L = lambda k: f.latest(T[k])
         self.assets, self.bs_date = L("assets")
@@ -327,6 +329,7 @@ def regular(F: Fund, px):
     out["ebit_to_ev"] = sdiv(ebit, ev) if ev and ev > 0 else None
     fcf = None if ocf is None else ocf - (F.capex_ttm or 0)
     out["fcf_ttm"] = fcf
+    out["sbc_ttm"] = F.sbc_ttm          # information only (not scored)
     out["fcf_yield"] = sdiv(fcf, mcap)
     out["shareholder_yield"] = sdiv(F.div_ttm + F.buyback_ttm - F.issue_ttm, mcap)
     out["pe_ttm"] = sdiv(mcap, ni) if ni and ni > 0 else None

@@ -39,7 +39,7 @@ KEY_COLS = ["ticker", "name", "sector", "sector_source", "industry", "peer_group
             "roe", "roa", "nim_proxy", "efficiency_ratio", "provision_to_loans", "loans_to_deposits",
             "price_to_tangible_book", "roe_to_ptbv", "price_to_book", "earnings_yield", "combined_ratio_proxy",
             "investment_yield", "bvps_cagr_3y", "ffo_yield", "ffo_payout", "ffo_per_share_cagr_3y",
-            "revenue_ttm", "ebit_ttm", "net_income_ttm", "ocf_ttm", "fcf_ttm", "debt", "cash_and_sti",
+            "revenue_ttm", "ebit_ttm", "net_income_ttm", "ocf_ttm", "fcf_ttm", "sbc_ttm", "debt", "cash_and_sti",
             "equity", "assets", "flags", "reaction_last_report", "last_report_date", "price",
             "price_date", "missing_params", "exclusion_reason", "cik"]
 

@@ -1,0 +1,56 @@
+name: backtest
+
+# Manual, not nightly. Push a change to backtest-request.txt (on any branch) to run it.
+# Lines of KEY=VALUE in that file become environment variables, e.g.
+#   BACKTEST_LIMIT=60        trial run on 60 companies
+#   BACKTEST_FROM=2019-01-31 start later
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backtest-request.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backtest
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Read request
+        run: grep -E '^[A-Z_]+=[A-Za-z0-9_.:-]*$' backtest-request.txt >> "$GITHUB_ENV" || true
+
+      - name: Run backtest
+        id: run
+        continue-on-error: true
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          WORK_DIR: /tmp/screener
+        run: set -o pipefail; python -m screener.backtest 2>&1 | tee /tmp/backtest_log.txt
+
+      - name: Save results to the repository
+        if: always()
+        run: |
+          mkdir -p output/backtest
+          tail -n 300 /tmp/backtest_log.txt > output/backtest/log.txt || true
+          git config user.name "fund-screener-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/backtest
+          git commit -m "backtest $(date -u +%F) (${{ steps.run.outcome }})" || echo "nothing to commit"
+          git pull --rebase --autostash
+          git push

@@ -18,8 +18,10 @@ def _d(s):
 
 
 class Facts:
-    def __init__(self, cf: dict):
+    def __init__(self, cf: dict, as_of: date | None = None):
+        """as_of: see only facts filed on or before this date (point-in-time, for backtests)."""
         self.cf = cf or {}
+        self.as_of = as_of.isoformat() if as_of else None
         self.gaap = self.cf.get("facts", {}).get("us-gaap", {})
         self.dei = self.cf.get("facts", {}).get("dei", {})
         self._cache = {}
@@ -31,6 +33,8 @@ class Facts:
         if not node:
             return []
         rows = node.get("units", {}).get(unit, [])
+        if self.as_of:
+            rows = [r for r in rows if r.get("filed", "9999") <= self.as_of]
         return [r for r in rows if r.get("form") in GOOD_FORMS or taxonomy == "dei"]
 
     def _merged(self, tags, unit="USD", duration=True):
@@ -117,7 +121,7 @@ class Facts:
     # ---------- shares ----------
     def shares_outstanding(self):
         """Latest total shares (sums share classes reported for the same date)."""
-        rows = self.dei.get("EntityCommonStockSharesOutstanding", {}).get("units", {}).get("shares", [])
+        rows = self._entries("EntityCommonStockSharesOutstanding", unit="shares", taxonomy="dei")
         if rows:
             # group by (end, accn): share classes reported in one filing are summed
             by_key = {}

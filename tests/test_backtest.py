@@ -1,0 +1,56 @@
+"""Point-in-time correctness for the backtest. Offline."""
+from datetime import date
+
+import numpy as np
+import pandas as pd
+
+from screener import config as C
+C.SEC_USER_AGENT = C.SEC_USER_AGENT or "test test@example.com"   # sec_data refuses to import without one
+from screener import backtest as B  # noqa: E402
+from screener.facts import Facts    # noqa: E402
+
+
+def _cf():
+    def e(val, end, filed, start=None, form="10-K"):
+        r = {"val": val, "end": end, "filed": filed, "form": form, "accn": filed}
+        if start:
+            r["start"] = start
+        return r
+    rev = [e(100, "2019-12-31", "2020-02-20", "2019-01-01"),
+           e(120, "2020-12-31", "2021-02-20", "2020-01-01"),
+           e(999, "2019-12-31", "2021-02-20", "2019-01-01")]     # 2019 restated in the 2021 filing
+    return {"facts": {"us-gaap": {"Revenues": {"units": {"USD": rev}}},
+                      "dei": {"EntityCommonStockSharesOutstanding": {"units": {"shares": [
+                          {"val": 10, "end": "2020-02-01", "filed": "2020-02-20", "form": "10-K"},
+                          {"val": 40, "end": "2021-02-01", "filed": "2021-02-20", "form": "10-K"}]}}}}}
+
+
+def test_facts_as_of_hides_later_filings():
+    f = Facts(_cf(), as_of=date(2020, 6, 30))
+    assert f.annual(["Revenues"]) == {date(2019, 12, 31): 100.0}      # no 2020 year, no restatement
+    assert f.shares_outstanding()[0] == 10
+    now = Facts(_cf())
+    assert now.annual(["Revenues"])[date(2019, 12, 31)] == 999.0      # today: latest filed value
+    assert now.shares_outstanding()[0] == 40
+
+
+def test_frame_as_of_undoes_later_splits():
+    idx = pd.bdate_range("2020-01-01", "2020-12-31")
+    # traded at 100 all year, 4:1 split on 2020-09-01 -> yfinance shows 25 before the split
+    close = pd.Series(np.where(idx < "2020-09-01", 25.0, 25.0), index=idx)
+    vol = pd.Series(np.where(idx < "2020-09-01", 400.0, 400.0), index=idx)   # adjusted volume
+    df = pd.DataFrame({"Close": close, "Adj Close": close * 0.98, "Volume": vol})
+    splits = pd.Series([4.0], index=pd.DatetimeIndex(["2020-09-01"]))
+    before = B.frame_as_of(df, date(2020, 6, 30), splits)
+    assert abs(before["Close"].iloc[-1] - 100.0) < 1e-9                       # the real traded price
+    assert abs(before["Volume"].iloc[-1] - 100.0) < 1e-9                      # real share volume
+    assert abs((before["Close"] * before["Volume"]).iloc[-1] - 25 * 400) < 1e-6   # dollar volume unchanged
+    after = B.frame_as_of(df, date(2020, 12, 31), splits)
+    assert abs(after["Close"].iloc[-1] - 25.0) < 1e-9
+    assert B.frame_as_of(df, date(2019, 6, 30), splits) is None              # no prices yet
+
+
+def test_month_ends_and_test_split():
+    d = B.month_ends("2015-01-31", "2015-04-15")
+    assert d == [date(2015, 1, 31), date(2015, 2, 28), date(2015, 3, 31)]
+    assert C.BACKTEST_START < C.BACKTEST_TEST_START
