@@ -83,3 +83,10 @@ def test_report_runs_on_synthetic_panel(tmp_path):
     assert "current model: top 25" in text and "decile" in text
     fwd = R.forward_returns(px, 1)
     assert np.isnan(fwd.loc["2017-06-30", "T3"])     # no position once prices stop
+
+
+def test_split_between_filing_and_price_date():
+    splits = pd.Series([2.0], index=pd.DatetimeIndex(["2024-12-13"]))
+    assert B.split_factor_between(splits, date(2024, 10, 31), date(2024, 12, 31)) == 2.0   # ETR-like case
+    assert B.split_factor_between(splits, date(2025, 1, 31), date(2025, 2, 28)) == 1.0
+    assert B.split_factor_between(splits, None, date(2025, 2, 28)) == 1.0

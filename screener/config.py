@@ -127,3 +127,4 @@ BACKTEST_PRICE_START = "2009-01-01"    # prices needed for 5-year history and 12
 BACKTEST_STALE_DAYS = 200              # skip a company whose latest balance sheet is older than this
 BACKTEST_SURVIVOR_MIN_REVENUE = 500_000_000   # delisted filers this big are counted as missing
 BACKTEST_BENCHMARKS = ["SPY", "RSP"]   # S&P 500, S&P 500 equal weight
+BACKTEST_MAX_MCAP_TO_REVENUE = 200      # above this the reported share count is wrong (seen: STAA 2019)

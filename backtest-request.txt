@@ -1,1 +1,2 @@
 BACKTEST_LIMIT=60
+# trial 2: split + share-count fixes

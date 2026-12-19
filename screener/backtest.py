@@ -54,6 +54,14 @@ def split_factor_after(splits: pd.Series, d: date) -> float:
     return float(np.prod(s.values)) if len(s) else 1.0
 
 
+def split_factor_between(splits: pd.Series, a: date, b: date) -> float:
+    """Product of split ratios in (a, b]: shares reported on day a, priced on day b."""
+    if splits is None or splits.empty or a is None:
+        return 1.0
+    s = splits[(splits.index.date > a) & (splits.index.date <= b) & (splits > 0)]
+    return float(np.prod(s.values)) if len(s) else 1.0
+
+
 def frame_as_of(df: pd.DataFrame, d: date, splits: pd.Series):
     """Close/Volume as yfinance would have shown them on day d.
 
@@ -132,6 +140,8 @@ def company_rows(job):
         fr = frame_as_of(px_df, d, splits) if px_df is not None else None
         if fr is None:
             continue
+        # a split after the filing's share count date: restate the count to the price's basis
+        F.shares *= split_factor_between(splits, F.shares_date, d)
         try:
             px = P.price_info(fr)
             m = M.regular(F, px)
@@ -144,6 +154,8 @@ def company_rows(job):
         m["price"] = px["price"]
         m["filing_flags"] = SD.submission_summary(sub, d).get("filing_flags", []) if sub else []
         m["exclusion_reason"] = S.gate_regular(m)
+        if not m["exclusion_reason"] and m.get("revenue_ttm") and m["market_cap"] / m["revenue_ttm"] > C.BACKTEST_MAX_MCAP_TO_REVENUE:
+            m["exclusion_reason"] = "share_count_suspect_check_manually"   # share count far too high
         rows.append({c: m.get(c) for c in PANEL_COLS})
     return rows
 
@@ -266,7 +278,7 @@ def main():
     last_seen.rename("last_price_date").to_csv(os.path.join(OUT, "last_price_date.csv"))
     surv.groupby("date").size().rename("missing_large_filers").to_csv(os.path.join(OUT, "survivorship.csv"))
 
-    summary = {"limit": limit, "run_utc": pd.Timestamp.utcnow().isoformat(timespec="seconds"), "dates": len(dates),
+    summary = {"limit": limit, "run_utc": pd.Timestamp.now("UTC").isoformat(timespec="seconds"), "dates": len(dates),
                "first": dates[0].isoformat(), "last": dates[-1].isoformat(), "candidates": len(bases),
                "with_prices": len(jobs), "panel_rows": int(len(panel)),
                "passed_gates_rows": int(panel["exclusion_reason"].isna().sum()),
