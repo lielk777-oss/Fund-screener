@@ -130,3 +130,13 @@ BACKTEST_BENCHMARKS = ["SPY", "RSP"]   # S&P 500, S&P 500 equal weight
 BACKTEST_MAX_MCAP_TO_REVENUE = 200      # above this the reported share count is wrong (seen: STAA 2019)
 # chosen before looking at the test period (Liel, 20.12.2026): only these are run on it
 BACKTEST_TEST_VARIANTS = ["current model", "growth weight 25%"]
+
+# ---- strategy lab (pre-registered 20.12.2026, before running; see screener/strategies.py) ----
+STRAT_UNIVERSE_SIZE = 500          # largest companies by market cap on each rebalance date
+STRAT_HOLDINGS = 25
+STRAT_BUFFER_RANK = 50             # QM-B keeps a holding while it stays in the top 50
+STRAT_REBALANCE_MONTHS = (3, 6, 9, 12)
+STRAT_COST_PER_SIDE = 0.002
+STRAT_TAX_RATE = 0.25              # Israeli capital gains tax on realized gains
+STRAT_QUALITY = {"gross_profit_to_assets": +1, "roic": +1, "accruals": -1}
+STRAT_NAMES = ["M", "QM", "QM-B"]
