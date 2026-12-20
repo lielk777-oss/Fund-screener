@@ -1,7 +1,7 @@
 """Read output/backtest/ and report how the model would have done.
 
 python -m screener.backtest_report            # practice period only (before BACKTEST_TEST_START)
-python -m screener.backtest_report --test     # the held-out period too (run once, at the end)
+python -m screener.backtest_report --test     # the held-out test period only, pre-registered variants (run once)
 """
 import os
 import sys
@@ -87,11 +87,10 @@ def variants():
 
 def main(include_test=False):
     panel, px = load()
-    end = None if include_test else pd.Timestamp(C.BACKTEST_TEST_START)
-    if end is not None:
-        panel = panel[panel["date"] < end]
+    split = pd.Timestamp(C.BACKTEST_TEST_START)
+    panel = panel[panel["date"] >= split] if include_test else panel[panel["date"] < split]
     fwd1, fwd3, fwd12 = (forward_returns(px, m) for m in (1, 3, 12))
-    lines = [f"# Backtest {'(practice + test)' if include_test else '(practice period only)'}",
+    lines = [f"# Backtest {'(TEST period only, pre-registered variants)' if include_test else '(practice period only)'}",
              f"{panel['date'].min().date()} .. {panel['date'].max().date()}, "
              f"{panel['date'].nunique()} month-ends, {panel['ticker'].nunique()} companies", ""]
 
@@ -105,6 +104,8 @@ def main(include_test=False):
             series[b] = fwd1[b].reindex(sorted(panel["date"].unique())).dropna()
 
     for name, kw in variants().items():
+        if include_test and name not in C.BACKTEST_TEST_VARIANTS:
+            continue
         sc = rescore(panel, kw.get("params"), kw.get("weights"), kw.get("transform"))
         for n in (C.TOP_N, C.HISTORY_TOP_N):
             series[f"{name}: top {n}"] = portfolio_series(sc[sc["rank"] <= n], fwd1)
@@ -156,7 +157,7 @@ def main(include_test=False):
         lines += ["", f"## Survivorship", "", f"Large filers (revenue > ${C.BACKTEST_SURVIVOR_MIN_REVENUE/1e6:.0f}M) "
                   f"that are not listed today and so have no prices: median {sv['missing_large_filers'].median():.0f} per quarter-end. "
                   "Their returns are missing from every portfolio above; failures among them make the results look better than they were."]
-    name = "report_full.md" if include_test else "report_practice.md"
+    name = "report_test.md" if include_test else "report_practice.md"
     with open(os.path.join(BT, name), "w") as fh:
         fh.write("\n".join(lines) + "\n")
     print("\n".join(lines))

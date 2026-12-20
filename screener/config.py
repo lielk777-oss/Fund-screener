@@ -128,3 +128,5 @@ BACKTEST_STALE_DAYS = 200              # skip a company whose latest balance she
 BACKTEST_SURVIVOR_MIN_REVENUE = 500_000_000   # delisted filers this big are counted as missing
 BACKTEST_BENCHMARKS = ["SPY", "RSP"]   # S&P 500, S&P 500 equal weight
 BACKTEST_MAX_MCAP_TO_REVENUE = 200      # above this the reported share count is wrong (seen: STAA 2019)
+# chosen before looking at the test period (Liel, 20.12.2026): only these are run on it
+BACKTEST_TEST_VARIANTS = ["current model", "growth weight 25%"]
