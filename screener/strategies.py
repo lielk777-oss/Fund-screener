@@ -121,11 +121,16 @@ def simulate(picks: dict, px: pd.DataFrame, end: pd.Timestamp):
 def insider_picks(u_all: pd.DataFrame, purchases: pd.DataFrame, name: str) -> dict:
     """{date: {ticker: weight}}: cluster buys in the window; empty slots in SPY."""
     out = {}
-    pur = purchases.copy()
+    pur = purchases[purchases["value"] <= C.INSIDER_MAX_FILING_VALUE].copy()
     pur["filing_date"] = pd.to_datetime(pur["filing_date"])
+    last_data = pur["filing_date"].max()
     for d, g in u_all.groupby("date"):
         lo = d - pd.Timedelta(days=C.INSIDER_WINDOW_DAYS)
+        if lo >= last_data:          # SEC has not published this period yet: no signal
+            continue
         w = pur[(pur["filing_date"] > lo) & (pur["filing_date"] <= d)]
+        mc = g.set_index("cik")["market_cap"]
+        w = w[w["value"] <= C.INSIDER_MAX_VALUE_TO_MCAP * w["issuer_cik"].map(mc).fillna(float("inf"))]
         if w.empty:
             out[d] = {"SPY": 1.0}
             continue

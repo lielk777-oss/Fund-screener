@@ -149,3 +149,5 @@ INSIDER_MIN_BUYERS = 2             # distinct officers/directors buying = "clust
 INSIDER_MIN_VALUE = 100_000        # combined purchase value, USD
 INSIDER_MIN_NAMES = 5              # fewer names: the empty slots are held in SPY
 STRAT_INSIDER_NAMES = ["IB", "IB-Q"]   # IB-Q: only stocks in the top half of the current model score
+INSIDER_MAX_FILING_VALUE = 1_000_000_000   # data errors (wrong price/shares): a single Form 4 above this is dropped
+INSIDER_MAX_VALUE_TO_MCAP = 0.05           # ... or above 5% of the company's market cap
