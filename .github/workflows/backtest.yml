@@ -41,7 +41,7 @@ jobs:
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           WORK_DIR: /tmp/screener
-        run: set -o pipefail; python -m screener.backtest 2>&1 | tee /tmp/backtest_log.txt
+        run: set -o pipefail; python -m ${BACKTEST_MODULE:-screener.backtest} 2>&1 | tee /tmp/backtest_log.txt
 
       - name: Save results to the repository
         if: always()

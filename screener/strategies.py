@@ -74,7 +74,11 @@ def simulate(picks: dict, px: pd.DataFrame, end: pd.Timestamp):
             year = d.year
         if d in picks:
             v = value(d)
-            target = [t for t in picks[d] if t in filled.columns and not np.isnan(filled.at[d, t])]
+            want = picks[d] if isinstance(picks[d], dict) else {t: 1.0 for t in picks[d]}
+            want = {t: w_ for t, w_ in want.items() if t in filled.columns and not np.isnan(filled.at[d, t])}
+            tot = sum(want.values()) or 1.0
+            weights = {t: w_ / tot for t, w_ in want.items()}
+            target = list(weights)
             sold = 0.0
             for t in list(lots):
                 if t not in target:
@@ -85,9 +89,9 @@ def simulate(picks: dict, px: pd.DataFrame, end: pd.Timestamp):
                     realized_year += proceeds - basis
                     sold += proceeds
             v = value(d)
-            w = v / max(len(target), 1)
             bought = 0.0
             for t in target:
+                w = v * weights[t]
                 p = filled.at[d, t]
                 cur = lots.get(t, (0.0, 0.0))
                 diff = w - cur[0] * p          # rebalance to equal weight
@@ -114,6 +118,35 @@ def simulate(picks: dict, px: pd.DataFrame, end: pd.Timestamp):
     return pd.Series(path), after_tax_end, float(np.mean(turnover)) * 4, taxes
 
 
+def insider_picks(u_all: pd.DataFrame, purchases: pd.DataFrame, name: str) -> dict:
+    """{date: {ticker: weight}}: cluster buys in the window; empty slots in SPY."""
+    out = {}
+    pur = purchases.copy()
+    pur["filing_date"] = pd.to_datetime(pur["filing_date"])
+    for d, g in u_all.groupby("date"):
+        lo = d - pd.Timedelta(days=C.INSIDER_WINDOW_DAYS)
+        w = pur[(pur["filing_date"] > lo) & (pur["filing_date"] <= d)]
+        if w.empty:
+            out[d] = {"SPY": 1.0}
+            continue
+        agg = w.groupby("issuer_cik").agg(value=("value", "sum"),
+                                          buyers=("buyers", lambda s: len(set(";".join(s).split(";")))))
+        agg = agg[(agg["buyers"] >= C.INSIDER_MIN_BUYERS) & (agg["value"] >= C.INSIDER_MIN_VALUE)]
+        cand = g.merge(agg, left_on="cik", right_index=True)
+        if name == "IB-Q":
+            cand = cand[cand["score_pct"] >= 0.5]
+        cand = cand.assign(rel=cand["value"] / cand["market_cap"]).sort_values("rel", ascending=False)
+        names = list(cand["ticker"].head(C.STRAT_HOLDINGS))
+        n = len(names)
+        if n >= C.INSIDER_MIN_NAMES:
+            out[d] = {t: 1.0 for t in names}
+        else:
+            wts = {t: 1.0 / C.INSIDER_MIN_NAMES for t in names}
+            wts["SPY"] = (C.INSIDER_MIN_NAMES - n) / C.INSIDER_MIN_NAMES
+            out[d] = wts
+    return out
+
+
 def summarize(path: pd.Series, after_tax_end: float):
     r = path.pct_change().dropna()
     yrs = len(r) / 12
@@ -134,8 +167,18 @@ def main():
     s = s / s.iloc[0]
     rows["SPY (buy and hold)"] = {**summarize(s, 1 + (s.iloc[-1] - 1) * (1 - C.STRAT_TAX_RATE)), "turnover/yr": 0.0}
     paths = {"SPY": s}
-    for name in C.STRAT_NAMES:
-        p = pick(u, name)
+    names = list(C.STRAT_NAMES)
+    ip = os.path.join(BT, "insider_purchases.csv.gz")
+    picks_by = {}
+    if os.path.exists(ip):
+        purchases = pd.read_csv(ip)
+        ua = panel[panel["exclusion_reason"].isna() & panel["date"].dt.month.isin(C.STRAT_REBALANCE_MONTHS)].copy()
+        ua["score_pct"] = ua.groupby("date")["score"].rank(pct=True)
+        for n_ in C.STRAT_INSIDER_NAMES:
+            picks_by[n_] = insider_picks(ua, purchases, n_)
+        names += list(C.STRAT_INSIDER_NAMES)
+    for name in names:
+        p = picks_by.get(name) or pick(u, name)
         path, at_end, turn, _ = simulate(p, px, end)
         rows[name] = {**summarize(path, at_end), "turnover/yr": turn}
         paths[name] = path
@@ -157,10 +200,14 @@ def main():
         lines.append(f"| {k} | {ra:.1%} | {rb:.1%} |")
     ex = pd.DataFrame(paths).pct_change().dropna()
     lines += ["", "## Monthly excess over SPY", "", "| strategy | months beating SPY | worst 12 months vs SPY |", "|---|---|---|"]
-    for k in C.STRAT_NAMES:
+    for k in names:
         e = ex[k] - ex["SPY"]
         roll = ((1 + ex[k]).rolling(12).apply(np.prod) - (1 + ex["SPY"]).rolling(12).apply(np.prod)).min()
         lines.append(f"| {k} | {(e > 0).mean():.0%} | {roll:.1%} |")
+    for k, p_ in picks_by.items():
+        full = sum(1 for v in p_.values() if "SPY" not in v)
+        avg = np.mean([len([t for t in v if t != "SPY"]) for v in p_.values()])
+        lines.append(f"\n{k}: {full} of {len(p_)} quarters fully in stocks; average {avg:.1f} stocks held.")
     with open(os.path.join(BT, "strategies.md"), "w") as fh:
         fh.write("\n".join(lines) + "\n")
     pd.DataFrame(paths).to_csv(os.path.join(BT, "strategy_paths.csv"), float_format="%.5g")

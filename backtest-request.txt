@@ -1,1 +1,2 @@
-# full run (all companies), 2015-01 .. today
+BACKTEST_MODULE=screener.insiders
+# insider purchases 2014q1 .. today
