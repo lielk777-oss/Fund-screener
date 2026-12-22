@@ -184,7 +184,16 @@ def main():
         names += list(C.STRAT_INSIDER_NAMES)
     for name in names:
         p = picks_by.get(name) or pick(u, name)
-        path, at_end, turn, _ = simulate(p, px, end)
+        end_n = end
+        if name in picks_by:            # insider data stops: compare on the same window
+            end_n = max(p) + pd.offsets.MonthEnd(3)
+            if "SPY (same window as insider data)" not in rows:
+                s2 = spy[(spy.index >= start) & (spy.index <= end_n)]
+                s2 = s2 / s2.iloc[0]
+                rows["SPY (same window as insider data)"] = {
+                    **summarize(s2, 1 + (s2.iloc[-1] - 1) * (1 - C.STRAT_TAX_RATE)), "turnover/yr": 0.0}
+                paths["SPY (insider window)"] = s2
+        path, at_end, turn, _ = simulate(p, px, end_n)
         rows[name] = {**summarize(path, at_end), "turnover/yr": turn}
         paths[name] = path
     split = pd.Timestamp(C.BACKTEST_TEST_START)
