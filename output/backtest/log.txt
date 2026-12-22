@@ -1,70 +1,108 @@
-2026-12-19 17:33:26,342 INFO backtest: 143 month-ends 2015-01-31 .. 2026-11-30
-2026-12-19 17:33:26,342 INFO SEC contact check: length=39 has_at=True ascii=True words=4
-2026-12-19 17:33:26,539 INFO tickers on main exchanges: 6021 companies
-2026-12-19 17:33:46,474 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip (1432 MB)
-2026-12-19 17:33:57,626 INFO downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip (1587 MB)
-2026-12-19 17:35:31,692 INFO candidates: 2199 companies
-2026-12-19 17:35:32,213 INFO Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
-2026-12-19 17:35:40,968 ERROR 
-1 Failed download:
-2026-12-19 17:35:40,968 ERROR ['ABBV']: OperationalError('database is locked')
-2026-12-19 17:38:29,855 INFO history: 2196 of 2201 tickers
-2026-12-19 17:38:51,302 INFO companies done: 0/2194, rows 143, 5 min
-2026-12-19 17:40:36,654 INFO companies done: 250/2194, rows 30287, 7 min
-2026-12-19 17:42:12,837 INFO companies done: 500/2194, rows 56866, 9 min
-2026-12-19 17:43:42,167 INFO companies done: 750/2194, rows 79210, 10 min
-2026-12-19 17:45:05,448 INFO companies done: 1000/2194, rows 96283, 12 min
-2026-12-19 17:46:13,635 INFO companies done: 1250/2194, rows 107453, 13 min
-2026-12-19 17:47:19,516 INFO companies done: 1500/2194, rows 112435, 14 min
-2026-12-19 17:48:14,292 INFO companies done: 1750/2194, rows 113795, 15 min
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-2026-12-19 17:49:09,111 INFO companies done: 2000/2194, rows 114575, 16 min
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-/home/runner/work/Fund-screener/Fund-screener/screener/prices.py:58: RuntimeWarning: invalid value encountered in log
-  rets = np.diff(np.log(vals[-253:])) if n > 30 else None
-2026-12-19 17:49:36,126 INFO panel rows: 114898
-2026-12-19 17:51:11,327 INFO backtest done: {'limit': 0, 'run_utc': '2026-12-19T17:51:11+00:00', 'dates': 143, 'first': '2015-01-31', 'last': '2026-11-30', 'candidates': 2199, 'with_prices': 2194, 'panel_rows': 114898, 'passed_gates_rows': 66061, 'minutes': 17.7}
+2026-12-22 08:04:33,748 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2014q1_form345.zip (15 MB)
+2026-12-22 08:04:35,116 INFO 2014q1: 2870 purchase filings by officers/directors, $179887M
+2026-12-22 08:04:35,456 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2014q2_form345.zip (11 MB)
+2026-12-22 08:04:36,487 INFO 2014q2: 3679 purchase filings by officers/directors, $403681M
+2026-12-22 08:04:36,671 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2014q3_form345.zip (9 MB)
+2026-12-22 08:04:37,459 INFO 2014q3: 3542 purchase filings by officers/directors, $1934055M
+2026-12-22 08:04:37,767 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2014q4_form345.zip (10 MB)
+2026-12-22 08:04:38,671 INFO 2014q4: 4336 purchase filings by officers/directors, $14913177M
+2026-12-22 08:04:38,957 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2015q1_form345.zip (15 MB)
+2026-12-22 08:04:40,304 INFO 2015q1: 3370 purchase filings by officers/directors, $397252M
+2026-12-22 08:04:40,816 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2015q2_form345.zip (11 MB)
+2026-12-22 08:04:41,879 INFO 2015q2: 3815 purchase filings by officers/directors, $214735M
+2026-12-22 08:04:42,107 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2015q3_form345.zip (9 MB)
+2026-12-22 08:04:42,898 INFO 2015q3: 5003 purchase filings by officers/directors, $18618M
+2026-12-22 08:04:43,190 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2015q4_form345.zip (9 MB)
+2026-12-22 08:04:44,017 INFO 2015q4: 4531 purchase filings by officers/directors, $5346M
+2026-12-22 08:04:44,362 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2016q1_form345.zip (14 MB)
+2026-12-22 08:04:45,630 INFO 2016q1: 4380 purchase filings by officers/directors, $349758M
+2026-12-22 08:04:45,957 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2016q2_form345.zip (10 MB)
+2026-12-22 08:04:46,953 INFO 2016q2: 3547 purchase filings by officers/directors, $19692M
+2026-12-22 08:04:47,642 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2016q3_form345.zip (9 MB)
+2026-12-22 08:04:48,386 INFO 2016q3: 2918 purchase filings by officers/directors, $5270947M
+2026-12-22 08:04:48,857 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2016q4_form345.zip (9 MB)
+2026-12-22 08:04:49,635 INFO 2016q4: 3175 purchase filings by officers/directors, $1815M
+2026-12-22 08:04:49,891 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q1_form345.zip (14 MB)
+2026-12-22 08:04:51,210 INFO 2017q1: 2702 purchase filings by officers/directors, $13922176M
+2026-12-22 08:04:51,434 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q2_form345.zip (11 MB)
+2026-12-22 08:04:52,439 INFO 2017q2: 3287 purchase filings by officers/directors, $139933M
+2026-12-22 08:04:52,654 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q3_form345.zip (8 MB)
+2026-12-22 08:04:53,363 INFO 2017q3: 3153 purchase filings by officers/directors, $365928M
+2026-12-22 08:04:53,908 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q4_form345.zip (9 MB)
+2026-12-22 08:04:54,672 INFO 2017q4: 3033 purchase filings by officers/directors, $2014M
+2026-12-22 08:04:55,361 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q1_form345.zip (14 MB)
+2026-12-22 08:04:56,657 INFO 2018q1: 2965 purchase filings by officers/directors, $96180M
+2026-12-22 08:04:57,118 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q2_form345.zip (11 MB)
+2026-12-22 08:04:58,124 INFO 2018q2: 3053 purchase filings by officers/directors, $5928M
+2026-12-22 08:04:58,504 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q3_form345.zip (8 MB)
+2026-12-22 08:04:59,241 INFO 2018q3: 2898 purchase filings by officers/directors, $94417M
+2026-12-22 08:04:59,675 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q4_form345.zip (9 MB)
+2026-12-22 08:05:00,487 INFO 2018q4: 4652 purchase filings by officers/directors, $3005M
+2026-12-22 08:05:00,800 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q1_form345.zip (14 MB)
+2026-12-22 08:05:02,143 INFO 2019q1: 2788 purchase filings by officers/directors, $4474M
+2026-12-22 08:05:02,450 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q2_form345.zip (11 MB)
+2026-12-22 08:05:03,453 INFO 2019q2: 3586 purchase filings by officers/directors, $51377M
+2026-12-22 08:05:03,699 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q3_form345.zip (8 MB)
+2026-12-22 08:05:04,408 INFO 2019q3: 3642 purchase filings by officers/directors, $935207M
+2026-12-22 08:05:04,694 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q4_form345.zip (8 MB)
+2026-12-22 08:05:05,411 INFO 2019q4: 2854 purchase filings by officers/directors, $173881278M
+2026-12-22 08:05:06,013 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q1_form345.zip (14 MB)
+2026-12-22 08:05:07,336 INFO 2020q1: 6172 purchase filings by officers/directors, $1565625M
+2026-12-22 08:05:07,594 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q2_form345.zip (10 MB)
+2026-12-22 08:05:08,560 INFO 2020q2: 3633 purchase filings by officers/directors, $6001895M
+2026-12-22 08:05:09,155 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q3_form345.zip (9 MB)
+2026-12-22 08:05:09,902 INFO 2020q3: 3309 purchase filings by officers/directors, $174767M
+2026-12-22 08:05:10,128 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q4_form345.zip (10 MB)
+2026-12-22 08:05:10,980 INFO 2020q4: 2722 purchase filings by officers/directors, $1174242M
+2026-12-22 08:05:11,304 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q1_form345.zip (16 MB)
+2026-12-22 08:05:12,749 INFO 2021q1: 2480 purchase filings by officers/directors, $1481076M
+2026-12-22 08:05:13,069 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q2_form345.zip (12 MB)
+2026-12-22 08:05:14,178 INFO 2021q2: 2723 purchase filings by officers/directors, $21235M
+2026-12-22 08:05:14,458 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q3_form345.zip (10 MB)
+2026-12-22 08:05:15,327 INFO 2021q3: 3262 purchase filings by officers/directors, $2227M
+2026-12-22 08:05:15,451 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q4_form345.zip (11 MB)
+2026-12-22 08:05:16,349 INFO 2021q4: 3680 purchase filings by officers/directors, $3428M
+2026-12-22 08:05:16,699 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip (14 MB)
+2026-12-22 08:05:18,043 INFO 2022q1: 3332 purchase filings by officers/directors, $52107M
+2026-12-22 08:05:18,268 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip (11 MB)
+2026-12-22 08:05:19,293 INFO 2022q2: 4247 purchase filings by officers/directors, $8357954M
+2026-12-22 08:05:19,504 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip (8 MB)
+2026-12-22 08:05:20,216 INFO 2022q3: 3216 purchase filings by officers/directors, $45166M
+2026-12-22 08:05:20,447 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip (8 MB)
+2026-12-22 08:05:21,195 INFO 2022q4: 3378 purchase filings by officers/directors, $4191368M
+2026-12-22 08:05:21,732 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip (14 MB)
+2026-12-22 08:05:23,040 INFO 2023q1: 2908 purchase filings by officers/directors, $6632M
+2026-12-22 08:05:23,764 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip (11 MB)
+2026-12-22 08:05:24,798 INFO 2023q2: 3910 purchase filings by officers/directors, $458631M
+2026-12-22 08:05:25,123 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip (8 MB)
+2026-12-22 08:05:25,822 INFO 2023q3: 2813 purchase filings by officers/directors, $1698M
+2026-12-22 08:05:26,062 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip (8 MB)
+2026-12-22 08:05:26,783 INFO 2023q4: 2880 purchase filings by officers/directors, $1927M
+2026-12-22 08:05:27,001 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip (14 MB)
+2026-12-22 08:05:28,307 INFO 2024q1: 2271 purchase filings by officers/directors, $7221098M
+2026-12-22 08:05:28,605 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip (10 MB)
+2026-12-22 08:05:29,581 INFO 2024q2: 2679 purchase filings by officers/directors, $1273M
+2026-12-22 08:05:29,999 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip (8 MB)
+2026-12-22 08:05:30,687 INFO 2024q3: 2304 purchase filings by officers/directors, $14703002M
+2026-12-22 08:05:30,924 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip (9 MB)
+2026-12-22 08:05:31,684 INFO 2024q4: 2357 purchase filings by officers/directors, $1932458M
+2026-12-22 08:05:31,875 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip (13 MB)
+2026-12-22 08:05:33,094 INFO 2025q1: 2364 purchase filings by officers/directors, $5278M
+2026-12-22 08:05:33,458 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip (10 MB)
+2026-12-22 08:05:34,427 INFO 2025q2: 2664 purchase filings by officers/directors, $2450M
+2026-12-22 08:05:34,621 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip (8 MB)
+2026-12-22 08:05:35,294 INFO 2025q3: 2280 purchase filings by officers/directors, $307766356M
+2026-12-22 08:05:35,632 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip (8 MB)
+2026-12-22 08:05:36,341 INFO 2025q4: 2591 purchase filings by officers/directors, $2459M
+2026-12-22 08:05:36,606 INFO downloaded https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip (14 MB)
+2026-12-22 08:05:37,928 INFO 2026q1: 2305 purchase filings by officers/directors, $3304M
+2026-12-22 08:05:38,204 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip), retry 1
+2026-12-22 08:05:53,304 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip), retry 2
+2026-12-22 08:06:23,304 WARNING insider data 2026q2: could not download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip
+2026-12-22 08:06:23,953 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip), retry 1
+2026-12-22 08:06:39,009 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip), retry 2
+2026-12-22 08:07:09,009 WARNING insider data 2026q3: could not download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip
+2026-12-22 08:07:09,431 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip), retry 1
+2026-12-22 08:07:24,513 WARNING download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip failed (404 Client Error: Not Found for url: https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip), retry 2
+2026-12-22 08:07:54,513 WARNING insider data 2026q4: could not download https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip
+2026-12-22 08:07:56,716 INFO insider purchases: 160259 filings, 2014-01-02 .. 2026-03-31
