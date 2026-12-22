@@ -140,3 +140,12 @@ STRAT_COST_PER_SIDE = 0.002
 STRAT_TAX_RATE = 0.25              # Israeli capital gains tax on realized gains
 STRAT_QUALITY = {"gross_profit_to_assets": +1, "roic": +1, "accruals": -1}
 STRAT_NAMES = ["M", "QM", "QM-B"]
+
+# ---- insider-buying strategy (pre-registered 22.12.2026, last attempt; stop rule agreed with Liel) ----
+INSIDER_DATA_URL = "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/{q}_form345.zip"
+INSIDER_FIRST_QUARTER = "2014q1"
+INSIDER_WINDOW_DAYS = 90           # purchases filed in the 90 days before the rebalance date
+INSIDER_MIN_BUYERS = 2             # distinct officers/directors buying = "cluster"
+INSIDER_MIN_VALUE = 100_000        # combined purchase value, USD
+INSIDER_MIN_NAMES = 5              # fewer names: the empty slots are held in SPY
+STRAT_INSIDER_NAMES = ["IB", "IB-Q"]   # IB-Q: only stocks in the top half of the current model score
