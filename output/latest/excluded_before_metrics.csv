@@ -1084,7 +1084,6 @@ BRTM,B&R Technology Merger Corp.,Financials,excluded,model_excluded
 GUT,GABELLI UTILITY TRUST,Other,regular,no_us_gaap_xbrl
 NFGC,New Found Gold Corp.,Materials,regular,no_us_gaap_xbrl
 IGD,Voya GLOBAL EQUITY DIVIDEND & PREMIUM OPPORTUNITY FUND,Other,regular,no_us_gaap_xbrl
-IA,INNOVATIVE SOLUTIONS & SUPPORT INC,Technology,regular,too_small_prefilter
 ASMB,"ASSEMBLY BIOSCIENCES, INC.",Health Care,regular,too_small_prefilter
 GORO,Goldgroup Mining Inc.,Materials,regular,no_us_gaap_xbrl
 CRAN,Crane Harbor Acquisition Corp. II,Financials,excluded,model_excluded
@@ -1804,7 +1803,7 @@ SAR,SARATOGA INVESTMENT CORP.,Other,regular,too_small_prefilter
 CNCK,Coincheck Group N.V.,Financials,financial_other,model_financial_other
 MYX,Maywood Acquisition Corp. 2,Financials,excluded,model_excluded
 VTN,Invesco Trust for Investment Grade New York Municipals,Other,regular,too_small_prefilter
-SUPA,"Superplanet, Inc.",Technology,regular,too_small_prefilter
+SUPA,"Superplanet, Inc.",Financials,financial_other,model_financial_other
 RFAM,RF Acquisition Corp III,Financials,excluded,model_excluded
 ZNTL,"Zentalis Pharmaceuticals, Inc.",Health Care,regular,too_small_prefilter
 KCHV,Kochav Defense Acquisition Corp.,Financials,excluded,model_excluded
@@ -3510,6 +3509,7 @@ PHXE-P,"Phoenix Energy One, LLC",Energy,regular,less_than_5_years_of_reports
 YSAG,Texas Precious Metals Trust,Financials,financial_other,model_financial_other
 LARSU,Laris Growth Acquisition Corp.,Financials,excluded,model_excluded
 KACQ-UN,Kartoon Studios Acquisition Corp,Financials,excluded,model_excluded
+SPGI,S&P Global Inc.,Financials,regular,no_price_data
 CHMI,Cherry Hill Mortgage Investment Corp,Real Estate,reit,no_price_data
 SVA,SINOVAC BIOTECH LTD,Health Care,regular,no_price_data
 IRDM,Iridium Communications Inc.,Communication Services,regular,no_price_data

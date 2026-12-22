@@ -1,23 +1,23 @@
 {
-  "run_utc": "2026-12-22T04:42:26+00:00",
+  "run_utc": "2026-12-22T07:34:49+00:00",
   "stages": {
     "tickers": 6016,
-    "after_prefilter": 2505,
+    "after_prefilter": 2506,
     "with_prices": 2501,
     "with_metrics": 2501,
-    "passed_gates_regular": 658,
+    "passed_gates_regular": 657,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 837
+    "ranked": 836
   },
   "sector_sources": {
-    "yfinance": 2500,
+    "yfinance": 2501,
     "sic": 4,
     "override": 1
   },
   "gate_failures": {
-    "market_cap_below_2B": 1095,
+    "market_cap_below_2B": 1096,
     "net_debt_to_ebitda_above_4": 167,
     "interest_coverage_below_1.5": 81,
     "negative_operating_cash_flow_3_of_5_years": 77,
@@ -32,23 +32,15 @@
     "restatement_non_reliance_8K_4.02": 6
   },
   "prefilter_exclusions": {
-    "too_small_prefilter": 1841,
+    "too_small_prefilter": 1839,
     "no_us_gaap_xbrl": 707,
-    "model_financial_other": 433,
+    "model_financial_other": 434,
     "model_excluded": 276,
     "less_than_5_years_of_reports": 228,
     "no_share_count": 26,
-    "no_price_data": 4
+    "no_price_data": 5
   },
   "latest_price_date": "2026-12-21",
-  "new_in_top": [
-    "BCPC",
-    "MPC",
-    "PAYC"
-  ],
-  "left_top": [
-    "LPG",
-    "MIDD",
-    "TREX"
-  ]
+  "new_in_top": [],
+  "left_top": []
 }
