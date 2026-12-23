@@ -3509,6 +3509,7 @@ PHXE-P,"Phoenix Energy One, LLC",Energy,regular,less_than_5_years_of_reports
 YSAG,Texas Precious Metals Trust,Financials,financial_other,model_financial_other
 LARSU,Laris Growth Acquisition Corp.,Financials,excluded,model_excluded
 KACQ-UN,Kartoon Studios Acquisition Corp,Financials,excluded,model_excluded
+CRWD,"CrowdStrike Holdings, Inc.",Technology,regular,no_price_data
 CHMI,Cherry Hill Mortgage Investment Corp,Real Estate,reit,no_price_data
 SVA,SINOVAC BIOTECH LTD,Health Care,regular,no_price_data
 IRDM,Iridium Communications Inc.,Communication Services,regular,no_price_data

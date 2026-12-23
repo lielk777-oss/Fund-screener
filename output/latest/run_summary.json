@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-23T04:42:20+00:00",
+  "run_utc": "2026-12-23T07:16:48+00:00",
   "stages": {
     "tickers": 6016,
     "after_prefilter": 2506,
-    "with_prices": 2502,
-    "with_metrics": 2502,
-    "passed_gates_regular": 658,
+    "with_prices": 2501,
+    "with_metrics": 2501,
+    "passed_gates_regular": 657,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 837
+    "ranked": 836
   },
   "sector_sources": {
     "yfinance": 2501,
@@ -38,7 +38,7 @@
     "model_excluded": 276,
     "less_than_5_years_of_reports": 228,
     "no_share_count": 26,
-    "no_price_data": 4
+    "no_price_data": 5
   },
   "latest_price_date": "2026-12-22",
   "new_in_top": [],
