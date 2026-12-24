@@ -1357,7 +1357,7 @@ TMTS,Spartacus Acquisition Corp. II,Financials,excluded,model_excluded
 BRBS,"BLUE RIDGE BANKSHARES, INC.",Financials,bank,less_than_5_years_of_reports
 BIXI,Bitcoin Infrastructure Acquisition Corp Ltd,Financials,excluded,model_excluded
 SUJA,"SUJA LIFE, INC.",Consumer Staples,regular,too_small_prefilter
-SNDL,SNDL Inc.,Health Care,regular,no_us_gaap_xbrl
+SNDL,SNDL Inc.,Consumer Discretionary,regular,no_us_gaap_xbrl
 OTGA,OTG Acquisition Corp. I,Financials,excluded,model_excluded
 ITRG,Integra Resources Corp.,Materials,regular,no_us_gaap_xbrl
 HVMC,Highview Merger Corp.,Financials,excluded,model_excluded
@@ -1969,7 +1969,7 @@ AIRJ,AirJoule Technologies Corp.,Industrials,regular,too_small_prefilter
 DUOT,"DUOS TECHNOLOGIES GROUP, INC.",Technology,regular,too_small_prefilter
 NVA,Nova Minerals Corp,Materials,regular,too_small_prefilter
 CNTN,"Canton Strategic Holdings, Inc.",Financials,financial_other,model_financial_other
-AMAN,Amanat Acquisition Corp.,Financials,excluded,model_excluded
+AMAN,Amanat Acquisition Corp.,Health Care,regular,too_small_prefilter
 CODA,"Coda Octopus Group, Inc.",Technology,regular,too_small_prefilter
 NLOP,Net Lease Office Properties,Real Estate,reit,too_small_prefilter
 HTLM,HomesToLife Ltd,Consumer Discretionary,regular,less_than_5_years_of_reports
@@ -3509,7 +3509,6 @@ PHXE-P,"Phoenix Energy One, LLC",Energy,regular,less_than_5_years_of_reports
 YSAG,Texas Precious Metals Trust,Financials,financial_other,model_financial_other
 LARSU,Laris Growth Acquisition Corp.,Financials,excluded,model_excluded
 KACQ-UN,Kartoon Studios Acquisition Corp,Financials,excluded,model_excluded
-SPGI,S&P Global Inc.,Financials,regular,no_price_data
 CHMI,Cherry Hill Mortgage Investment Corp,Real Estate,reit,no_price_data
 CSTE,Caesarstone Ltd.,Industrials,regular,no_price_data
 SVA,SINOVAC BIOTECH LTD,Health Care,regular,no_price_data
