@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-23T07:16:48+00:00",
+  "run_utc": "2026-12-24T04:42:23+00:00",
   "stages": {
     "tickers": 6016,
     "after_prefilter": 2506,
-    "with_prices": 2501,
-    "with_metrics": 2501,
-    "passed_gates_regular": 657,
+    "with_prices": 2500,
+    "with_metrics": 2500,
+    "passed_gates_regular": 656,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
     "passed_gates_reit": 69,
-    "ranked": 836
+    "ranked": 835
   },
   "sector_sources": {
     "yfinance": 2501,
@@ -18,14 +18,14 @@
   },
   "gate_failures": {
     "market_cap_below_2B": 1096,
-    "net_debt_to_ebitda_above_4": 167,
+    "net_debt_to_ebitda_above_4": 168,
     "interest_coverage_below_1.5": 81,
     "negative_operating_cash_flow_3_of_5_years": 77,
-    "share_count_suspect_check_manually": 52,
+    "share_count_suspect_check_manually": 50,
     "debt_to_equity_above_2": 47,
     "beneish_m_manipulation_risk": 35,
     "negative_equity": 29,
-    "altman_z_distress_zone": 26,
+    "altman_z_distress_zone": 27,
     "too_many_missing_parameters": 20,
     "liquidity_below_10M": 19,
     "losses_3_of_5_years": 10,
@@ -38,9 +38,13 @@
     "model_excluded": 276,
     "less_than_5_years_of_reports": 228,
     "no_share_count": 26,
-    "no_price_data": 5
+    "no_price_data": 6
   },
-  "latest_price_date": "2026-12-22",
-  "new_in_top": [],
-  "left_top": []
+  "latest_price_date": "2026-12-23",
+  "new_in_top": [
+    "V"
+  ],
+  "left_top": [
+    "MPC"
+  ]
 }
