@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-25T04:42:17+00:00",
+  "run_utc": "2026-12-25T07:40:38+00:00",
   "stages": {
     "tickers": 6016,
     "after_prefilter": 2506,
@@ -17,7 +17,7 @@
     "override": 1
   },
   "gate_failures": {
-    "market_cap_below_2B": 1091,
+    "market_cap_below_2B": 1092,
     "net_debt_to_ebitda_above_4": 169,
     "interest_coverage_below_1.5": 81,
     "negative_operating_cash_flow_3_of_5_years": 77,
@@ -27,7 +27,7 @@
     "negative_equity": 29,
     "altman_z_distress_zone": 26,
     "too_many_missing_parameters": 20,
-    "liquidity_below_10M": 20,
+    "liquidity_below_10M": 19,
     "losses_3_of_5_years": 10,
     "restatement_non_reliance_8K_4.02": 6
   },
@@ -41,10 +41,6 @@
     "no_price_data": 5
   },
   "latest_price_date": "2026-12-24",
-  "new_in_top": [
-    "V"
-  ],
-  "left_top": [
-    "ZWS"
-  ]
+  "new_in_top": [],
+  "left_top": []
 }

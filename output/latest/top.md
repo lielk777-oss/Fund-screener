@@ -60,5 +60,5 @@
 | VNO | VORNADO REALTY TRUST | 70.5 |  |
 | FRT | FEDERAL REALTY INVESTMENT TRUST | 69.6 |  |
 
-New in top 25: V
-Left top 25: ZWS
+New in top 25: -
+Left top 25: -
