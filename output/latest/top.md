@@ -60,5 +60,5 @@
 | VNO | VORNADO REALTY TRUST | 71.1 |  |
 | HIW | HIGHWOODS PROPERTIES, INC. | 69.6 |  |
 
-New in top 25: ZWS
-Left top 25: V
+New in top 25: -
+Left top 25: -

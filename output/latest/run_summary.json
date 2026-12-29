@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-12-29T05:20:55+00:00",
+  "run_utc": "2026-12-29T08:21:07+00:00",
   "stages": {
     "tickers": 6009,
     "after_prefilter": 2503,
-    "with_prices": 2500,
-    "with_metrics": 2500,
+    "with_prices": 2501,
+    "with_metrics": 2501,
     "passed_gates_regular": 659,
     "passed_gates_bank": 72,
     "passed_gates_insurance": 58,
@@ -18,7 +18,7 @@
   },
   "gate_failures": {
     "market_cap_below_2B": 1093,
-    "net_debt_to_ebitda_above_4": 167,
+    "net_debt_to_ebitda_above_4": 168,
     "interest_coverage_below_1.5": 81,
     "negative_operating_cash_flow_3_of_5_years": 79,
     "share_count_suspect_check_manually": 50,
@@ -38,13 +38,9 @@
     "model_excluded": 273,
     "less_than_5_years_of_reports": 228,
     "no_share_count": 26,
-    "no_price_data": 3
+    "no_price_data": 2
   },
   "latest_price_date": "2026-12-28",
-  "new_in_top": [
-    "ZWS"
-  ],
-  "left_top": [
-    "V"
-  ]
+  "new_in_top": [],
+  "left_top": []
 }
