@@ -31,7 +31,8 @@ GATE_MAX_BENEISH_M = -1.78
 NEG_EQUITY_EXCEPTION_MIN_COVERAGE = 8.0
 
 # ---- family weights (regular companies) ----
-WEIGHTS = {"quality": 0.35, "value": 0.25, "momentum": 0.15, "resilience": 0.15, "growth": 0.10}
+# updated 2026-12-30 at Liel's request (was 35/25/15/15/10); overrides the parameter document
+WEIGHTS = {"quality": 0.30, "value": 0.20, "momentum": 0.15, "resilience": 0.15, "growth": 0.20}
 
 # parameter -> (family, direction) ; direction +1 = higher is better, -1 = lower is better
 PARAMS = {
