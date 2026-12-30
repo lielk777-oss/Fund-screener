@@ -3505,6 +3505,7 @@ PHXE-P,"Phoenix Energy One, LLC",Energy,regular,less_than_5_years_of_reports
 YSAG,Texas Precious Metals Trust,Financials,financial_other,model_financial_other
 LARSU,Laris Growth Acquisition Corp.,Financials,excluded,model_excluded
 KACQ-UN,Kartoon Studios Acquisition Corp,Financials,excluded,model_excluded
+DIS,Walt Disney Co,Communication Services,regular,no_price_data
 VRNS,VARONIS SYSTEMS INC,Technology,regular,no_price_data
 SMTI,Sanara MedTech Inc.,Health Care,regular,no_price_data
 CSTE,Caesarstone Ltd.,Industrials,regular,no_price_data

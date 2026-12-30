@@ -21,10 +21,10 @@
 | 15 | ZWS | Zurn Elkay Water Solutions Corp | Industrials | 66.8 | 64 | 67 | 47 | 74 | 80 |  |
 | 16 | EAT | BRINKER INTERNATIONAL, INC | Consumer Discretionary | 66.8 | 79 | 51 | 81 | 28 | 82 |  |
 | 17 | LPG | DORIAN LPG LTD. | Energy | 66.4 | 46 | 71 | 87 | 72 | 72 |  |
-| 18 | LOGI | LOGITECH INTERNATIONAL S.A. | Technology | 66.2 | 70 | 69 | 46 | 70 | 71 | receivables_outpace_sales |
+| 18 | CARG | CarGurus, Inc. | Communication Services | 66.3 | 82 | 78 | 50 | 68 | 42 |  |
 | 19 | LRN | Stride, Inc. | Consumer Staples | 66.2 | 59 | 79 | 49 | 67 | 77 | receivables_outpace_sales |
-| 20 | AOS | SMITH A O CORP | Industrials | 66.1 | 63 | 97 | 39 | 68 | 59 |  |
-| 21 | CARG | CarGurus, Inc. | Communication Services | 65.9 | 81 | 79 | 47 | 69 | 42 |  |
+| 20 | LOGI | LOGITECH INTERNATIONAL S.A. | Technology | 66.2 | 70 | 69 | 46 | 70 | 71 | receivables_outpace_sales |
+| 21 | AOS | SMITH A O CORP | Industrials | 66.1 | 63 | 97 | 39 | 68 | 59 |  |
 | 22 | BCPC | BALCHEM CORP | Materials | 65.7 | 65 | 61 | 58 | 81 | 66 | receivables_outpace_sales |
 | 23 | WDFC | WD 40 CO | Materials | 65.7 | 71 | 48 | 58 | 75 | 74 |  |
 | 24 | ALRM | Alarm.com Holdings, Inc. | Technology | 65.2 | 53 | 72 | 76 | 74 | 62 | receivables_outpace_sales;goodwill_jump |
@@ -60,5 +60,5 @@
 | VNO | VORNADO REALTY TRUST | 71.3 |  |
 | FRT | FEDERAL REALTY INVESTMENT TRUST | 69.8 |  |
 
-New in top 25: ALRM, EAT, LPG, LRN, WDFC
-Left top 25: ADBE, CF, DOCU, PAYC, SM
+New in top 25: -
+Left top 25: -
