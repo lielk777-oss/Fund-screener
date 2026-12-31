@@ -11,8 +11,8 @@
 | 5 | ANF | ABERCROMBIE & FITCH CO /DE/ | Consumer Discretionary | 71.7 | 72 | 65 | 92 | 52 | 77 | receivables_outpace_sales |
 | 6 | CRUS | CIRRUS LOGIC, INC. | Technology | 69.7 | 69 | 83 | 32 | 85 | 75 |  |
 | 7 | RL | RALPH LAUREN CORP | Consumer Discretionary | 68.3 | 77 | 42 | 76 | 69 | 76 |  |
-| 8 | DLTR | DOLLAR TREE, INC. | Consumer Staples | 67.9 | 79 | 73 | 76 | 41 | 60 |  |
-| 9 | ABNB | Airbnb, Inc. | Consumer Discretionary | 67.9 | 70 | 44 | 87 | 71 | 72 |  |
+| 8 | ABNB | Airbnb, Inc. | Consumer Discretionary | 67.9 | 70 | 44 | 87 | 71 | 72 |  |
+| 9 | DLTR | DOLLAR TREE, INC. | Consumer Staples | 67.9 | 79 | 73 | 76 | 41 | 60 |  |
 | 10 | HRMY | Harmony Biosciences Holdings, Inc. | Health Care | 67.8 | 72 | 90 | 35 | 61 | 69 |  |
 | 11 | MANH | MANHATTAN ASSOCIATES INC | Technology | 67.8 | 84 | 43 | 77 | 53 | 72 |  |
 | 12 | EAT | BRINKER INTERNATIONAL, INC | Consumer Discretionary | 67.0 | 79 | 51 | 82 | 29 | 82 |  |
@@ -22,8 +22,8 @@
 | 16 | ZWS | Zurn Elkay Water Solutions Corp | Industrials | 66.5 | 64 | 67 | 45 | 74 | 80 |  |
 | 17 | WDFC | WD 40 CO | Materials | 66.5 | 71 | 48 | 62 | 76 | 74 |  |
 | 18 | LPG | DORIAN LPG LTD. | Energy | 66.4 | 46 | 71 | 87 | 72 | 72 |  |
-| 19 | BCPC | BALCHEM CORP | Materials | 65.9 | 65 | 61 | 59 | 81 | 66 | receivables_outpace_sales |
-| 20 | CARG | CarGurus, Inc. | Communication Services | 65.9 | 81 | 79 | 47 | 69 | 42 |  |
+| 19 | CARG | CarGurus, Inc. | Communication Services | 65.9 | 81 | 79 | 47 | 69 | 42 |  |
+| 20 | BCPC | BALCHEM CORP | Materials | 65.9 | 65 | 61 | 59 | 81 | 66 | receivables_outpace_sales |
 | 21 | LOGI | LOGITECH INTERNATIONAL S.A. | Technology | 65.9 | 70 | 68 | 44 | 70 | 71 | receivables_outpace_sales |
 | 22 | AOS | SMITH A O CORP | Industrials | 65.6 | 63 | 97 | 36 | 68 | 59 |  |
 | 23 | LRN | Stride, Inc. | Consumer Staples | 65.5 | 58 | 80 | 44 | 67 | 77 | receivables_outpace_sales |
