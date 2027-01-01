@@ -21,8 +21,8 @@
 | 15 | CRCT | Cricut, Inc. | Technology | 66.8 | 77 | 65 | 90 | 67 | 34 |  |
 | 16 | WDFC | WD 40 CO | Materials | 66.7 | 71 | 50 | 61 | 76 | 74 |  |
 | 17 | MAS | MASCO CORP /DE/ | Industrials | 66.7 | 78 | 80 | 75 | 49 | 44 | inventory_outpace_sales;debt_funded_growth |
-| 18 | BCPC | BALCHEM CORP | Materials | 66.2 | 65 | 64 | 58 | 81 | 66 | receivables_outpace_sales |
-| 19 | LPG | DORIAN LPG LTD. | Energy | 66.2 | 46 | 71 | 86 | 72 | 72 |  |
+| 18 | LPG | DORIAN LPG LTD. | Energy | 66.2 | 46 | 71 | 86 | 72 | 72 |  |
+| 19 | BCPC | BALCHEM CORP | Materials | 66.2 | 65 | 64 | 58 | 81 | 66 | receivables_outpace_sales |
 | 20 | LRN | Stride, Inc. | Consumer Staples | 65.8 | 58 | 81 | 45 | 67 | 77 | receivables_outpace_sales |
 | 21 | LOGI | LOGITECH INTERNATIONAL S.A. | Technology | 65.7 | 70 | 69 | 42 | 70 | 71 | receivables_outpace_sales |
 | 22 | CARG | CarGurus, Inc. | Communication Services | 65.6 | 81 | 77 | 47 | 69 | 42 |  |
